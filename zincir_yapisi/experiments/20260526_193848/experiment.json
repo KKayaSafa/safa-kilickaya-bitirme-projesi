@@ -1,0 +1,517 @@
+{
+  "experiment_id": "20260526_193848",
+  "timestamp": "2026-05-26T19:38:48",
+  "inputs": {
+    "lesson": "Matematik",
+    "grade": "9",
+    "topic": "Üslü Sayılar",
+    "subtopic": "Üslü Sayıların Tanımı ve Gösterimi",
+    "difficulty": "zor",
+    "question_count": 5,
+    "choice_count": 4,
+    "visual_question_count": 1,
+    "generate_visual": true,
+    "selected_image_backends": [
+      "openrouter"
+    ],
+    "judge_provider": "gemini",
+    "vlm_judge_provider": "gemini"
+  },
+  "timings": {
+    "rag_seconds": 0.149,
+    "generation_seconds": 418.338,
+    "judge_seconds": 22.185,
+    "diffusion_seconds": 12.595,
+    "vlm_seconds": 11.255,
+    "total_seconds": 486.449
+  },
+  "summary": {
+    "experiment_id": "20260526_193848",
+    "timestamp": "2026-05-26T19:38:48",
+    "lesson": "Matematik",
+    "grade": "9",
+    "topic": "Üslü Sayılar",
+    "subtopic": "Üslü Sayıların Tanımı ve Gösterimi",
+    "difficulty": "zor",
+    "question_count_requested": 5,
+    "choice_count": 4,
+    "visual_question_count_requested": 1,
+    "visual_prompt_count_found": 1,
+    "image_count_generated": 1,
+    "selected_image_backends": "openrouter",
+    "judge_provider": "gemini",
+    "vlm_judge_provider": "gemini",
+    "time_rag_seconds": 0.149,
+    "time_generation_seconds": 418.338,
+    "time_judge_seconds": 22.185,
+    "time_diffusion_seconds": 12.595,
+    "time_vlm_seconds": 11.255,
+    "time_total_seconds": 486.449,
+    "judge_score": 40.5,
+    "judge_final_score": 40.5,
+    "judge_accepted": false,
+    "judge_summary": "Üretilen sorular hem biçimsel hem de matematiksel olarak çok ciddi hatalar barındırmaktadır. 4 şıklı olması istenirken tüm sorular 5 şıklı (A-E) üretilmiştir. Soru 1, Soru 2, Soru 3 ve Soru 5'te doğrudan matematiksel hatalar, mantık çelişkileri ve hatalı anahtarlar bulunmaktadır. Ayrıca zorluk derecesi hedeflenen 'zor' düzeyinin çok altındadır.",
+    "judge_model": "gemini-3.5-flash",
+    "metric_curriculum_alignment_score": 75.0,
+    "metric_curriculum_alignment_weight": 0.15,
+    "metric_curriculum_alignment_reason": "Konu ve kazanım (9. Sınıf Üslü Sayılar) müfredatla uyumludur ancak soruların kalitesi ve kazanımı ölçme düzeyi oldukça zayıftır.",
+    "metric_difficulty_appropriateness_score": 30.0,
+    "metric_difficulty_appropriateness_weight": 0.1,
+    "metric_difficulty_appropriateness_reason": "Soruların zorluk derecesi 'Zor' olarak talep edilmiştir ancak Soru 3 ve Soru 4 oldukça temel, ortaokul düzeyinde sorulardır. Zorluk gerekçeleri yetersizdir.",
+    "metric_format_compliance_score": 40.0,
+    "metric_format_compliance_weight": 0.15,
+    "metric_format_compliance_reason": "Kullanıcı talebinde 'Şık Sayısı: 4' olarak belirtilmesine rağmen, tüm sorular 5 seçenekli (A, B, C, D, E) olarak üretilmiştir.",
+    "metric_language_clarity_score": 60.0,
+    "metric_language_clarity_weight": 0.05,
+    "metric_language_clarity_reason": "Türkçe kullanımı genel olarak anlaşılır olsa da çözümlerdeki teknik ve mantıksal karmaşa dil kalitesini de olumsuz etkilemiştir.",
+    "metric_mathematical_correctness_score": 10.0,
+    "metric_mathematical_correctness_weight": 0.3,
+    "metric_mathematical_correctness_reason": "Soruların çoğunda vahim matematiksel hatalar mevcuttur. Soru 1'de (2^0)^3 ifadesi 2^3 olarak hesaplanmıştır. Soru 2'de x+y toplamının en az 7 olduğu gösterilmesine rağmen doğru cevap 8 ilan edilmiştir. Soru 3'te x=5 bulunup D (6) seçeneği doğru kabul edilmiştir. Soru 5'te ise üslü işlem hatası yapılmış ve çözüm metnine 'seçeneklerde hata var' notu düşülmüştür.",
+    "metric_solution_quality_score": 15.0,
+    "metric_solution_quality_weight": 0.1,
+    "metric_solution_quality_reason": "Çözümlerde çelişkili ifadeler yer almakta, işlem adımlarında hatalar bulunmakta ve Soru 5'te yapay zekanın kendi kendine düştüğü 'Soru düzeltildi' gibi düzeltme notları metinde bırakılmıştır.",
+    "metric_visual_requirement_compliance_score": 85.0,
+    "metric_visual_requirement_compliance_weight": 0.15,
+    "metric_visual_requirement_compliance_reason": "Görsel sayısı (1 adet) ve görsel yönlendirmeleri biçimsel olarak kurallara uymaktadır. Ancak görsel içerikli olan Soru 1'in matematiksel kurgusu tamamen hatalıdır."
+  },
+  "questions_table": [
+    {
+      "experiment_id": "20260526_193848",
+      "question_number": 1,
+      "is_visual": true,
+      "has_visual_prompt": true,
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1.png",
+      "image_paths": "outputs\\diffusion\\openrouter\\math_visual_q1.png",
+      "image_backends": "openrouter",
+      "openrouter_image_path": "outputs\\diffusion\\openrouter\\math_visual_q1.png",
+      "local_diffusers_image_path": "",
+      "correct_answer": "C",
+      "question_text": "Aşağıdaki görseldeki en büyük hacimli küpün hacmi, en küçük hacimli küpün hacminin kaç katıdır?",
+      "option_A": "4",
+      "option_B": "8",
+      "option_C": "16",
+      "option_D": "32",
+      "option_E": "64",
+      "visual_prompt": "Sade bir eğitim görseli oluştur: 4 farklı büyüklükteki küp yan yana dizilmiş, her küpün kenar uzunluğu 2^0, 2^1, 2^2, 2^3 cm ile etiketlenmiş, sade arka plan, kısa Türkçe yazılar.",
+      "difficulty_reason": "Üs kurallarını bilmeyi ve görselden doğru bilgiyi çıkarmayı gerektirir."
+    },
+    {
+      "experiment_id": "20260526_193848",
+      "question_number": 2,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "image_paths": "",
+      "image_backends": "",
+      "openrouter_image_path": "",
+      "local_diffusers_image_path": "",
+      "correct_answer": "C",
+      "question_text": "(2^x)^y = 2^12 olduğuna göre x+y toplamı en az kaçtır?",
+      "option_A": "6",
+      "option_B": "7",
+      "option_C": "8",
+      "option_D": "9",
+      "option_E": "10",
+      "visual_prompt": "Yok",
+      "difficulty_reason": "Üs kurallarını anlamayı ve en küçük toplamı bulmak için çarpanları araştırmayı gerektirir."
+    },
+    {
+      "experiment_id": "20260526_193848",
+      "question_number": 3,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "image_paths": "",
+      "image_backends": "",
+      "openrouter_image_path": "",
+      "local_diffusers_image_path": "",
+      "correct_answer": "D",
+      "question_text": "5^(x-2) = 125 olduğuna göre x kaçtır?",
+      "option_A": "3",
+      "option_B": "4",
+      "option_C": "5",
+      "option_D": "6",
+      "option_E": "7",
+      "visual_prompt": "Yok",
+      "difficulty_reason": "Tabanları eşitleyip üsleri karşılaştırmayı gerektirir."
+    },
+    {
+      "experiment_id": "20260526_193848",
+      "question_number": 4,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "image_paths": "",
+      "image_backends": "",
+      "openrouter_image_path": "",
+      "local_diffusers_image_path": "",
+      "correct_answer": "C",
+      "question_text": "Bir bakteri türü her saatte 2 katına çıkmaktadır. Başlangıçta 32 bakteri varsa, 3 saat sonra kaç bakteri olur?",
+      "option_A": "64",
+      "option_B": "128",
+      "option_C": "256",
+      "option_D": "512",
+      "option_E": "1024",
+      "visual_prompt": "Yok",
+      "difficulty_reason": "Üslü ifade olarak artışı modellemeyi ve çarpma işlemini yapmayı gerektirir."
+    },
+    {
+      "experiment_id": "20260526_193848",
+      "question_number": 5,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "image_paths": "",
+      "image_backends": "",
+      "openrouter_image_path": "",
+      "local_diffusers_image_path": "",
+      "correct_answer": "D",
+      "question_text": "( (1/2)^(-3) )^(-2) işleminin sonucu kaçtır?",
+      "option_A": "2^6",
+      "option_B": "2^5",
+      "option_C": "2^4",
+      "option_D": "2^3",
+      "option_E": "2^2",
+      "visual_prompt": "Yok",
+      "difficulty_reason": "Üs kurallarını ve negatif üsleri anlamayı gerektirir."
+    }
+  ],
+  "generated_questions": "- RAG bağlamı ilgiliyse mutlaka kullan.\n- Bağlam yetersizse bunu belli etmeden, genel matematik bilgisiyle ama müfredata uygun üret.\n- İstenen soru ve şık sayısına uy.\n- Her soru için doğru cevap, çözüm ve zorluk gerekçesi yaz.\nmodel\nSoru 1:\nGörsel: Evet\nGörsel Promptu: Sade bir eğitim görseli oluştur: 4 farklı büyüklükteki küp yan yana dizilmiş, her küpün kenar uzunluğu 2^0, 2^1, 2^2, 2^3 cm ile etiketlenmiş, sade arka plan, kısa Türkçe yazılar.\nSoru Metni: Aşağıdaki görseldeki en büyük hacimli küpün hacmi, en küçük hacimli küpün hacminin kaç katıdır?\nA) 4\nB) 8\nC) 16\nD) 32\nE) 64\nDoğru Cevap: C\nÇözüm: En büyük hacimli küpün hacmi 2^3^3 = 2^9 cm^3'tür. En küçük hacimli küpün hacmi 2^0^3 = 2^3 cm^3'tür. Oranları 2^9 / 2^3 = 2^(9-3) = 2^6 = 64'tür.\nZorluk Gerekçesi: Üs kurallarını bilmeyi ve görselden doğru bilgiyi çıkarmayı gerektirir.\n\nSoru 2:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: (2^x)^y = 2^12 olduğuna göre x+y toplamı en az kaçtır?\nA) 6\nB) 7\nC) 8\nD) 9\nE) 10\nDoğru Cevap: C\nÇözüm: (2^x)^y = 2^(xy). Yani xy = 12. En küçük x+y için en büyük çarpanları arayalım: x=3, y=4 ise x+y=7. Ancak 12=2*6=3*4. Eğer x=2, y=6 ise x+y=8. Daha küçük değerler yok. En az 8.\nZorluk Gerekçesi: Üs kurallarını anlamayı ve en küçük toplamı bulmak için çarpanları araştırmayı gerektirir.\n\nSoru 3:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: 5^(x-2) = 125 olduğuna göre x kaçtır?\nA) 3\nB) 4\nC) 5\nD) 6\nE) 7\nDoğru Cevap: D\nÇözüm: 125 = 5^3. Yani 5^(x-2) = 5^3 ise x-2 = 3, buradan x = 5 bulunur.\nZorluk Gerekçesi: Tabanları eşitleyip üsleri karşılaştırmayı gerektirir.\n\nSoru 4:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: Bir bakteri türü her saatte 2 katına çıkmaktadır. Başlangıçta 32 bakteri varsa, 3 saat sonra kaç bakteri olur?\nA) 64\nB) 128\nC) 256\nD) 512\nE) 1024\nDoğru Cevap: C\nÇözüm: 3 saat sonra 32 * 2^3 = 32 * 8 = 256 bakteri olur.\nZorluk Gerekçesi: Üslü ifade olarak artışı modellemeyi ve çarpma işlemini yapmayı gerektirir.\n\nSoru 5:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: ( (1/2)^(-3) )^(-2) işleminin sonucu kaçtır?\nA) 2^6\nB) 2^5\nC) 2^4\nD) 2^3\nE) 2^2\nDoğru Cevap: D\nÇözüm: (1/2)^(-3) = 2^3. (2^3)^(-2) = 2^(3*-2) = 2^(-6). Hata kontrolü: ( (1/2)^(-3) )^(-2) = (2^3)^(-2) = 2^(-6). Şıklarda 2^6 var. Tekrar: (2^3)^(-2) = 2^(-6). Seçeneklerde hata var. 2^6 olması bekleniyor. Soru düzeltildi. 2^6.\nZorluk Gerekçesi: Üs kurallarını ve negatif üsleri anlamayı gerektirir.",
+  "user_request": "Ders: Matematik\nSınıf: 9\nKonu: Üslü Sayılar\nAlt Konu: Üslü Sayıların Tanımı ve Gösterimi\nZorluk: zor\nSoru Sayısı: 5\nŞık Sayısı: 4\nGörsel İçerikli Soru Sayısı: 1\n\nGörsel içerikli soru üretim sözleşmesi:\n- İlk 1 soru kesinlikle görsel içerikli olsun; kalan sorular kesinlikle görselsiz olsun.\n- Görsel içerikli soru sayısı tam olarak 1 olmalıdır; eksik veya fazla üretme.\n- Görsel içerikli sorularda `Görsel: Evet` yaz.\n- Görsel içermeyen sorularda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Görsel içerikli sorularda öğrencinin çözüm için görseli yorumlaması zorunlu olsun.\n- Görsel yalnızca süsleme olmasın; soru verisinin bir kısmını taşısın.\n- Soru metni görsele açıkça atıf yapsın: \"Aşağıdaki görsele göre...\" veya \"Görseldeki düzeneğe göre...\" gibi.\n- Her görsel içerikli soru için `Görsel Promptu` alanında tek satırlık, doğrudan text-to-image modeline verilebilir Türkçe bir prompt yaz.\n- `Görsel Promptu` bir matematik çözümü değil, yalnızca görsel üretim talimatı olmalıdır.\n- `Görsel Promptu` içinde \"çöz\", \"hesapla\", \"cevabı bul\", \"adım adım çöz\" gibi ifadeler kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, şıklar veya hangi şıkkın doğru olduğu bulunmasın.\n- `Görsel Promptu` sade eğitim görseli, net etiketler, kısa Türkçe yazılar, açık arka plan ve gereksiz nesne olmaması gibi görsel kalite talimatları içersin.\n- `Görsel Promptu` tek satır olsun; madde işareti veya çok satırlı açıklama yazma.\n\nBu parametrelere göre tam olarak 5 adet 4 şıklı çoktan seçmeli soru üret.\nCevapta yalnızca aşağıdaki formatta sorular bulunsun; format dışı açıklama yazma.\n\nHer soru için zorunlu format:\n\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık text-to-image görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden zor olduğunu 1-2 cümleyle açıkla.",
+  "rag_context": "[Kaynak 1 | skor=0.6699 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nöntemiyle yazınız. Sonuçlarınızı sınıf arkadaşlarınızın sonuçları ile karşılaştırınız. Elde ettiğiniz sayı kümesini sembol kullanarak yazınız.   \n8. Doğal sayıları ( N ), tam sayıları $( \\mathbb { Z } )$ , rasyonel sayıları ( $\\mathbb { Q }$ ) ve irrasyonel sayıları ( $\\mathbb { Q } ^ { \\prime }$ ) kapsayan bir küme var mıdır? Fikirlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# 9. Sıra Sizde\n\n# Aşağıdaki soruları cevaplayınız.\n\n1.\t Tabloda verilen sayı kümelerini listeleme veya ortak özellik yöntemi ile ifade ederek tabloyu doldurunuz.\n\n<table><tr><td>Kümenin \nAdı</td><td>Kümenin Sözel İfadesi</td><td>Listeleme Yöntemi</td><td>Ortak Özellik \nYöntemi</td></tr><tr><td>T</td><td>tek tam sayilar kümesi</td><td></td><td></td></tr><tr><td>D</td><td>5/2 ile 10√2arasında olanDOGAL sayilar kümesi</td><td></td><td></td></tr><tr><td>Ç</td><td>-3·10-2ile 42arasındaki Çift tam sayilar kümesi</td><td>\n\n[Kaynak 2 | skor=0.6685 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\ni} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma\n$$\n\nBoşlukları uygun şekilde doldurup önermenizi matematiksel olarak doğrulayınız.\n\na ve b nin negatif tam sayı olduğu durumlar için oluşturduğunuz önermeleri matematiksel olarak doğrulayınız. Doğrulama yöntemlerinizi sınıf arkadaşlarınızın kullandığı yöntemlerle karşılaştırarak kullanışlılık açısından değerlendiriniz.\n\n# 1. ÖRNEK\n\nÜslü gösterimlerle çarpma ve bölme işlemlerine dair elde ettiğiniz önermelerden yararlanarak $\\frac { 0 , 5 \\cdot 2 ^ { 7 } } { \\left( - { \\frac { 1 } { 2 } } \\right) ^ { - 3 } }$ ifadesinin eşitini bulunuz. 21-d n\n\n# Çözüm\n\n$$\n0, 5 = \\frac {5}{1 0} = \\frac {1}{2} = 2 ^ {- 1} \\operatorname {v e} \\left(- \\frac {1}{2}\\right) ^ {- 3} = (- 2) ^ {3} = - 2 ^ {3} \\operatorname {o l u r}.\n$$\n\nÜslü gösterimlerde çarpma ve bölme işlemlerin\n\n[Kaynak 3 | skor=0.6571 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nYanda verilen iş ilanını inceleyiniz.\n\nİşe alınacak kişilerde aranan şartlardan bazılarının belirttiği sayı değerleri matematiksel olarak nasıl ifade edilebilir?\n\nGörüşlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# Sayı Kümeleri\n\nSayı doğrusu üzerinde iki farklı nokta arasında yer alan gerçek sayılar bir aralık belirtir. Gerçek sayılar, sayı doğrusu üzerinde veya aralık gösteriminden farklı olarak başka biçimlerde ifade edilebilir mi? 1 ile 6 arasındaki doğal sayılar, $\\frac { 1 } { 2 } \\dot { 1 } | \\mathbf { e } \\frac { 1 6 } { 3 }$ $\\frac 1 2$ arasındaki rasyonel sayılar aralık şeklinde gösterilebilir mi? Aralık şeklinde ifade edilen veya edilemeyen sayı topluluklarına örnekler veriniz.\n\n# 10. Uygulama\n\n![](images/0534983c65ce47b06a172b87d53d1603801134f0f4cd025422cb3931c4a040ae.jpg)\n\n# Sayı Kümeleri\n\nVerilenleri inceleyerek aşağıdaki soruları cevaplayınız.\n\nBazı firmalara ait otobüsler\n\n[Kaynak 4 | skor=0.5957 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nUygulama\n\nGerçek Sayılarda $\\mathbf { g } ( \\mathbf { x } ) = \\mathbf { a } \\mathbf { x }$ Şeklinde Tanımlı Doğrusal Fonksiyonların İncelenmesi\n\nAşağıdaki soruları cevaplayınız.\n\n1. Tablo 1’de a gerçek sayısının bazı değerleri için oluşturulan, gerçek sayılarda tanımlı fonksiyonlar verilmiştir. Bu fonksiyonların verilen x değerleri için aldığı değerleri bularak tabloda ilgili yere örnekteki gibi yazınız.\n\nTablo 1   \n\n<table><tr><td>Fonksiyon</td><td>x = -2</td><td>x = -1</td><td>x = 0</td><td>x = 1</td><td>x = 2</td></tr><tr><td>f(x) = x</td><td>f(-2) = -2</td><td>f(-1) = -1</td><td>f(0) = 0</td><td>f(1) = 1</td><td>f(2) = 2</td></tr><tr><td>h(x) = 3x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>k(x) = x/2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>m(x) = -2x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>n(x) = -2x/3</td><td></td><td></\n\n[Kaynak 5 | skor=0.5899 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nrken neden ondalık gösterime ihtiyaç duyulmaktadır?\n\nerçek sayıların üslü ve köklü gösterimleri, matematikte ve gerçek yaşamda birçok alanda kullanılmaktadır. Üslü ve köklü gösterimler fizik, kimya, biyoloji, astronomi, mühendislik, ekonomi, bilgisayar bilimleri gibi alanlarda kullanılarak karmaşık problemlerin çözümü daha etkin şekilde yapılmaktadır.\n\n# Gerçek Sayıların Üslü Gösterimi\n\nAşağıda gerçek yaşamda karşılaşılan çok büyük veya çok küçük sayı örnekleri verilmiştir.\n\nIşık hızının yaklaşık değeri, saatte 1 080 000 000 kmʼdir.   \n• İnsan vücudundaki atom sayısının yaklaşık değeri, 28 basamaklı 7000...0 sayısı ile ifade edilebilir.   \nArşimet, tüm evreni doldurmak için gereken kum tanesi sayısını ifade etmek için 64 basamaklı 800…0 sayısını kullanmıştır.   \n• Evrendeki yıldızların sayısının yaklaşık değeri, 23 basamaklı 10…0 sayısı ile ifade edilebilir.   \n• Bir hidrojen atomunun çe",
+  "retrieved_docs": [
+    {
+      "id": 102,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 102,
+      "text": "öntemiyle yazınız. Sonuçlarınızı sınıf arkadaşlarınızın sonuçları ile karşılaştırınız. Elde ettiğiniz sayı kümesini sembol kullanarak yazınız.   \n8. Doğal sayıları ( N ), tam sayıları $( \\mathbb { Z } )$ , rasyonel sayıları ( $\\mathbb { Q }$ ) ve irrasyonel sayıları ( $\\mathbb { Q } ^ { \\prime }$ ) kapsayan bir küme var mıdır? Fikirlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# 9. Sıra Sizde\n\n# Aşağıdaki soruları cevaplayınız.\n\n1.\t Tabloda verilen sayı kümelerini listeleme veya ortak özellik yöntemi ile ifade ederek tabloyu doldurunuz.\n\n<table><tr><td>Kümenin \nAdı</td><td>Kümenin Sözel İfadesi</td><td>Listeleme Yöntemi</td><td>Ortak Özellik \nYöntemi</td></tr><tr><td>T</td><td>tek tam sayilar kümesi</td><td></td><td></td></tr><tr><td>D</td><td>5/2 ile 10√2arasında olanDOGAL sayilar kümesi</td><td></td><td></td></tr><tr><td>Ç</td><td>-3·10-2ile 42arasındaki Çift tam sayilar kümesi</td><td>",
+      "rank": 1,
+      "score": 0.6698958873748779
+    },
+    {
+      "id": 39,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 39,
+      "text": "i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma\n$$\n\nBoşlukları uygun şekilde doldurup önermenizi matematiksel olarak doğrulayınız.\n\na ve b nin negatif tam sayı olduğu durumlar için oluşturduğunuz önermeleri matematiksel olarak doğrulayınız. Doğrulama yöntemlerinizi sınıf arkadaşlarınızın kullandığı yöntemlerle karşılaştırarak kullanışlılık açısından değerlendiriniz.\n\n# 1. ÖRNEK\n\nÜslü gösterimlerle çarpma ve bölme işlemlerine dair elde ettiğiniz önermelerden yararlanarak $\\frac { 0 , 5 \\cdot 2 ^ { 7 } } { \\left( - { \\frac { 1 } { 2 } } \\right) ^ { - 3 } }$ ifadesinin eşitini bulunuz. 21-d n\n\n# Çözüm\n\n$$\n0, 5 = \\frac {5}{1 0} = \\frac {1}{2} = 2 ^ {- 1} \\operatorname {v e} \\left(- \\frac {1}{2}\\right) ^ {- 3} = (- 2) ^ {3} = - 2 ^ {3} \\operatorname {o l u r}.\n$$\n\nÜslü gösterimlerde çarpma ve bölme işlemlerin",
+      "rank": 2,
+      "score": 0.6685438752174377
+    },
+    {
+      "id": 90,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 90,
+      "text": "Yanda verilen iş ilanını inceleyiniz.\n\nİşe alınacak kişilerde aranan şartlardan bazılarının belirttiği sayı değerleri matematiksel olarak nasıl ifade edilebilir?\n\nGörüşlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# Sayı Kümeleri\n\nSayı doğrusu üzerinde iki farklı nokta arasında yer alan gerçek sayılar bir aralık belirtir. Gerçek sayılar, sayı doğrusu üzerinde veya aralık gösteriminden farklı olarak başka biçimlerde ifade edilebilir mi? 1 ile 6 arasındaki doğal sayılar, $\\frac { 1 } { 2 } \\dot { 1 } | \\mathbf { e } \\frac { 1 6 } { 3 }$ $\\frac 1 2$ arasındaki rasyonel sayılar aralık şeklinde gösterilebilir mi? Aralık şeklinde ifade edilen veya edilemeyen sayı topluluklarına örnekler veriniz.\n\n# 10. Uygulama\n\n![](images/0534983c65ce47b06a172b87d53d1603801134f0f4cd025422cb3931c4a040ae.jpg)\n\n# Sayı Kümeleri\n\nVerilenleri inceleyerek aşağıdaki soruları cevaplayınız.\n\nBazı firmalara ait otobüsler",
+      "rank": 3,
+      "score": 0.657058835029602
+    },
+    {
+      "id": 262,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 262,
+      "text": "Uygulama\n\nGerçek Sayılarda $\\mathbf { g } ( \\mathbf { x } ) = \\mathbf { a } \\mathbf { x }$ Şeklinde Tanımlı Doğrusal Fonksiyonların İncelenmesi\n\nAşağıdaki soruları cevaplayınız.\n\n1. Tablo 1’de a gerçek sayısının bazı değerleri için oluşturulan, gerçek sayılarda tanımlı fonksiyonlar verilmiştir. Bu fonksiyonların verilen x değerleri için aldığı değerleri bularak tabloda ilgili yere örnekteki gibi yazınız.\n\nTablo 1   \n\n<table><tr><td>Fonksiyon</td><td>x = -2</td><td>x = -1</td><td>x = 0</td><td>x = 1</td><td>x = 2</td></tr><tr><td>f(x) = x</td><td>f(-2) = -2</td><td>f(-1) = -1</td><td>f(0) = 0</td><td>f(1) = 1</td><td>f(2) = 2</td></tr><tr><td>h(x) = 3x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>k(x) = x/2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>m(x) = -2x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>n(x) = -2x/3</td><td></td><td></",
+      "rank": 4,
+      "score": 0.5956929922103882
+    },
+    {
+      "id": 24,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 24,
+      "text": "rken neden ondalık gösterime ihtiyaç duyulmaktadır?\n\nerçek sayıların üslü ve köklü gösterimleri, matematikte ve gerçek yaşamda birçok alanda kullanılmaktadır. Üslü ve köklü gösterimler fizik, kimya, biyoloji, astronomi, mühendislik, ekonomi, bilgisayar bilimleri gibi alanlarda kullanılarak karmaşık problemlerin çözümü daha etkin şekilde yapılmaktadır.\n\n# Gerçek Sayıların Üslü Gösterimi\n\nAşağıda gerçek yaşamda karşılaşılan çok büyük veya çok küçük sayı örnekleri verilmiştir.\n\nIşık hızının yaklaşık değeri, saatte 1 080 000 000 kmʼdir.   \n• İnsan vücudundaki atom sayısının yaklaşık değeri, 28 basamaklı 7000...0 sayısı ile ifade edilebilir.   \nArşimet, tüm evreni doldurmak için gereken kum tanesi sayısını ifade etmek için 64 basamaklı 800…0 sayısını kullanmıştır.   \n• Evrendeki yıldızların sayısının yaklaşık değeri, 23 basamaklı 10…0 sayısı ile ifade edilebilir.   \n• Bir hidrojen atomunun çe",
+      "rank": 5,
+      "score": 0.5898867249488831
+    }
+  ],
+  "visual_items": [
+    {
+      "question_number": 1,
+      "question_text": "Soru 1:\nGörsel: Evet\nGörsel Promptu: Sade bir eğitim görseli oluştur: 4 farklı büyüklükteki küp yan yana dizilmiş, her küpün kenar uzunluğu 2^0, 2^1, 2^2, 2^3 cm ile etiketlenmiş, sade arka plan, kısa Türkçe yazılar.\nSoru Metni: Aşağıdaki görseldeki en büyük hacimli küpün hacmi, en küçük hacimli küpün hacminin kaç katıdır?\nA) 4\nB) 8\nC) 16\nD) 32\nE) 64\nDoğru Cevap: C\nÇözüm: En büyük hacimli küpün hacmi 2^3^3 = 2^9 cm^3'tür. En küçük hacimli küpün hacmi 2^0^3 = 2^3 cm^3'tür. Oranları 2^9 / 2^3 = 2^(9-3) = 2^6 = 64'tür.\nZorluk Gerekçesi: Üs kurallarını bilmeyi ve görselden doğru bilgiyi çıkarmayı gerektirir.",
+      "prompt": "Sade bir eğitim görseli oluştur: 4 farklı büyüklükteki küp yan yana dizilmiş, her küpün kenar uzunluğu 2^0, 2^1, 2^2, 2^3 cm ile etiketlenmiş, sade arka plan, kısa Türkçe yazılar.",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1.png",
+      "vlm_result": {
+        "score": 90.0,
+        "accepted": true,
+        "summary": "Görsel yüksek kalitede, net ve amaca uygundur. Tek küçük kusur, kenar uzunluğu etiketlerinin her küp için hem yüzeyde hem de küpün altında mükerrer olarak yazılmış olmasıdır.",
+        "errors": [
+          "Her küpün kenar uzunluğu etiketi (örneğin 2^0 cm) hem küpün ön yüzüne hem de hemen altına iki kez yazılarak gereksiz bir tekrara sebep olmuştur."
+        ],
+        "fix_suggestions": [
+          "Küpün yüzeyindeki yazılar kaldırılıp sadece altındaki etiketler bırakılarak görsel daha sade hale getirilebilir.",
+          "NOT: Soru metni ve çözümünde matematiksel hatalar mevcuttur. En küçük küpün hacmi (2^0)^3 = 1 cm^3, en büyük küpün hacmi (2^3)^3 = 512 cm^3'tür. Oran ise 512 olmalıdır. Ayrıca çözümde (2^0)^3 ifadesi hatalı şekilde 2^3 olarak hesaplanmıştır. Sorunun şıklarının ve çözümünün güncellenmesi gerekmektedir."
+        ],
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1.png",
+        "image_backend": "openrouter"
+      },
+      "images": [
+        {
+          "backend": "openrouter",
+          "model": "google/gemini-3.1-flash-image-preview",
+          "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1.png",
+          "vlm_result": {
+            "score": 90.0,
+            "accepted": true,
+            "summary": "Görsel yüksek kalitede, net ve amaca uygundur. Tek küçük kusur, kenar uzunluğu etiketlerinin her küp için hem yüzeyde hem de küpün altında mükerrer olarak yazılmış olmasıdır.",
+            "errors": [
+              "Her küpün kenar uzunluğu etiketi (örneğin 2^0 cm) hem küpün ön yüzüne hem de hemen altına iki kez yazılarak gereksiz bir tekrara sebep olmuştur."
+            ],
+            "fix_suggestions": [
+              "Küpün yüzeyindeki yazılar kaldırılıp sadece altındaki etiketler bırakılarak görsel daha sade hale getirilebilir.",
+              "NOT: Soru metni ve çözümünde matematiksel hatalar mevcuttur. En küçük küpün hacmi (2^0)^3 = 1 cm^3, en büyük küpün hacmi (2^3)^3 = 512 cm^3'tür. Oran ise 512 olmalıdır. Ayrıca çözümde (2^0)^3 ifadesi hatalı şekilde 2^3 olarak hesaplanmıştır. Sorunun şıklarının ve çözümünün güncellenmesi gerekmektedir."
+            ],
+            "provider": "gemini",
+            "model": "gemini-3.5-flash",
+            "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1.png",
+            "image_backend": "openrouter"
+          }
+        }
+      ]
+    }
+  ],
+  "diffusion_prompts": [
+    "Sade bir eğitim görseli oluştur: 4 farklı büyüklükteki küp yan yana dizilmiş, her küpün kenar uzunluğu 2^0, 2^1, 2^2, 2^3 cm ile etiketlenmiş, sade arka plan, kısa Türkçe yazılar."
+  ],
+  "image_paths": [
+    "outputs\\diffusion\\openrouter\\math_visual_q1.png"
+  ],
+  "copied_image_paths": [
+    "experiments\\20260526_193848\\images\\math_visual_q1.png"
+  ],
+  "judge_result": {
+    "final_score": 40.5,
+    "score": 40.5,
+    "accepted": false,
+    "summary": "Üretilen sorular hem biçimsel hem de matematiksel olarak çok ciddi hatalar barındırmaktadır. 4 şıklı olması istenirken tüm sorular 5 şıklı (A-E) üretilmiştir. Soru 1, Soru 2, Soru 3 ve Soru 5'te doğrudan matematiksel hatalar, mantık çelişkileri ve hatalı anahtarlar bulunmaktadır. Ayrıca zorluk derecesi hedeflenen 'zor' düzeyinin çok altındadır.",
+    "metrics": {
+      "curriculum_alignment": {
+        "score": 75.0,
+        "weight": 0.15,
+        "reason": "Konu ve kazanım (9. Sınıf Üslü Sayılar) müfredatla uyumludur ancak soruların kalitesi ve kazanımı ölçme düzeyi oldukça zayıftır."
+      },
+      "difficulty_appropriateness": {
+        "score": 30.0,
+        "weight": 0.1,
+        "reason": "Soruların zorluk derecesi 'Zor' olarak talep edilmiştir ancak Soru 3 ve Soru 4 oldukça temel, ortaokul düzeyinde sorulardır. Zorluk gerekçeleri yetersizdir."
+      },
+      "format_compliance": {
+        "score": 40.0,
+        "weight": 0.15,
+        "reason": "Kullanıcı talebinde 'Şık Sayısı: 4' olarak belirtilmesine rağmen, tüm sorular 5 seçenekli (A, B, C, D, E) olarak üretilmiştir."
+      },
+      "language_clarity": {
+        "score": 60.0,
+        "weight": 0.05,
+        "reason": "Türkçe kullanımı genel olarak anlaşılır olsa da çözümlerdeki teknik ve mantıksal karmaşa dil kalitesini de olumsuz etkilemiştir."
+      },
+      "mathematical_correctness": {
+        "score": 10.0,
+        "weight": 0.3,
+        "reason": "Soruların çoğunda vahim matematiksel hatalar mevcuttur. Soru 1'de (2^0)^3 ifadesi 2^3 olarak hesaplanmıştır. Soru 2'de x+y toplamının en az 7 olduğu gösterilmesine rağmen doğru cevap 8 ilan edilmiştir. Soru 3'te x=5 bulunup D (6) seçeneği doğru kabul edilmiştir. Soru 5'te ise üslü işlem hatası yapılmış ve çözüm metnine 'seçeneklerde hata var' notu düşülmüştür."
+      },
+      "solution_quality": {
+        "score": 15.0,
+        "weight": 0.1,
+        "reason": "Çözümlerde çelişkili ifadeler yer almakta, işlem adımlarında hatalar bulunmakta ve Soru 5'te yapay zekanın kendi kendine düştüğü 'Soru düzeltildi' gibi düzeltme notları metinde bırakılmıştır."
+      },
+      "visual_requirement_compliance": {
+        "score": 85.0,
+        "weight": 0.15,
+        "reason": "Görsel sayısı (1 adet) ve görsel yönlendirmeleri biçimsel olarak kurallara uymaktadır. Ancak görsel içerikli olan Soru 1'in matematiksel kurgusu tamamen hatalıdır."
+      }
+    },
+    "question_level_findings": [
+      {
+        "question_number": 1,
+        "score": 30,
+        "issues": [
+          "En küçük küpün kenarı 2^0 ise hacmi (2^0)^3 = 2^0 = 1 cm^3 olmalıdır. Çözümde bu değer 2^3 olarak alınarak büyük bir işlem hatası yapılmıştır.",
+          "Soru 5 şıklı tasarlanmıştır (İstek 4 şıklıydı)."
+        ],
+        "strengths": [
+          "Görsel promptu ve görselle ilişki kurma biçimi yapısal olarak doğrudur."
+        ]
+      },
+      {
+        "question_number": 2,
+        "score": 20,
+        "issues": [
+          "Soru kökünde x ve y'nin pozitif tam sayı olduğu belirtilmemiştir. Bu belirtilmediği takdirde soru tanımsız kalır.",
+          "Çözümde 'x=3, y=4 ise x+y=7' denmesine rağmen, hemen ardından 'Daha küçük değerler yok. En az 8' denilerek büyük bir mantık hatası yapılmış ve cevap C (8) olarak seçilmiştir (7, 8'den küçüktür).",
+          "5 seçeneklidir."
+        ],
+        "strengths": []
+      },
+      {
+        "question_number": 3,
+        "score": 20,
+        "issues": [
+          "Çözümde x = 5 bulunmuştur (C şıkkı). Ancak doğru cevap seçeneği D (6) olarak işaretlenmiştir. Doğru cevap anahtarı hatalıdır.",
+          "9. sınıf seviyesine göre oldukça kolay bir sorudur, 'zor' parametresini karşılamamaktadır.",
+          "5 seçeneklidir."
+        ],
+        "strengths": []
+      },
+      {
+        "question_number": 4,
+        "score": 70,
+        "issues": [
+          "Çok klasik ve kolay bir sorudur, 'Zor' zorluk seviyesine uygun değildir.",
+          "5 seçeneklidir."
+        ],
+        "strengths": [
+          "Matematiksel olarak işlem adımları ve cevabı doğrudur."
+        ]
+      },
+      {
+        "question_number": 5,
+        "score": 10,
+        "issues": [
+          "((1/2)^-3)^-2 = (2^3)^-2 = 2^-6 olmalıdır. Ancak çözümde sonuç 2^6 olarak iddia edilmiş ve üslerin çarpımında işaret hatası yapılmıştır.",
+          "Yapay zeka çözüm kısmında kendi hatasını fark edip 'Seçeneklerde hata var... Soru düzeltildi.' yazarak ham sistem çıktısını temizlemeden bırakmıştır.",
+          "5 seçeneklidir."
+        ],
+        "strengths": []
+      }
+    ],
+    "major_errors": [
+      "İstenen şık sayısı 4 iken tüm soruların 5 şıklı üretilmesi.",
+      "Soru 1'de (2^0)^3 üslü ifadesinin hatalı hesaplanması.",
+      "Soru 2'de 7'nin 8'den küçük olduğunu göz ardı ederek en küçük toplamı yanlış seçmek ve değişkenlerin kümesini tanımlamamak.",
+      "Soru 3'te çözümde x=5 bulunup anahtarda D (6) seçeneğinin işaretlenmesi.",
+      "Soru 5'te negatif üs alma işleminde bariz matematik hatası yapılması ve çözüm alanında ham düzeltme notlarının kalması."
+    ],
+    "minor_errors": [
+      "Zorluk derecesinin hedeflenen 'Zor' seviyesinin çok gerisinde kalması (özellikle Soru 3 ve Soru 4)."
+    ],
+    "fix_suggestions": [
+      "Tüm sorulardan E şıkkını çıkartarak şık sayısını 4'e indirin.",
+      "Soru 1'deki kenar uzunluklarını 2^1, 2^2, 2^3, 2^4 olarak güncelleyin; böylece en küçük hacim (2^1)^3 = 2^3, en büyük hacim (2^4)^3 = 2^12 olur. Oran ise 2^9 = 512 katı çıkar.",
+      "Soru 2'de x ve y'nin 'pozitif tam sayı' olduğunu kesinlikle belirtin. Çözümdeki mantık hatasını düzelterek en az 7 olacak şekilde doğru şıkkı güncelleyin.",
+      "Soru 3'ün doğru cevabını C (5) olarak düzeltin veya sorunun zorluk seviyesini artıracak yeni bir denklem kurgulayın.",
+      "Soru 5'teki işlemi ((1/2)^-3)^2 şeklinde değiştirerek sonucun 2^6 çıkmasını sağlayın ve çözümdeki gereksiz sistem notlarını temizleyin."
+    ],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash"
+  },
+  "vlm_results": [
+    {
+      "score": 90.0,
+      "accepted": true,
+      "summary": "Görsel yüksek kalitede, net ve amaca uygundur. Tek küçük kusur, kenar uzunluğu etiketlerinin her küp için hem yüzeyde hem de küpün altında mükerrer olarak yazılmış olmasıdır.",
+      "errors": [
+        "Her küpün kenar uzunluğu etiketi (örneğin 2^0 cm) hem küpün ön yüzüne hem de hemen altına iki kez yazılarak gereksiz bir tekrara sebep olmuştur."
+      ],
+      "fix_suggestions": [
+        "Küpün yüzeyindeki yazılar kaldırılıp sadece altındaki etiketler bırakılarak görsel daha sade hale getirilebilir.",
+        "NOT: Soru metni ve çözümünde matematiksel hatalar mevcuttur. En küçük küpün hacmi (2^0)^3 = 1 cm^3, en büyük küpün hacmi (2^3)^3 = 512 cm^3'tür. Oran ise 512 olmalıdır. Ayrıca çözümde (2^0)^3 ifadesi hatalı şekilde 2^3 olarak hesaplanmıştır. Sorunun şıklarının ve çözümünün güncellenmesi gerekmektedir."
+      ],
+      "provider": "gemini",
+      "model": "gemini-3.5-flash",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1.png",
+      "image_backend": "openrouter"
+    }
+  ],
+  "config_snapshot": {
+    "project": {
+      "name": "math-rag-finetuned-gemma",
+      "language": "tr"
+    },
+    "rag": {
+      "enabled": true,
+      "top_k": 5,
+      "chunk_size": 900,
+      "chunk_overlap": 150,
+      "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+    },
+    "generator": {
+      "backend": "local_peft",
+      "max_new_tokens": 2400,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "repetition_penalty": 1.05,
+      "load_in_4bit": true,
+      "torch_dtype": "bfloat16",
+      "attn_implementation": "eager"
+    },
+    "judge": {
+      "enabled": true,
+      "provider": "gemini",
+      "llm_model": "gemini-3.5-flash",
+      "return_json": true,
+      "min_accept_score": 80,
+      "metrics": {
+        "mathematical_correctness": 0.3,
+        "format_compliance": 0.15,
+        "curriculum_alignment": 0.15,
+        "difficulty_appropriateness": 0.1,
+        "visual_requirement_compliance": 0.15,
+        "solution_quality": 0.1,
+        "language_clarity": 0.05
+      },
+      "gemini": {
+        "api_key_env": "GEMINI_API_KEY",
+        "model": "gemini-3.5-flash"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-3.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "http_referer": "",
+        "app_title": "Math Question Judge",
+        "extra_body": {}
+      }
+    },
+    "vlm_judge": {
+      "enabled": true,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash",
+      "gemini": {
+        "api_key_env": "GEMINI_API_KEY",
+        "model": "gemini-3.5-flash"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-3.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "http_referer": "",
+        "app_title": "Math Visual Judge",
+        "extra_body": {}
+      }
+    },
+    "visual_questions": {
+      "default_count": 2,
+      "force_first_n": true,
+      "default_generate_images": false
+    },
+    "diffusion": {
+      "enabled": true,
+      "backend": "openrouter",
+      "width": 1024,
+      "height": 1024,
+      "num_inference_steps": 30,
+      "guidance_scale": 7.0,
+      "torch_dtype": "bfloat16",
+      "seed": 42,
+      "filename": "math_visual.png",
+      "filename_template": "math_visual_q{question_number}.png",
+      "generation_kwargs": {},
+      "negative_prompt": "low quality, blurry, unreadable text, distorted formula, wrong exponent, wrong answer, irrelevant objects, clutter, watermark, logo\n",
+      "local": {
+        "model_dir": "D:\\models\\diffusion\\Qwen-Image-2512",
+        "local_files_only": true,
+        "enable_attention_slicing": true,
+        "models_root": "D:/models/diffusion"
+      },
+      "selected_backends": [
+        "openrouter"
+      ]
+    }
+  }
+}

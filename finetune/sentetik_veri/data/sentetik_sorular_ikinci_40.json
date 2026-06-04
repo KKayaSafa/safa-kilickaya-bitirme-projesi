@@ -1,0 +1,762 @@
+[
+  {
+    "id": "syn_0001",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir dikdörtgenin kısa kenarı 4^3 birim, uzun kenarı ise 8^2 birim uzunluğundadır. Bu dikdörtgenin alanını veren üslü ifade aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "2^10",
+      "B": "2^11",
+      "C": "2^12",
+      "D": "2^13",
+      "E": "2^14"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Dikdörtgenin alanı kısa kenar ile uzun kenarın çarpımına eşittir.\nKısa kenar = 4^3 = (2^2)^3 = 2^(2*3) = 2^6\nUzun kenar = 8^2 = (2^3)^2 = 2^(3*2) = 2^6\nAlan = Kısa kenar * Uzun kenar = 2^6 * 2^6\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır.\nAlan = 2^(6+6) = 2^12"
+  },
+  {
+    "id": "syn_0002",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir öğrenci 2^5 * 4^(-2) * 8^3 işlemini aşağıdaki adımlarla çözmüştür:\nAdım 1: 2^5 * (2^2)^(-2) * (2^3)^3\nAdım 2: 2^5 * 2^(-4) * 2^9\nAdım 3: 2^(5 - 4 + 9)\nAdım 4: 2^(5 - 13)\nAdım 5: 2^(-8)\nÖğrenci ilk hatayı hangi adımda yapmıştır?",
+    "secenekler": {
+      "A": "Adım 1",
+      "B": "Adım 2",
+      "C": "Adım 3",
+      "D": "Adım 4",
+      "E": "Adım 5"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Öğrencinin çözümünü inceleyelim:\nAdım 1: 2^5 * (2^2)^(-2) * (2^3)^3 = 2^5 * 2^(-4) * 2^9 (Doğru, tüm tabanlar 2'ye çevrilmiş ve üssün üssü kuralı uygulanmış)\nAdım 2: 2^5 * 2^(-4) * 2^9 (Doğru, sadece bir önceki adımdan aktarım)\nAdım 3: 2^(5 - 4 + 9) (Doğru, üslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanmak üzere birleştirildi)\nAdım 4: 2^(5 - 4 + 9) ifadesinde üslerin toplamı 5 - 4 + 9 = 1 + 9 = 10 olmalıdır. Öğrenci burada 5 - 13 yazarak hata yapmıştır. Muhtemelen 4 + 9'u 13 olarak toplamış, ancak 5'ten çıkarmıştır.\nDoğrusu 2^(5-4+9) = 2^10 olmalıydı.\nBu nedenle ilk hata Adım 4'te yapılmıştır."
+  },
+  {
+    "id": "syn_0003",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki ifadelerden hangisi 16^(-3) * 4^5 işleminin sonucuna eşit DEĞİLDİR?",
+    "secenekler": {
+      "A": "2^(-12) * 2^10",
+      "B": "2^(-2)",
+      "C": "1/4",
+      "D": "0.25",
+      "E": "1/2"
+    },
+    "dogru_cevap": "E",
+    "cozum": "Öncelikle verilen işlemi hesaplayalım:\n16^(-3) * 4^5 = (2^4)^(-3) * (2^2)^5\n= 2^(-12) * 2^10\n= 2^(-12+10)\n= 2^(-2)\n= 1 / 2^2\n= 1/4\nŞimdi seçenekleri kontrol edelim:\nA) 2^(-12) * 2^10 = 2^(-2) (Eşittir)\nB) 2^(-2) (Eşittir)\nC) 1/4 (Eşittir)\nD) 0.25 (Eşittir, çünkü 1/4 = 0.25)\nE) 1/2 (Eşit değildir)\nBu nedenle 1/2, verilen işleme eşit değildir."
+  },
+  {
+    "id": "syn_0004",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "İki sayının çarpımı 2^10'dur. Sayılardan biri 4^3 olduğuna göre, diğer sayı kaçtır?",
+    "secenekler": {
+      "A": "2^2",
+      "B": "2^3",
+      "C": "2^4",
+      "D": "2^5",
+      "E": "2^6"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Çarpımı 2^10 olan iki sayıdan biri 4^3'tür. Diğer sayıyı 'x' ile gösterelim.\n4^3 * x = 2^10\nÖncelikle 4^3 ifadesini 2 tabanında yazalım:\n4^3 = (2^2)^3 = 2^(2*3) = 2^6\nŞimdi denklemimizi yeniden yazalım:\n2^6 * x = 2^10\n'x'i bulmak için her iki tarafı 2^6'ya bölelim:\nx = 2^10 / 2^6\nÜslü sayılarda bölme kuralına göre tabanlar aynıysa üsler çıkarılır:\nx = 2^(10-6)\nx = 2^4"
+  },
+  {
+    "id": "syn_0005",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir bakteri türü her 20 dakikada bir ikiye katlanmaktadır. Başlangıçta 2^5 tane bakteri bulunan bir ortamda 2 saat sonra toplam kaç bakteri olur?",
+    "secenekler": {
+      "A": "2^8",
+      "B": "2^9",
+      "C": "2^10",
+      "D": "2^11",
+      "E": "2^12"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Bakteriler her 20 dakikada bir ikiye katlanıyor.\n2 saat = 2 * 60 = 120 dakika.\n120 dakikada kaç defa ikiye katlanma olduğunu bulalım: 120 / 20 = 6 defa.\nYani, başlangıçtaki bakteri sayısı 2^6 katına çıkacaktır (her katlanma 2 ile çarpmak demektir, 6 defa katlandığında 2^6 ile çarpılır).\nBaşlangıçtaki bakteri sayısı = 2^5\n6 katlanma sonrası bakteri sayısı = 2^5 * 2^6\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\nToplam bakteri sayısı = 2^(5+6) = 2^11"
+  },
+  {
+    "id": "syn_0006",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki ifadelerden hangisi (1/9)^(-2) * 3^5 işleminin sonucuna eşittir?",
+    "secenekler": {
+      "A": "3^1",
+      "B": "3^3",
+      "C": "3^5",
+      "D": "3^7",
+      "E": "3^9"
+    },
+    "dogru_cevap": "E",
+    "cozum": "Verilen ifadeyi hesaplayalım:\n(1/9)^(-2) * 3^5\nÖnce (1/9)^(-2) ifadesini düzenleyelim:\n(1/9)^(-2) = (9^(-1))^(-2) = 9^(1*2) = 9^2\nŞimdi 9^2 ifadesini 3 tabanında yazalım:\n9^2 = (3^2)^2 = 3^(2*2) = 3^4\nŞimdi çarpma işlemini yapalım:\n3^4 * 3^5\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\n3^(4+5) = 3^9"
+  },
+  {
+    "id": "syn_0007",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir kenar uzunluğu 27 cm olan eşkenar üçgenin çevresi 3^x olarak ifade edilirse, x değeri kaçtır?",
+    "secenekler": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6",
+      "E": "7"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Eşkenar üçgenin bir kenar uzunluğu 27 cm'dir. Eşkenar üçgenin 3 kenarı olduğu için çevresi, bir kenar uzunluğunun 3 katıdır.\nÇevre = 3 * 27\n27 sayısını 3 tabanında yazalım: 27 = 3^3\nÇevre = 3^1 * 3^3\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\nÇevre = 3^(1+3) = 3^4\nSoruda çevre 3^x olarak ifade edildiğine göre, 3^x = 3^4 olur.\nBu durumda x = 4'tür."
+  },
+  {
+    "id": "syn_0008",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "A = 2^(-3) ve B = 4^2 olduğuna göre, A * B işleminin sonucu aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "1/2",
+      "B": "2",
+      "C": "4",
+      "D": "8",
+      "E": "16"
+    },
+    "dogru_cevap": "B",
+    "cozum": "A = 2^(-3) ve B = 4^2 verilmiştir.\nÖncelikle B ifadesini 2 tabanında yazalım:\nB = 4^2 = (2^2)^2 = 2^(2*2) = 2^4\nŞimdi A * B işlemini yapalım:\nA * B = 2^(-3) * 2^4\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\n2^(-3+4) = 2^1 = 2"
+  },
+  {
+    "id": "syn_0009",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir kenarı 3^x birim olan bir karenin alanı 3^8 birimkare olduğuna göre, x değeri kaçtır?",
+    "secenekler": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5",
+      "E": "6"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Karenin alanı = (Kenar uzunluğu)^2\nKenar uzunluğu = 3^x\nAlan = (3^x)^2\nÜslü sayılarda üssün üssü kuralına göre üsler çarpılır: (a^m)^n = a^(m*n)\nAlan = 3^(x*2) = 3^(2x)\nSoruda alan 3^8 olarak verilmiştir.\n3^(2x) = 3^8\nTabanlar eşit olduğu için üsler de eşit olmalıdır:\n2x = 8\nx = 8 / 2\nx = 4"
+  },
+  {
+    "id": "syn_0010",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki ifadelerden hangileri doğrudur?\nI. 2^3 * 2^(-5) = 1/4\nII. (3^2)^(-1) * 9^2 = 9\nIII. (-5)^2 * 5^(-3) = 1/5",
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum": "Her bir ifadeyi ayrı ayrı inceleyelim:\nI. 2^3 * 2^(-5)\n= 2^(3-5)\n= 2^(-2)\n= 1 / 2^2\n= 1/4 (Doğru)\n\nII. (3^2)^(-1) * 9^2\n= 3^(2*(-1)) * (3^2)^2\n= 3^(-2) * 3^(2*2)\n= 3^(-2) * 3^4\n= 3^(-2+4)\n= 3^2\n= 9 (Doğru)\n\nIII. (-5)^2 * 5^(-3)\nÖncelikle (-5)^2 ifadesi, taban negatif de olsa çift kuvvet olduğu için pozitif olur: (-5)^2 = 25\n= 25 * 5^(-3)\n25'i 5 tabanında yazalım: 25 = 5^2\n= 5^2 * 5^(-3)\n= 5^(2-3)\n= 5^(-1)\n= 1/5 (Doğru)\n\nBu durumda I, II ve III ifadelerinin hepsi doğrudur."
+  },
+  {
+    "id": "syn_0011",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir depoda başlangıçta 25 adet koli bulunmaktadır. Her kolinin içinde 5^2 adet paket, her paketin içinde ise 5^3 adet ürün vardır. Bu depodaki toplam ürün sayısını veren üslü ifade aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "5^5",
+      "B": "5^6",
+      "C": "5^7",
+      "D": "5^8",
+      "E": "5^9"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Toplam ürün sayısını bulmak için koli sayısı, her kolideki paket sayısı ve her paketteki ürün sayısını çarpmamız gerekir.\nKoli sayısı = 25\nPaket sayısı (her kolide) = 5^2\nÜrün sayısı (her pakette) = 5^3\nToplam ürün sayısı = Koli sayısı * Paket sayısı * Ürün sayısı\n25 sayısını 5 tabanında yazalım: 25 = 5^2\nToplam ürün sayısı = 5^2 * 5^2 * 5^3\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\nToplam ürün sayısı = 5^(2+2+3) = 5^7"
+  },
+  {
+    "id": "syn_0012",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir laboratuvarda, belirli bir madde miktarı her saatte 1/8 oranında azaldığı gözlemleniyor. Başlangıçta 2^9 gram madde bulunan bu ortamda 2 saat sonra kaç gram madde kalır?",
+    "secenekler": {
+      "A": "2^1",
+      "B": "2^2",
+      "C": "2^3",
+      "D": "2^4",
+      "E": "2^5"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Madde miktarı her saatte 1/8 oranında azalıyorsa, her saat sonunda madde miktarının 1/8'i kalır. Bu durum, her saat sonunda madde miktarının (1/8) ile çarpılması anlamına gelir.\nBaşlangıç miktarı = 2^9 gram.\n2 saat sonra = 2^9 * (1/8) * (1/8)\n(1/8) ifadesini 2 tabanında yazalım: 1/8 = 1/(2^3) = 2^(-3)\n2 saat sonra = 2^9 * 2^(-3) * 2^(-3)\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\nKalan madde miktarı = 2^(9 + (-3) + (-3))\n= 2^(9 - 3 - 3)\n= 2^(6 - 3)\n= 2^3"
+  },
+  {
+    "id": "syn_0013",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "( (-3)^2 )^(-3) * 9^4 işleminin sonucu aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "3^(-2)",
+      "B": "3^0",
+      "C": "3^2",
+      "D": "3^4",
+      "E": "3^6"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Verilen ifadeyi adım adım hesaplayalım:\n( (-3)^2 )^(-3) * 9^4\nÖncelikle parantez içindeki (-3)^2 ifadesini hesaplayalım. Negatif bir sayının çift kuvveti pozitiftir: (-3)^2 = 9\nİfade şimdi şöyle olur: (9)^(-3) * 9^4\nTabanlar aynı olduğu için üslü sayılarda çarpma kuralını uygulayabiliriz (üsleri toplarız):\n9^(-3+4) = 9^1 = 9\nAncak şıklarda 9 yok, hepsi 3 tabanında. 9'u 3 tabanında yazalım:\n9 = 3^2\nDolayısıyla, işlemin sonucu 3^2'dir."
+  },
+  {
+    "id": "syn_0014",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "x = (1/2)^(-3) ve y = 4^2 olduğuna göre, x * y çarpımının sonucu kaçtır?",
+    "secenekler": {
+      "A": "2^1",
+      "B": "2^3",
+      "C": "2^5",
+      "D": "2^7",
+      "E": "2^9"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Verilen x ve y değerlerini 2 tabanında ifade edelim:\nx = (1/2)^(-3)\n(1/2)^(-3) = (2^(-1))^(-3) = 2^( (-1)*(-3) ) = 2^3\ny = 4^2\ny = (2^2)^2 = 2^(2*2) = 2^4\nŞimdi x * y çarpımını hesaplayalım:\nx * y = 2^3 * 2^4\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\nx * y = 2^(3+4) = 2^7"
+  },
+  {
+    "id": "syn_0015",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki işlemlerden hangisinin sonucu diğerlerinden farklıdır?",
+    "secenekler": {
+      "A": "2^3 * 2^4",
+      "B": "4^2 * 2^3",
+      "C": "8 * 2^4",
+      "D": "16 * 2^2",
+      "E": "2^10 / 2^3"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Her bir seçeneğin sonucunu 2 tabanında hesaplayalım:\nA) 2^3 * 2^4 = 2^(3+4) = 2^7\nB) 4^2 * 2^3 = (2^2)^2 * 2^3 = 2^4 * 2^3 = 2^(4+3) = 2^7\nC) 8 * 2^4 = 2^3 * 2^4 = 2^(3+4) = 2^7\nD) 16 * 2^2 = 2^4 * 2^2 = 2^(4+2) = 2^6\nE) 2^10 / 2^3 = 2^(10-3) = 2^7\nDiğer seçeneklerin hepsi 2^7 sonucunu verirken, D seçeneği 2^6 sonucunu vermektedir. Bu nedenle farklı olan D seçeneğidir."
+  },
+  {
+    "id": "syn_0016",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir veri depolama biriminin kapasitesi 2^10 MB'tır. Bu birime her biri 2^4 MB büyüklüğünde olan dosyalardan kaç tane depolanabilir?",
+    "secenekler": {
+      "A": "2^2",
+      "B": "2^4",
+      "C": "2^6",
+      "D": "2^8",
+      "E": "2^14"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Toplam depolama kapasitesi 2^10 MB'tır.\nHer bir dosyanın büyüklüğü 2^4 MB'tır.\nDepolanabilecek dosya sayısını bulmak için toplam kapasiteyi bir dosyanın büyüklüğüne bölmemiz gerekir.\nDosya sayısı = (Toplam kapasite) / (Bir dosya büyüklüğü)\nDosya sayısı = 2^10 / 2^4\nÜslü sayılarda bölme kuralına göre tabanlar aynıysa üsler çıkarılır:\nDosya sayısı = 2^(10-4) = 2^6"
+  },
+  {
+    "id": "syn_0017",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki tablo, bir bitkinin haftalık boy uzamasını göstermektedir.\n\n| Hafta | Uzama Miktarı (cm) |\n|-------|--------------------|\n| 1     | 2^3                |\n| 2     | 4^2                |\n| 3     | (1/2)^(-3)         |\n\nBu bitkinin ilk 3 haftadaki toplam boy uzaması kaç cm'dir?",
+    "secenekler": {
+      "A": "2^3 + 2^4 + 2^3",
+      "B": "2^4 + 2^4 + 2^3",
+      "C": "3 * 2^4",
+      "D": "2^3 * 2^4 * 2^3",
+      "E": "2^3 + 2^4 + 2^2"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Toplam boy uzamasını bulmak için her haftaki uzama miktarlarını toplamamız gerekir.\n1. Hafta uzaması = 2^3 cm\n2. Hafta uzaması = 4^2 cm = (2^2)^2 = 2^4 cm\n3. Hafta uzaması = (1/2)^(-3) cm = (2^(-1))^(-3) = 2^3 cm\nToplam uzama = 2^3 + 2^4 + 2^3 cm\nBu bir toplama işlemidir ve üslü sayılarda toplama yaparken terimlerin değeri bulunur veya ortak çarpan parantezine alınır. Seçeneklere baktığımızda, A seçeneği direkt olarak bu toplamı ifade etmektedir.\n(2^3 = 8, 2^4 = 16. Toplam = 8+16+8 = 32 cm. Bu değer şıklarda üslü ifade olarak verilmediği için, ifadenin kendisi arandığı anlaşılır.)"
+  },
+  {
+    "id": "syn_0018",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "3^a = 27 ve 2^b = 1/16 olduğuna göre, a * b işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-12",
+      "B": "-8",
+      "C": "-4",
+      "D": "4",
+      "E": "8"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Öncelikle 'a' ve 'b' değerlerini bulalım:\n3^a = 27 ifadesinde 27'yi 3'ün kuvveti olarak yazarsak, 3^a = 3^3 olur. Buradan a = 3 bulunur.\n2^b = 1/16 ifadesinde 1/16'yı 2'nin kuvveti olarak yazarsak, 1/16 = 1/(2^4) = 2^(-4) olur. Buradan 2^b = 2^(-4) ve b = -4 bulunur.\nŞimdi a * b işleminin sonucunu hesaplayalım:\na * b = 3 * (-4) = -12"
+  },
+  {
+    "id": "syn_0019",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "2^x * 4^2 = 8^3 eşitliğini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6",
+      "E": "7"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Verilen eşitliği tüm ifadeleri 2 tabanında yazarak düzenleyelim:\n4^2 = (2^2)^2 = 2^(2*2) = 2^4\n8^3 = (2^3)^3 = 2^(3*3) = 2^9\nEşitliği yeniden yazalım:\n2^x * 2^4 = 2^9\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\n2^(x+4) = 2^9\nTabanlar eşit olduğu için üsler de eşit olmalıdır:\nx + 4 = 9\nx = 9 - 4\nx = 5"
+  },
+  {
+    "id": "syn_0020",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir okulda düzenlenen bir etkinlikte, her sınıf 3^2 öğrenci göndermiştir. Okulda 3^1 sınıf bulunmaktadır ve her öğrenci etkinliğe 3^0 TL bağışta bulunmuştur. Toplanan toplam bağış miktarını gösteren üslü ifade aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "3^2",
+      "B": "3^3",
+      "C": "3^4",
+      "D": "3^5",
+      "E": "3^6"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Toplam bağış miktarını bulmak için sınıf sayısı, her sınıftan gelen öğrenci sayısı ve her öğrencinin bağış miktarını çarpmamız gerekir.\nSınıf sayısı = 3^1\nHer sınıftan öğrenci sayısı = 3^2\nHer öğrencinin bağış miktarı = 3^0 (Unutmayalım ki, sıfır hariç bir sayının 0. kuvveti 1'e eşittir. Yani 3^0 = 1 TL)\nToplam bağış = (Sınıf sayısı) * (Her sınıftan öğrenci sayısı) * (Her öğrencinin bağış miktarı)\nToplam bağış = 3^1 * 3^2 * 3^0\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\nToplam bağış = 3^(1+2+0) = 3^3"
+  },
+  {
+    "id": "syn_0021",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir kütüphanede her biri 5^2 sayfa olan 5^3 adet kitap bulunmaktadır. Bu kitapların her biri 25^2 gram ağırlığında olduğuna göre, kütüphanedeki tüm kitapların toplam ağırlığı kaç gramdır?",
+    "secenekler": {
+      "A": "5^5",
+      "B": "5^7",
+      "C": "5^9",
+      "D": "5^11",
+      "E": "5^13"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Toplam kitap ağırlığını bulmak için kitap sayısını bir kitabın ağırlığı ile çarpmamız gerekir. 'Her biri 5^2 sayfa olan' bilgisi bu hesaplama için gereksizdir.\nKitap sayısı = 5^3\nBir kitabın ağırlığı = 25^2 gram\n25^2 ifadesini 5 tabanında yazalım: 25^2 = (5^2)^2 = 5^(2*2) = 5^4 gram.\nToplam ağırlık = Kitap sayısı * Bir kitabın ağırlığı\nToplam ağırlık = 5^3 * 5^4\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\nToplam ağırlık = 5^(3+4) = 5^7 gram."
+  },
+  {
+    "id": "syn_0022",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "3^(x-1) * 9^2 = 27^2 eşitliğini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Verilen eşitliği tüm ifadeleri 3 tabanında yazarak düzenleyelim:\n3^(x-1) (zaten 3 tabanında)\n9^2 = (3^2)^2 = 3^(2*2) = 3^4\n27^2 = (3^3)^2 = 3^(3*2) = 3^6\nEşitliği yeniden yazalım:\n3^(x-1) * 3^4 = 3^6\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\n3^((x-1)+4) = 3^6\n3^(x+3) = 3^6\nTabanlar eşit olduğu için üsler de eşit olmalıdır:\nx + 3 = 6\nx = 6 - 3\nx = 3"
+  },
+  {
+    "id": "syn_0023",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir dairenin yarıçapı 2^a birim, alanı ise pi * 4^3 birimkare olarak verilmiştir. Buna göre 'a' değeri kaçtır? (Pi sembolü pi olarak bırakılabilir)",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Dairenin alanı = pi * r^2 formülü ile bulunur. Burada yarıçap (r) = 2^a'dır.\nAlan = pi * (2^a)^2\nÜssün üssü kuralına göre (2^a)^2 = 2^(a*2) = 2^(2a)\nAlan = pi * 2^(2a)\nSoruda dairenin alanı pi * 4^3 olarak verilmiştir.\nBu iki ifadeyi eşitleyelim: pi * 2^(2a) = pi * 4^3\nHer iki taraftaki pi'leri sadeleştirebiliriz:\n2^(2a) = 4^3\nŞimdi 4^3 ifadesini 2 tabanında yazalım:\n4^3 = (2^2)^3 = 2^(2*3) = 2^6\nEşitliği yeniden yazalım:\n2^(2a) = 2^6\nTabanlar eşit olduğu için üsler de eşit olmalıdır:\n2a = 6\na = 6 / 2\na = 3"
+  },
+  {
+    "id": "syn_0024",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki ifadelerden hangisi 0.04 * 5^(-3) işleminin sonucuna eşittir?",
+    "secenekler": {
+      "A": "5^(-5)",
+      "B": "5^(-4)",
+      "C": "5^(-3)",
+      "D": "5^(-2)",
+      "E": "5^(-1)"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Verilen ifadeyi hesaplayalım:\n0.04 * 5^(-3)\nÖncelikle ondalık sayıyı kesir olarak ve sonra üslü ifade olarak yazalım:\n0.04 = 4/100 = 1/25\n1/25 ifadesini 5 tabanında yazalım: 1/25 = 1/(5^2) = 5^(-2)\nŞimdi çarpma işlemini yapalım:\n5^(-2) * 5^(-3)\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\n5^(-2 + (-3)) = 5^(-2-3) = 5^(-5)"
+  },
+  {
+    "id": "syn_0025",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir bilim insanı, mikroskop altında incelediği bir hücrenin boyutunu 2^(-4) mm olarak ölçmüştür. Bu hücreden 32 tanesini yan yana koyduğunda elde edilecek toplam uzunluk kaç mm olur?",
+    "secenekler": {
+      "A": "2^1",
+      "B": "2^2",
+      "C": "2^3",
+      "D": "2^4",
+      "E": "2^5"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Bir hücrenin boyutu = 2^(-4) mm\n32 tane hücrenin yan yana toplam uzunluğunu bulmak için bir hücrenin boyutunu 32 ile çarpmamız gerekir.\n32 sayısını 2 tabanında yazalım: 32 = 2^5\nToplam uzunluk = 2^(-4) * 2^5\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\nToplam uzunluk = 2^(-4+5) = 2^1 = 2 mm"
+  },
+  {
+    "id": "syn_0026",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki eşitliklerden hangisi veya hangileri doğrudur?\nI. (2^3)^2 * 4^(-1) = 2^4\nII. 5^0 * 125^(-1) = 1/25\nIII. (-3)^3 * 3^(-2) = -3",
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız III",
+      "C": "I ve II",
+      "D": "I ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Her bir ifadeyi ayrı ayrı inceleyelim:\nI. (2^3)^2 * 4^(-1)\n= 2^(3*2) * (2^2)^(-1)\n= 2^6 * 2^(-2)\n= 2^(6-2)\n= 2^4 (Doğru)\n\nII. 5^0 * 125^(-1)\n= 1 * (5^3)^(-1)\n= 1 * 5^(-3)\n= 1 / 5^3\n= 1 / 125. Ancak ifadede 1/25 denilmiştir. (Yanlış)\n\nIII. (-3)^3 * 3^(-2)\n= (-1 * 3)^3 * 3^(-2)\n= (-1)^3 * 3^3 * 3^(-2)\n= -1 * 3^(3-2)\n= -1 * 3^1\n= -3 (Doğru)\n\nBu durumda I ve III ifadeleri doğrudur."
+  },
+  {
+    "id": "syn_0027",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir evin güneş paneli sistemi, bir saatte ortalama 2^4 kW enerji üretmektedir. Bu sistem 16 saat boyunca çalıştığında kaç kW enerji üretir?",
+    "secenekler": {
+      "A": "2^6",
+      "B": "2^8",
+      "C": "2^10",
+      "D": "2^12",
+      "E": "2^16"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Bir saatte üretilen enerji = 2^4 kW\nÇalışma süresi = 16 saat\nToplam üretilen enerji = (Bir saatte üretilen enerji) * (Çalışma süresi)\n16 sayısını 2 tabanında yazalım: 16 = 2^4\nToplam üretilen enerji = 2^4 * 2^4\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\nToplam üretilen enerji = 2^(4+4) = 2^8 kW"
+  },
+  {
+    "id": "syn_0028",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "5^(-3) * 25^x = 1/5 eşitliğini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Verilen eşitliği tüm ifadeleri 5 tabanında yazarak düzenleyelim:\n5^(-3) (zaten 5 tabanında)\n25^x = (5^2)^x = 5^(2x)\n1/5 = 5^(-1)\nEşitliği yeniden yazalım:\n5^(-3) * 5^(2x) = 5^(-1)\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\n5^(-3+2x) = 5^(-1)\nTabanlar eşit olduğu için üsler de eşit olmalıdır:\n-3 + 2x = -1\n2x = -1 + 3\n2x = 2\nx = 1"
+  },
+  {
+    "id": "syn_0029",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir top, bırakıldığı yüksekliğin her defasında 1/3'ü kadar zıplamaktadır. Top 81 metreden bırakıldıktan sonra 3. kez yere çarpıp zıpladığında kaç metre yükselir?",
+    "secenekler": {
+      "A": "3^(-1)",
+      "B": "3^0",
+      "C": "3^1",
+      "D": "3^2",
+      "E": "3^3"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Topun bırakıldığı ilk yükseklik = 81 metre.\n81 metreyi 3 tabanında yazalım: 81 = 3^4.\nHer zıplamada yüksekliğin 1/3'ü kadar yükselir, yani her zıplamada yükseklik 1/3 ile çarpılır. 1/3 = 3^(-1).\n1. kez yere çarpıp zıpladıktan sonraki yükseklik = 3^4 * 3^(-1) = 3^(4-1) = 3^3 metre.\n2. kez yere çarpıp zıpladıktan sonraki yükseklik = 3^3 * 3^(-1) = 3^(3-1) = 3^2 metre.\n3. kez yere çarpıp zıpladıktan sonraki yükseklik = 3^2 * 3^(-1) = 3^(2-1) = 3^1 metre.\nBu nedenle top 3. kez yere çarpıp zıpladığında 3^1 metre yükselir."
+  },
+  {
+    "id": "syn_0030",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki çarpma işlemlerinden hangisinin sonucu 6^6 değildir?",
+    "secenekler": {
+      "A": "6^2 * 6^4",
+      "B": "(6^3)^2",
+      "C": "2^6 * 3^6",
+      "D": "36^3",
+      "E": "6^12 / 6^2"
+    },
+    "dogru_cevap": "E",
+    "cozum": "Her bir seçeneğin sonucunu hesaplayarak 6^6 olup olmadığını kontrol edelim:\nA) 6^2 * 6^4 = 6^(2+4) = 6^6 (Doğru)\nB) (6^3)^2 = 6^(3*2) = 6^6 (Doğru)\nC) 2^6 * 3^6 = (2*3)^6 = 6^6 (Doğru, üsler aynıysa tabanlar çarpılır)\nD) 36^3 = (6^2)^3 = 6^(2*3) = 6^6 (Doğru)\nE) 6^12 / 6^2 = 6^(12-2) = 6^10 (Yanlış, 6^6 değildir)\nBu nedenle E seçeneği 6^6 değildir."
+  },
+  {
+    "id": "syn_0031",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir küpün bir kenar uzunluğu 2^3 birimdir. Bu küpün hacmini veren üslü ifade aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "2^6",
+      "B": "2^7",
+      "C": "2^8",
+      "D": "2^9",
+      "E": "2^12"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Bir küpün hacmi bir kenar uzunluğunun küpüne (üçüncü kuvvetine) eşittir.\nKenar uzunluğu = 2^3 birim\nHacim = (Kenar uzunluğu)^3 = (2^3)^3\nÜslü sayılarda üssün üssü kuralına göre üsler çarpılır:\nHacim = 2^(3*3) = 2^9"
+  },
+  {
+    "id": "syn_0032",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir veri analisti, 10^3 adet veriyi her birinde 10^2 adet bilgi içeren gruplara ayırıyor. Her bir bilginin boyutu 10^(-1) byte olduğuna göre, bu gruplardaki toplam veri boyutunun bilimsel gösterimi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "10^2",
+      "B": "10^3",
+      "C": "10^4",
+      "D": "10^5",
+      "E": "10^6"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Bu gruplardaki toplam veri boyutunu bulmak için veri adedi, her gruptaki bilgi adedi ve her bilginin boyutunu çarpmamız gerekir.\nVeri adedi = 10^3\nHer gruptaki bilgi adedi = 10^2\nHer bilginin boyutu = 10^(-1) byte\nToplam veri boyutu = 10^3 * 10^2 * 10^(-1)\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\nToplam veri boyutu = 10^(3+2+(-1))\n= 10^(5-1)\n= 10^4\nBu zaten bilimsel gösterim kuralına uymaktadır (katsayı 1 olduğu için gösterilmez)."
+  },
+  {
+    "id": "syn_0033",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "İki sayının çarpımı 3^8'dir. Sayılardan biri 9^(-2) olduğuna göre, diğer sayı kaçtır?",
+    "secenekler": {
+      "A": "3^10",
+      "B": "3^12",
+      "C": "3^14",
+      "D": "3^16",
+      "E": "3^18"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Çarpımı 3^8 olan iki sayıdan biri 9^(-2)'dir. Diğer sayıyı 'x' ile gösterelim.\n9^(-2) * x = 3^8\nÖncelikle 9^(-2) ifadesini 3 tabanında yazalım:\n9^(-2) = (3^2)^(-2) = 3^(2*(-2)) = 3^(-4)\nŞimdi denklemimizi yeniden yazalım:\n3^(-4) * x = 3^8\n'x'i bulmak için her iki tarafı 3^(-4)'e bölelim:\nx = 3^8 / 3^(-4)\nÜslü sayılarda bölme kuralına göre tabanlar aynıysa üsler çıkarılır:\nx = 3^(8 - (-4))\nx = 3^(8+4)\nx = 3^12"
+  },
+  {
+    "id": "syn_0034",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki eşitliklerden hangileri yanlıştır?\nI. (1/2)^(-2) * 2^3 = 2^5\nII. (-4)^2 * 2^(-3) = 2^1\nIII. (3^1)^2 * (9)^(-1) = 3^1",
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "Yalnız III",
+      "D": "I ve II",
+      "E": "II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Her bir ifadeyi ayrı ayrı inceleyelim:\nI. (1/2)^(-2) * 2^3\n= (2^(-1))^(-2) * 2^3\n= 2^2 * 2^3\n= 2^(2+3)\n= 2^5 (Doğru)\n\nII. (-4)^2 * 2^(-3)\nÖncelikle (-4)^2 ifadesi, taban negatif de olsa çift kuvvet olduğu için pozitiftir: (-4)^2 = 16\n= 16 * 2^(-3)\n16'yı 2 tabanında yazalım: 16 = 2^4\n= 2^4 * 2^(-3)\n= 2^(4-3)\n= 2^1 (Doğru)\n\nIII. (3^1)^2 * (9)^(-1)\n= 3^(1*2) * (3^2)^(-1)\n= 3^2 * 3^(-2)\n= 3^(2-2)\n= 3^0 = 1. Ancak ifadede 3^1 olarak verilmiştir. 1 farklı 3^1 olduğundan bu ifade yanlıştır.\n\nBu durumda yalnız III ifadesi yanlıştır."
+  },
+  {
+    "id": "syn_0035",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir laboratuvarda, her 3 saatte bir bakteri sayısı 4 katına çıkmaktadır. Başlangıçta 2^6 bakteri bulunan bir deney tüpünde 9 saat sonra kaç bakteri olur?",
+    "secenekler": {
+      "A": "2^10",
+      "B": "2^12",
+      "C": "2^14",
+      "D": "2^16",
+      "E": "2^18"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Bakteri sayısı her 3 saatte bir 4 katına çıkmaktadır.\nToplam süre = 9 saat.\n9 saatte kaç defa 4 katına çıkma olacağını bulalım: 9 / 3 = 3 defa.\nYani, başlangıçtaki bakteri sayısı (4^3) katına çıkacaktır.\nBaşlangıçtaki bakteri sayısı = 2^6\n3 defa 4 katına çıkma sonrası bakteri sayısı = 2^6 * 4^3\n4^3 ifadesini 2 tabanında yazalım: 4^3 = (2^2)^3 = 2^(2*3) = 2^6\nToplam bakteri sayısı = 2^6 * 2^6\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\nToplam bakteri sayısı = 2^(6+6) = 2^12"
+  },
+  {
+    "id": "syn_0036",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "A = 2^(-1), B = 4^(-1) ve C = 8^(-1) olduğuna göre, A * B * C işleminin sonucu aşağıdaki değerlerden hangisine karşılık gelir?",
+    "secenekler": {
+      "A": "1/2",
+      "B": "1/4",
+      "C": "1/8",
+      "D": "1/32",
+      "E": "1/64"
+    },
+    "dogru_cevap": "E",
+    "cozum": "Öncelikle verilen A, B, C değerlerini 2 tabanında ifade edelim:\nA = 2^(-1)\nB = 4^(-1) = (2^2)^(-1) = 2^(-2)\nC = 8^(-1) = (2^3)^(-1) = 2^(-3)\nŞimdi A * B * C işlemini yapalım:\nA * B * C = 2^(-1) * 2^(-2) * 2^(-3)\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\nA * B * C = 2^(-1 + (-2) + (-3))\n= 2^(-1-2-3)\n= 2^(-6)\n2^(-6) = 1 / 2^6 = 1 / 64"
+  },
+  {
+    "id": "syn_0037",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir laboratuvarda, ışık şiddeti her 5 dakikada bir yarıya düşmektedir. Başlangıçta 16^2 birim şiddetinde olan ışık, 15 dakika sonra kaç birim şiddetinde olur?",
+    "secenekler": {
+      "A": "2^1",
+      "B": "2^2",
+      "C": "2^3",
+      "D": "2^4",
+      "E": "2^5"
+    },
+    "dogru_cevap": "E",
+    "cozum": "Işık şiddeti her 5 dakikada bir yarıya düşmektedir, yani her 5 dakikada 1/2 ile çarpılır.\nToplam süre = 15 dakika.\n15 dakikada kaç defa yarıya düşme olacağını bulalım: 15 / 5 = 3 defa.\nBaşlangıçtaki ışık şiddeti = 16^2 birim.\n16^2 ifadesini 2 tabanında yazalım: 16^2 = (2^4)^2 = 2^(4*2) = 2^8.\n3 defa yarıya düşme sonrası ışık şiddeti = 2^8 * (1/2) * (1/2) * (1/2)\n(1/2) ifadesi 2^(-1) olarak yazılabilir.\nKalan ışık şiddeti = 2^8 * 2^(-1) * 2^(-1) * 2^(-1)\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\nKalan ışık şiddeti = 2^(8 + (-1) + (-1) + (-1))\n= 2^(8 - 1 - 1 - 1)\n= 2^(8 - 3)\n= 2^5"
+  },
+  {
+    "id": "syn_0038",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir tohum ekildikten sonra her gün 2 katına çıkmaktadır. Başlangıçta 2 cm boyunda olan bir tohum 5 gün sonra kaç cm boyunda olur?",
+    "secenekler": {
+      "A": "2^5",
+      "B": "2^6",
+      "C": "2^7",
+      "D": "2^8",
+      "E": "2^9"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Başlangıçtaki tohumun boyu = 2 cm = 2^1 cm.\nHer gün 2 katına çıkmaktadır. Bu, her gün sonunda 2 ile çarpıldığı anlamına gelir.\n5 gün sonra, tohumun boyu 2^5 katına çıkacaktır.\n5 gün sonraki boy = (Başlangıç boyu) * (2^5)\n5 gün sonraki boy = 2^1 * 2^5\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\n5 gün sonraki boy = 2^(1+5) = 2^6 cm"
+  },
+  {
+    "id": "syn_0039",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "X = ((-2)^3)^2 ve Y = 4^(-2) olduğuna göre, X * Y işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1/16",
+      "B": "1/8",
+      "C": "1/4",
+      "D": "1/2",
+      "E": "4"
+    },
+    "dogru_cevap": "E",
+    "cozum": "Öncelikle X ve Y değerlerini hesaplayalım:\nX = ((-2)^3)^2\nİlk olarak parantez içindeki (-2)^3 işlemini yapalım: (-2)^3 = -8\nDaha sonra (-8)^2 işlemini yapalım: (-8)^2 = 64\n64'ü 2 tabanında yazalım: 64 = 2^6\nY = 4^(-2)\n4^(-2) ifadesini 2 tabanında yazalım: (2^2)^(-2) = 2^(2*(-2)) = 2^(-4)\nŞimdi X * Y çarpımını hesaplayalım:\nX * Y = 2^6 * 2^(-4)\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\nX * Y = 2^(6+(-4)) = 2^(6-4) = 2^2\n2^2 = 4"
+  },
+  {
+    "id": "syn_0040",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Çarpma Kuralı",
+    "zorluk": "orta",
+    "soru": "Bir bilgisayar oyunu için geliştirilen sanal dünyada, her bölge 3^3 adet kasaba içeriyor. Her kasabada 9^1 adet köy, her köyde ise 3^(-1) adet ev bulunmaktadır. Bu sanal dünyadaki toplam ev sayısını veren üslü ifade aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "3^2",
+      "B": "3^3",
+      "C": "3^4",
+      "D": "3^5",
+      "E": "3^6"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Toplam ev sayısını bulmak için bölgedeki kasaba sayısı, her kasabadaki köy sayısı ve her köydeki ev sayısını çarpmamız gerekir. (Soru 'bir bölge' için toplam ev sayısını sormaktadır, eğer sanal dünyada birden fazla bölge olsaydı bu bilgi de verilirdi.)\nHer bölgede kasaba sayısı = 3^3\nHer kasabada köy sayısı = 9^1\nHer köyde ev sayısı = 3^(-1)\n9^1 ifadesini 3 tabanında yazalım: 9^1 = (3^2)^1 = 3^2\nToplam ev sayısı = (Kasaba sayısı) * (Köy sayısı) * (Ev sayısı)\nToplam ev sayısı = 3^3 * 3^2 * 3^(-1)\nÜslü sayılarda çarpma kuralına göre tabanlar aynıysa üsler toplanır:\nToplam ev sayısı = 3^(3+2+(-1))\n= 3^(5-1)\n= 3^4"
+  }
+]

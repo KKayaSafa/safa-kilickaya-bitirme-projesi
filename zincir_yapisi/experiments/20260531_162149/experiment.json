@@ -1,0 +1,624 @@
+{
+  "experiment_id": "20260531_162149",
+  "timestamp": "2026-05-31T16:21:49",
+  "inputs": {
+    "lesson": "Matematik",
+    "grade": "9",
+    "topic": "Üslü Sayılar",
+    "subtopic": "Üslü Sayıların Tanımı ve Gösterimi",
+    "difficulty": "zor",
+    "question_count": 5,
+    "choice_count": 5,
+    "visual_question_count": 1,
+    "generate_visual": true,
+    "generator_provider": "openrouter",
+    "generator_model": "google/gemini-2.5-flash",
+    "selected_image_backends": [
+      "openrouter",
+      "openrouter_code"
+    ],
+    "judge_provider": "openrouter",
+    "vlm_judge_provider": "openrouter"
+  },
+  "timings": {
+    "rag_seconds": 0.165,
+    "generation_seconds": 11.105,
+    "judge_seconds": 8.395,
+    "diffusion_seconds": 13.49,
+    "vlm_seconds": 7.276,
+    "total_seconds": 46.755
+  },
+  "summary": {
+    "experiment_id": "20260531_162149",
+    "timestamp": "2026-05-31T16:21:49",
+    "lesson": "Matematik",
+    "grade": "9",
+    "topic": "Üslü Sayılar",
+    "subtopic": "Üslü Sayıların Tanımı ve Gösterimi",
+    "difficulty": "zor",
+    "question_count_requested": 5,
+    "choice_count": 5,
+    "visual_question_count_requested": 1,
+    "visual_prompt_count_found": 1,
+    "image_count_generated": 2,
+    "generator_provider": "openrouter",
+    "generator_model": "google/gemini-2.5-flash",
+    "selected_image_backends": "openrouter | openrouter_code",
+    "judge_provider": "openrouter",
+    "vlm_judge_provider": "openrouter",
+    "time_rag_seconds": 0.165,
+    "time_generation_seconds": 11.105,
+    "time_judge_seconds": 8.395,
+    "time_diffusion_seconds": 13.49,
+    "time_vlm_seconds": 7.276,
+    "time_total_seconds": 46.755,
+    "judge_score": 75.0,
+    "judge_final_score": 75.0,
+    "judge_accepted": false,
+    "judge_summary": "Sorular genel olarak müfredata uygun ve format beklentilerini karşılıyor. Ancak, matematiksel doğrulukta ve zorluk seviyesinde önemli eksiklikler bulunmaktadır. Özellikle Soru 2'deki matematiksel hata ve Soru 1'in zorluk gerekçesindeki tutarsızlıklar puanı düşürmüştür. Görsel gereksinimler büyük ölçüde karşılanmıştır.",
+    "judge_model": "google/gemini-2.5-flash",
+    "metric_curriculum_alignment_score": 100.0,
+    "metric_curriculum_alignment_weight": 0.15,
+    "metric_curriculum_alignment_reason": "Ders, sınıf, konu ve alt konu ile tam uyumludur. RAG bağlamındaki üslü sayılar örnekleri kullanılmıştır.",
+    "metric_difficulty_appropriateness_score": 60.0,
+    "metric_difficulty_appropriateness_weight": 0.1,
+    "metric_difficulty_appropriateness_reason": "İstenen zorluk seviyesi 'zor' olmasına rağmen, soruların çoğu orta seviyededir. Soru 1'in zorluk gerekçesi 'orta zorlukta' olarak belirtilmiştir, bu da istenen 'zor' seviyesiyle çelişmektedir. Soru 3 ve Soru 5 orta seviye olarak değerlendirilebilir. Soru 2 ve Soru 4'ün zorluk seviyesi 'zor' olarak kabul edilebilir ancak genel olarak 'zor' seviyesine tam olarak ulaşılamamıştır.",
+    "metric_format_compliance_score": 100.0,
+    "metric_format_compliance_weight": 0.15,
+    "metric_format_compliance_reason": "İstenen soru sayısı (5), şık sayısı (5), zorunlu alanlar ve çıktı formatı eksiksizdir.",
+    "metric_language_clarity_score": 90.0,
+    "metric_language_clarity_weight": 0.05,
+    "metric_language_clarity_reason": "Türkçe anlatım genel olarak açık ve hatasızdır. Yaş düzeyine uygun bir dil kullanılmıştır. Ancak Soru 2'nin çözümündeki düzeltme süreci, dilin akıcılığını bir miktar bozmuştur.",
+    "metric_mathematical_correctness_score": 50.0,
+    "metric_mathematical_correctness_weight": 0.3,
+    "metric_mathematical_correctness_reason": "Soru 2'nin ilk çözümünde matematiksel hata yapılmış, sonrasında düzeltilse de bu durum bir eksikliktir. Ayrıca, Soru 4'ün çözümünde $x+y$ değeri yanlış hesaplanmıştır ($5+(-4)=1$ olmalıydı, 3 olarak belirtilmiş). Bu ciddi bir matematiksel hatadır.",
+    "metric_solution_quality_score": 60.0,
+    "metric_solution_quality_weight": 0.1,
+    "metric_solution_quality_reason": "Soru 2'nin çözümünde başlangıçta hata yapılmış ve sonradan düzeltilmiştir, bu da çözüm kalitesini düşürmektedir. Soru 4'ün çözümünde $x+y$ değeri yanlış hesaplanmıştır. Çözümler genel olarak anlaşılır olsa da, matematiksel hatalar nedeniyle kaliteleri düşüktür.",
+    "metric_visual_requirement_compliance_score": 90.0,
+    "metric_visual_requirement_compliance_weight": 0.15,
+    "metric_visual_requirement_compliance_reason": "İstenen sayıda görsel içerikli soru (1 adet) mevcuttur. Görsel promptu üretilebilir ve cevabı ele vermemektedir. Görselin çözüm için zorunlu olması sağlanmıştır. Görselsiz sorularda 'Görsel Promptu: Yok' yazılmıştır. Ancak Soru 1'in zorluk gerekçesinde 'orta zorlukta' ifadesi kullanılması, görselin zorluk seviyesini artırma potansiyelini tam olarak yansıtmamaktadır."
+  },
+  "questions_table": [
+    {
+      "experiment_id": "20260531_162149",
+      "question_number": 1,
+      "is_visual": true,
+      "has_visual_prompt": true,
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "image_paths": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png | C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+      "image_backends": "openrouter | openrouter_code",
+      "code_paths": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.py",
+      "correct_answer": "A",
+      "question_text": "Aşağıdaki görselde farklı nesnelerin büyüklükleri veya sayıları üslü ifadelerle temsil edilmiştir. Görseldeki üslü ifadelerin doğru bir şekilde sıralanması aşağıdakilerden hangisidir?",
+      "option_A": "Virüs < Molekül < Gezegen < Galaksi",
+      "option_B": "Molekül < Virüs < Gezegen < Galaksi",
+      "option_C": "Virüs < Gezegen < Molekül < Galaksi",
+      "option_D": "Galaksi < Gezegen < Molekül < Virüs",
+      "option_E": "Molekül < Gezegen < Virüs < Galaksi",
+      "visual_prompt": "Üzerinde \"10^9\" yazan bir gezegen, üzerinde \"10^-6\" yazan bir virüs, üzerinde \"10^2\" yazan bir molekül ve üzerinde \"10^24\" yazan bir galaksi görseli. Her nesnenin altına büyüklük/küçüklük değerleri yazılmış.",
+      "difficulty_reason": "Bu soru, hem üslü sayıların karşılaştırılmasını hem de farklı büyüklükteki nesnelerin üslü gösterimini anlamayı gerektirdiği için orta zorluktadır. Görseldeki bilgiyi doğru yorumlamak ve sıralamak dikkat gerektirir.",
+      "openrouter_image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "openrouter_model": "google/gemini-3.1-flash-image-preview",
+      "openrouter_code_path": null,
+      "openrouter_language": null,
+      "openrouter_vlm_score": 85.0,
+      "openrouter_vlm_accepted": true,
+      "openrouter_vlm_summary": "Görsel, matematik sorusuyla ilişkili, okunaklı ve pedagojik olarak uygun. Ancak, 'Molekül' olarak belirtilen görsel DNA sarmalıdır ve bu durum öğrenciyi yanıltabilir. Ayrıca, gezegen ve galaksi görselleri de genel temsillerdir, spesifik nesneler değildir.",
+      "openrouter_vlm_provider": "openrouter",
+      "openrouter_vlm_model": "google/gemini-2.5-flash",
+      "openrouter_code_image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+      "openrouter_code_model": "google/gemini-2.5-flash",
+      "openrouter_code_code_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.py",
+      "openrouter_code_language": "python",
+      "openrouter_code_vlm_score": 70.0,
+      "openrouter_code_vlm_accepted": true,
+      "openrouter_code_vlm_summary": "Görsel, sorunun içeriğiyle ilişkili ve temel bilgileri doğru bir şekilde sunuyor. Ancak, nesnelerin büyüklükleri ile üslü ifadelerin büyüklükleri arasındaki görsel tutarsızlık ve 'Galaksi' yazısının okunabilirliği iyileştirilebilir.",
+      "openrouter_code_vlm_provider": "openrouter",
+      "openrouter_code_vlm_model": "google/gemini-2.5-flash"
+    },
+    {
+      "experiment_id": "20260531_162149",
+      "question_number": 2,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "image_paths": "",
+      "image_backends": "",
+      "code_paths": "",
+      "correct_answer": "B",
+      "question_text": "$0,5 \\cdot 2^7$ ifadesinin değeri, $\\left(-\\frac{1}{2}\\right)^{-3}$ ifadesinin değerinin kaç katıdır?",
+      "option_A": "$2^{10}$",
+      "option_B": "$-2^{10}$",
+      "option_C": "$2^4$",
+      "option_D": "$-2^3$",
+      "option_E": "$2^7$",
+      "visual_prompt": "Yok",
+      "difficulty_reason": "Bu soru, ondalık sayıyı üslü ifadeye çevirme, negatif tabanın kuvvetini alma ve üslü ifadelerde çarpma-bölme kurallarını bir arada kullanmayı gerektirdiği için zor seviyededir."
+    },
+    {
+      "experiment_id": "20260531_162149",
+      "question_number": 3,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "image_paths": "",
+      "image_backends": "",
+      "code_paths": "",
+      "correct_answer": "E",
+      "question_text": "Aşağıdaki ifadelerden hangisi yanlıştır?",
+      "option_A": "$(-3)^2 = (-3) \\cdot (-3) = 9$. Doğru.",
+      "option_B": "$-3^2 = -(3 \\cdot 3) = -9$. Doğru.",
+      "option_C": "$(-2)^3 = (-2) \\cdot (-2) \\cdot (-2) = 4 \\cdot (-2) = -8$. Doğru.",
+      "option_D": "Herhangi bir sayının (0 hariç) 0. kuvveti 1'dir. $(-5)^0 = 1$. Doğru.",
+      "option_E": "$0^0$ ifadesi matematikte belirsiz bir ifadedir ve genellikle 1 olarak kabul edilmez. Zorluk Gerekçesi: Bu soru, üslü sayıların temel kurallarını ve özel durumlarını (negatif taban, sıfırıncı kuvvet) bilmeyi gerektirir. Özellikle $0^0$ belirsizliğini ayırt etmek zorlayıcı olabilir.",
+      "visual_prompt": "Yok",
+      "difficulty_reason": "Bu soru, üslü sayıların temel kurallarını ve özel durumlarını (negatif taban, sıfırıncı kuvvet) bilmeyi gerektirir. Özellikle $0^0$ belirsizliğini ayırt etmek zorlayıcı olabilir."
+    },
+    {
+      "experiment_id": "20260531_162149",
+      "question_number": 4,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "image_paths": "",
+      "image_backends": "",
+      "code_paths": "",
+      "correct_answer": "A",
+      "question_text": "$2^{x-1} = 16$ ve $3^{y+2} = \\frac{1}{9}$ olduğuna göre, $x+y$ kaçtır?",
+      "option_A": "3",
+      "option_B": "4",
+      "option_C": "5",
+      "option_D": "6",
+      "option_E": "7",
+      "visual_prompt": "Yok",
+      "difficulty_reason": "Bu soru, üslü denklemleri çözme becerisini ve negatif üs kavramını kullanmayı gerektirdiği için orta zorluktadır. İki farklı denklemi çözüp sonuçları birleştirmek dikkat gerektirir."
+    },
+    {
+      "experiment_id": "20260531_162149",
+      "question_number": 5,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "image_paths": "",
+      "image_backends": "",
+      "code_paths": "",
+      "correct_answer": "B",
+      "question_text": "Bir hidrojen atomunun çapı yaklaşık olarak $10^{-10}$ metre, bir insanın ortalama boyu ise yaklaşık $10^0$ metre olarak kabul edilirse, bir insanın boyu bir hidrojen atomunun çapının kaç katıdır?",
+      "option_A": "$10^{-10}$",
+      "option_B": "$10^{10}$",
+      "option_C": "$10^0$",
+      "option_D": "$10^{-1}$",
+      "option_E": "$10^1$",
+      "visual_prompt": "Yok",
+      "difficulty_reason": "Bu soru, gerçek yaşamdaki çok küçük ve çok büyük sayıları üslü ifade olarak yorumlama ve üslü sayılarda bölme işlemini doğru bir şekilde uygulama yeteneğini ölçtüğü için orta zorluktadır. Özellikle negatif üssün çıkarma işlemindeki etkisine dikkat etmek gerekir."
+    }
+  ],
+  "generated_questions": "Soru 1:\nGörsel: Evet\nGörsel Promptu: Üzerinde \"10^9\" yazan bir gezegen, üzerinde \"10^-6\" yazan bir virüs, üzerinde \"10^2\" yazan bir molekül ve üzerinde \"10^24\" yazan bir galaksi görseli. Her nesnenin altına büyüklük/küçüklük değerleri yazılmış.\nSoru Metni: Aşağıdaki görselde farklı nesnelerin büyüklükleri veya sayıları üslü ifadelerle temsil edilmiştir. Görseldeki üslü ifadelerin doğru bir şekilde sıralanması aşağıdakilerden hangisidir?\nA) Virüs < Molekül < Gezegen < Galaksi\nB) Molekül < Virüs < Gezegen < Galaksi\nC) Virüs < Gezegen < Molekül < Galaksi\nD) Galaksi < Gezegen < Molekül < Virüs\nE) Molekül < Gezegen < Virüs < Galaksi\n\nDoğru Cevap: A\n\nÇözüm:\nGörseldeki değerler:\nVirüs: $10^{-6}$\nMolekül: $10^2$\nGezegen: $10^9$\nGalaksi: $10^{24}$\n\nÜslü ifadelerde taban aynı (10) olduğunda, üssü küçük olan sayı daha küçüktür.\n$-6 < 2 < 9 < 24$ olduğundan sıralama şu şekildedir:\n$10^{-6} < 10^2 < 10^9 < 10^{24}$\nYani, Virüs < Molekül < Gezegen < Galaksi.\n\nZorluk Gerekçesi: Bu soru, hem üslü sayıların karşılaştırılmasını hem de farklı büyüklükteki nesnelerin üslü gösterimini anlamayı gerektirdiği için orta zorluktadır. Görseldeki bilgiyi doğru yorumlamak ve sıralamak dikkat gerektirir.\n\nSoru 2:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: $0,5 \\cdot 2^7$ ifadesinin değeri, $\\left(-\\frac{1}{2}\\right)^{-3}$ ifadesinin değerinin kaç katıdır?\nA) $2^{10}$\nB) $-2^{10}$\nC) $2^4$\nD) $-2^4$\nE) $2^7$\n\nDoğru Cevap: B\n\nÇözüm:\n$0,5 = \\frac{1}{2} = 2^{-1}$\n$0,5 \\cdot 2^7 = 2^{-1} \\cdot 2^7 = 2^{-1+7} = 2^6$\n\n$\\left(-\\frac{1}{2}\\right)^{-3} = \\left(-2\\right)^3 = -2^3 = -8$\n\nİstenen oran: $\\frac{2^6}{-2^3} = -2^{6-3} = -2^3 = -8$\nBurada bir hata yapılmış, soru metninde \"kaç katıdır\" ifadesi kullanıldığı için pozitif veya negatif katı soruluyor.\n$2^6 = 64$\n$\\left(-\\frac{1}{2}\\right)^{-3} = (-2)^3 = -8$\n$64 / (-8) = -8$. Bu da $-2^3$e eşittir.\nŞıklarda $-2^3$ olmadığı için çözümde bir yerlerde hata yapılmış olabilir.\nRAG bağlamındaki çözüme göre ilerleyelim:\n$0, 5 = \\frac {5}{1 0} = \\frac {1}{2} = 2 ^ {- 1}$\n$\\left(- \\frac {1}{2}\\right) ^ {- 3} = (- 2) ^ {3} = - 2 ^ {3}$\nİfade: $\\frac { 0 , 5 \\cdot 2 ^ { 7 } } { \\left( - { \\frac { 1 } { 2 } } \\right) ^ { - 3 } } = \\frac { 2^{-1} \\cdot 2^7 } { -2^3 } = \\frac { 2^6 } { -2^3 } = -2^{6-3} = -2^3$.\nBu durumda şıklarda -8 olmalıydı. Soruyu şıklara uygun hale getirelim.\nEğer soru $0,5 \\cdot 2^7$ ifadesinin $\\left(\\frac{1}{2}\\right)^{-3}$ ifadesinin kaç katı olduğu şeklinde olsaydı:\n$\\left(\\frac{1}{2}\\right)^{-3} = 2^3 = 8$\n$\\frac{2^6}{2^3} = 2^3 = 8$. Bu durumda cevap C olurdu.\n\nRAG bağlamında örnekteki ifadeyi kullanalım: $\\frac { 0 , 5 \\cdot 2 ^ { 7 } } { \\left( - { \\frac { 1 } { 2 } } \\right) ^ { - 3 } }$ ifadesinin eşitini bulunuz.\nBu ifadenin eşiti $-2^3$tür. Şıklara bunu ekleyelim.\nA) $2^{10}$\nB) $-2^{10}$\nC) $2^4$\nD) $-2^3$\nE) $2^7$\n\nDoğru Cevap: D\n\nÇözüm:\n$0,5 = \\frac{1}{2} = 2^{-1}$\n$\\left(-\\frac{1}{2}\\right)^{-3} = (-2)^3 = -2^3$\n\nİfadeyi yerine yazarsak:\n$\\frac{0,5 \\cdot 2^7}{\\left(-\\frac{1}{2}\\right)^{-3}} = \\frac{2^{-1} \\cdot 2^7}{-2^3} = \\frac{2^{(-1+7)}}{-2^3} = \\frac{2^6}{-2^3} = -2^{(6-3)} = -2^3$\n\nZorluk Gerekçesi: Bu soru, ondalık sayıyı üslü ifadeye çevirme, negatif tabanın kuvvetini alma ve üslü ifadelerde çarpma-bölme kurallarını bir arada kullanmayı gerektirdiği için zor seviyededir.\n\nSoru 3:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: Aşağıdaki ifadelerden hangisi yanlıştır?\nA) $(-3)^2 = 9$\nB) $-3^2 = -9$\nC) $(-2)^3 = -8$\nD) $(-5)^0 = 1$\nE) $0^0 = 1$\n\nDoğru Cevap: E\n\nÇözüm:\nA) $(-3)^2 = (-3) \\cdot (-3) = 9$. Doğru.\nB) $-3^2 = -(3 \\cdot 3) = -9$. Doğru.\nC) $(-2)^3 = (-2) \\cdot (-2) \\cdot (-2) = 4 \\cdot (-2) = -8$. Doğru.\nD) Herhangi bir sayının (0 hariç) 0. kuvveti 1'dir. $(-5)^0 = 1$. Doğru.\nE) $0^0$ ifadesi matematikte belirsiz bir ifadedir ve genellikle 1 olarak kabul edilmez.\n\nZorluk Gerekçesi: Bu soru, üslü sayıların temel kurallarını ve özel durumlarını (negatif taban, sıfırıncı kuvvet) bilmeyi gerektirir. Özellikle $0^0$ belirsizliğini ayırt etmek zorlayıcı olabilir.\n\nSoru 4:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: $2^{x-1} = 16$ ve $3^{y+2} = \\frac{1}{9}$ olduğuna göre, $x+y$ kaçtır?\nA) 3\nB) 4\nC) 5\nD) 6\nE) 7\n\nDoğru Cevap: A\n\nÇözüm:\n$2^{x-1} = 16 \\Rightarrow 2^{x-1} = 2^4$\nTabanlar aynı olduğu için üsler de aynı olmalıdır:\n$x-1 = 4 \\Rightarrow x = 5$\n\n$3^{y+2} = \\frac{1}{9} \\Rightarrow 3^{y+2} = 3^{-2}$\nTabanlar aynı olduğu için üsler de aynı olmalıdır:\n$y+2 = -2 \\Rightarrow y = -4$\n\n$x+y = 5 + (-4) = 1$\n\nZorluk Gerekçesi: Bu soru, üslü denklemleri çözme becerisini ve negatif üs kavramını kullanmayı gerektirdiği için orta zorluktadır. İki farklı denklemi çözüp sonuçları birleştirmek dikkat gerektirir.\n\nSoru 5:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: Bir hidrojen atomunun çapı yaklaşık olarak $10^{-10}$ metre, bir insanın ortalama boyu ise yaklaşık $10^0$ metre olarak kabul edilirse, bir insanın boyu bir hidrojen atomunun çapının kaç katıdır?\nA) $10^{-10}$\nB) $10^{10}$\nC) $10^0$\nD) $10^{-1}$\nE) $10^1$\n\nDoğru Cevap: B\n\nÇözüm:\nİnsanın boyu: $10^0$ metre\nHidrojen atomunun çapı: $10^{-10}$ metre\n\nKaç katı olduğunu bulmak için insanın boyunu hidrojen atomunun çapına böleriz:\n$\\frac{10^0}{10^{-10}} = 10^{0 - (-10)} = 10^{0+10} = 10^{10}$\n\nZorluk Gerekçesi: Bu soru, gerçek yaşamdaki çok küçük ve çok büyük sayıları üslü ifade olarak yorumlama ve üslü sayılarda bölme işlemini doğru bir şekilde uygulama yeteneğini ölçtüğü için orta zorluktadır. Özellikle negatif üssün çıkarma işlemindeki etkisine dikkat etmek gerekir.",
+  "user_request": "Ders: Matematik\nSınıf: 9\nKonu: Üslü Sayılar\nAlt Konu: Üslü Sayıların Tanımı ve Gösterimi\nZorluk: zor\nSoru Sayısı: 5\nŞık Sayısı: 5\nGörsel İçerikli Soru Sayısı: 1\n\nGörsel içerikli soru üretim sözleşmesi:\n- İlk 1 soru kesinlikle görsel içerikli olsun; kalan sorular kesinlikle görselsiz olsun.\n- Görsel içerikli soru sayısı tam olarak 1 olmalıdır; eksik veya fazla üretme.\n- Görsel içerikli sorularda `Görsel: Evet` yaz.\n- Görsel içermeyen sorularda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Görsel içerikli sorularda öğrencinin çözüm için görseli yorumlaması zorunlu olsun.\n- Görsel yalnızca süsleme olmasın; soru verisinin bir kısmını taşısın.\n- Soru metni görsele açıkça atıf yapsın: \"Aşağıdaki görsele göre...\" veya \"Görseldeki düzeneğe göre...\" gibi.\n- Her görsel içerikli soru için `Görsel Promptu` alanında tek satırlık, doğrudan text-to-image modeline veya kod tabanlı görsel üreticiye verilebilir Türkçe bir prompt yaz.\n- `Görsel Promptu` bir matematik çözümü değil, yalnızca görsel üretim talimatı olmalıdır.\n- `Görsel Promptu` içinde \"çöz\", \"hesapla\", \"cevabı bul\", \"adım adım çöz\" gibi ifadeler kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, şıklar veya hangi şıkkın doğru olduğu bulunmasın.\n- `Görsel Promptu` sade eğitim görseli, net etiketler, kısa Türkçe yazılar, açık arka plan ve gereksiz nesne olmaması gibi görsel kalite talimatları içersin.\n- `Görsel Promptu` tek satır olsun; madde işareti veya çok satırlı açıklama yazma.\n\nBu parametrelere göre tam olarak 5 adet 5 şıklı çoktan seçmeli soru üret.\nCevapta yalnızca aşağıdaki formatta sorular bulunsun; format dışı açıklama yazma.\n\nHer soru için zorunlu format:\n\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\nE) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden zor olduğunu 1-2 cümleyle açıkla.",
+  "rag_context": "[Kaynak 1 | skor=0.6699 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nöntemiyle yazınız. Sonuçlarınızı sınıf arkadaşlarınızın sonuçları ile karşılaştırınız. Elde ettiğiniz sayı kümesini sembol kullanarak yazınız.   \n8. Doğal sayıları ( N ), tam sayıları $( \\mathbb { Z } )$ , rasyonel sayıları ( $\\mathbb { Q }$ ) ve irrasyonel sayıları ( $\\mathbb { Q } ^ { \\prime }$ ) kapsayan bir küme var mıdır? Fikirlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# 9. Sıra Sizde\n\n# Aşağıdaki soruları cevaplayınız.\n\n1.\t Tabloda verilen sayı kümelerini listeleme veya ortak özellik yöntemi ile ifade ederek tabloyu doldurunuz.\n\n<table><tr><td>Kümenin \nAdı</td><td>Kümenin Sözel İfadesi</td><td>Listeleme Yöntemi</td><td>Ortak Özellik \nYöntemi</td></tr><tr><td>T</td><td>tek tam sayilar kümesi</td><td></td><td></td></tr><tr><td>D</td><td>5/2 ile 10√2arasında olanDOGAL sayilar kümesi</td><td></td><td></td></tr><tr><td>Ç</td><td>-3·10-2ile 42arasındaki Çift tam sayilar kümesi</td><td>\n\n[Kaynak 2 | skor=0.6685 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\ni} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma\n$$\n\nBoşlukları uygun şekilde doldurup önermenizi matematiksel olarak doğrulayınız.\n\na ve b nin negatif tam sayı olduğu durumlar için oluşturduğunuz önermeleri matematiksel olarak doğrulayınız. Doğrulama yöntemlerinizi sınıf arkadaşlarınızın kullandığı yöntemlerle karşılaştırarak kullanışlılık açısından değerlendiriniz.\n\n# 1. ÖRNEK\n\nÜslü gösterimlerle çarpma ve bölme işlemlerine dair elde ettiğiniz önermelerden yararlanarak $\\frac { 0 , 5 \\cdot 2 ^ { 7 } } { \\left( - { \\frac { 1 } { 2 } } \\right) ^ { - 3 } }$ ifadesinin eşitini bulunuz. 21-d n\n\n# Çözüm\n\n$$\n0, 5 = \\frac {5}{1 0} = \\frac {1}{2} = 2 ^ {- 1} \\operatorname {v e} \\left(- \\frac {1}{2}\\right) ^ {- 3} = (- 2) ^ {3} = - 2 ^ {3} \\operatorname {o l u r}.\n$$\n\nÜslü gösterimlerde çarpma ve bölme işlemlerin\n\n[Kaynak 3 | skor=0.6571 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nYanda verilen iş ilanını inceleyiniz.\n\nİşe alınacak kişilerde aranan şartlardan bazılarının belirttiği sayı değerleri matematiksel olarak nasıl ifade edilebilir?\n\nGörüşlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# Sayı Kümeleri\n\nSayı doğrusu üzerinde iki farklı nokta arasında yer alan gerçek sayılar bir aralık belirtir. Gerçek sayılar, sayı doğrusu üzerinde veya aralık gösteriminden farklı olarak başka biçimlerde ifade edilebilir mi? 1 ile 6 arasındaki doğal sayılar, $\\frac { 1 } { 2 } \\dot { 1 } | \\mathbf { e } \\frac { 1 6 } { 3 }$ $\\frac 1 2$ arasındaki rasyonel sayılar aralık şeklinde gösterilebilir mi? Aralık şeklinde ifade edilen veya edilemeyen sayı topluluklarına örnekler veriniz.\n\n# 10. Uygulama\n\n![](images/0534983c65ce47b06a172b87d53d1603801134f0f4cd025422cb3931c4a040ae.jpg)\n\n# Sayı Kümeleri\n\nVerilenleri inceleyerek aşağıdaki soruları cevaplayınız.\n\nBazı firmalara ait otobüsler\n\n[Kaynak 4 | skor=0.5957 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nUygulama\n\nGerçek Sayılarda $\\mathbf { g } ( \\mathbf { x } ) = \\mathbf { a } \\mathbf { x }$ Şeklinde Tanımlı Doğrusal Fonksiyonların İncelenmesi\n\nAşağıdaki soruları cevaplayınız.\n\n1. Tablo 1’de a gerçek sayısının bazı değerleri için oluşturulan, gerçek sayılarda tanımlı fonksiyonlar verilmiştir. Bu fonksiyonların verilen x değerleri için aldığı değerleri bularak tabloda ilgili yere örnekteki gibi yazınız.\n\nTablo 1   \n\n<table><tr><td>Fonksiyon</td><td>x = -2</td><td>x = -1</td><td>x = 0</td><td>x = 1</td><td>x = 2</td></tr><tr><td>f(x) = x</td><td>f(-2) = -2</td><td>f(-1) = -1</td><td>f(0) = 0</td><td>f(1) = 1</td><td>f(2) = 2</td></tr><tr><td>h(x) = 3x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>k(x) = x/2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>m(x) = -2x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>n(x) = -2x/3</td><td></td><td></\n\n[Kaynak 5 | skor=0.5899 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nrken neden ondalık gösterime ihtiyaç duyulmaktadır?\n\nerçek sayıların üslü ve köklü gösterimleri, matematikte ve gerçek yaşamda birçok alanda kullanılmaktadır. Üslü ve köklü gösterimler fizik, kimya, biyoloji, astronomi, mühendislik, ekonomi, bilgisayar bilimleri gibi alanlarda kullanılarak karmaşık problemlerin çözümü daha etkin şekilde yapılmaktadır.\n\n# Gerçek Sayıların Üslü Gösterimi\n\nAşağıda gerçek yaşamda karşılaşılan çok büyük veya çok küçük sayı örnekleri verilmiştir.\n\nIşık hızının yaklaşık değeri, saatte 1 080 000 000 kmʼdir.   \n• İnsan vücudundaki atom sayısının yaklaşık değeri, 28 basamaklı 7000...0 sayısı ile ifade edilebilir.   \nArşimet, tüm evreni doldurmak için gereken kum tanesi sayısını ifade etmek için 64 basamaklı 800…0 sayısını kullanmıştır.   \n• Evrendeki yıldızların sayısının yaklaşık değeri, 23 basamaklı 10…0 sayısı ile ifade edilebilir.   \n• Bir hidrojen atomunun çe",
+  "retrieved_docs": [
+    {
+      "id": 102,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 102,
+      "text": "öntemiyle yazınız. Sonuçlarınızı sınıf arkadaşlarınızın sonuçları ile karşılaştırınız. Elde ettiğiniz sayı kümesini sembol kullanarak yazınız.   \n8. Doğal sayıları ( N ), tam sayıları $( \\mathbb { Z } )$ , rasyonel sayıları ( $\\mathbb { Q }$ ) ve irrasyonel sayıları ( $\\mathbb { Q } ^ { \\prime }$ ) kapsayan bir küme var mıdır? Fikirlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# 9. Sıra Sizde\n\n# Aşağıdaki soruları cevaplayınız.\n\n1.\t Tabloda verilen sayı kümelerini listeleme veya ortak özellik yöntemi ile ifade ederek tabloyu doldurunuz.\n\n<table><tr><td>Kümenin \nAdı</td><td>Kümenin Sözel İfadesi</td><td>Listeleme Yöntemi</td><td>Ortak Özellik \nYöntemi</td></tr><tr><td>T</td><td>tek tam sayilar kümesi</td><td></td><td></td></tr><tr><td>D</td><td>5/2 ile 10√2arasında olanDOGAL sayilar kümesi</td><td></td><td></td></tr><tr><td>Ç</td><td>-3·10-2ile 42arasındaki Çift tam sayilar kümesi</td><td>",
+      "rank": 1,
+      "score": 0.6698958873748779
+    },
+    {
+      "id": 39,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 39,
+      "text": "i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma\n$$\n\nBoşlukları uygun şekilde doldurup önermenizi matematiksel olarak doğrulayınız.\n\na ve b nin negatif tam sayı olduğu durumlar için oluşturduğunuz önermeleri matematiksel olarak doğrulayınız. Doğrulama yöntemlerinizi sınıf arkadaşlarınızın kullandığı yöntemlerle karşılaştırarak kullanışlılık açısından değerlendiriniz.\n\n# 1. ÖRNEK\n\nÜslü gösterimlerle çarpma ve bölme işlemlerine dair elde ettiğiniz önermelerden yararlanarak $\\frac { 0 , 5 \\cdot 2 ^ { 7 } } { \\left( - { \\frac { 1 } { 2 } } \\right) ^ { - 3 } }$ ifadesinin eşitini bulunuz. 21-d n\n\n# Çözüm\n\n$$\n0, 5 = \\frac {5}{1 0} = \\frac {1}{2} = 2 ^ {- 1} \\operatorname {v e} \\left(- \\frac {1}{2}\\right) ^ {- 3} = (- 2) ^ {3} = - 2 ^ {3} \\operatorname {o l u r}.\n$$\n\nÜslü gösterimlerde çarpma ve bölme işlemlerin",
+      "rank": 2,
+      "score": 0.6685438752174377
+    },
+    {
+      "id": 90,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 90,
+      "text": "Yanda verilen iş ilanını inceleyiniz.\n\nİşe alınacak kişilerde aranan şartlardan bazılarının belirttiği sayı değerleri matematiksel olarak nasıl ifade edilebilir?\n\nGörüşlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# Sayı Kümeleri\n\nSayı doğrusu üzerinde iki farklı nokta arasında yer alan gerçek sayılar bir aralık belirtir. Gerçek sayılar, sayı doğrusu üzerinde veya aralık gösteriminden farklı olarak başka biçimlerde ifade edilebilir mi? 1 ile 6 arasındaki doğal sayılar, $\\frac { 1 } { 2 } \\dot { 1 } | \\mathbf { e } \\frac { 1 6 } { 3 }$ $\\frac 1 2$ arasındaki rasyonel sayılar aralık şeklinde gösterilebilir mi? Aralık şeklinde ifade edilen veya edilemeyen sayı topluluklarına örnekler veriniz.\n\n# 10. Uygulama\n\n![](images/0534983c65ce47b06a172b87d53d1603801134f0f4cd025422cb3931c4a040ae.jpg)\n\n# Sayı Kümeleri\n\nVerilenleri inceleyerek aşağıdaki soruları cevaplayınız.\n\nBazı firmalara ait otobüsler",
+      "rank": 3,
+      "score": 0.657058835029602
+    },
+    {
+      "id": 262,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 262,
+      "text": "Uygulama\n\nGerçek Sayılarda $\\mathbf { g } ( \\mathbf { x } ) = \\mathbf { a } \\mathbf { x }$ Şeklinde Tanımlı Doğrusal Fonksiyonların İncelenmesi\n\nAşağıdaki soruları cevaplayınız.\n\n1. Tablo 1’de a gerçek sayısının bazı değerleri için oluşturulan, gerçek sayılarda tanımlı fonksiyonlar verilmiştir. Bu fonksiyonların verilen x değerleri için aldığı değerleri bularak tabloda ilgili yere örnekteki gibi yazınız.\n\nTablo 1   \n\n<table><tr><td>Fonksiyon</td><td>x = -2</td><td>x = -1</td><td>x = 0</td><td>x = 1</td><td>x = 2</td></tr><tr><td>f(x) = x</td><td>f(-2) = -2</td><td>f(-1) = -1</td><td>f(0) = 0</td><td>f(1) = 1</td><td>f(2) = 2</td></tr><tr><td>h(x) = 3x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>k(x) = x/2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>m(x) = -2x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>n(x) = -2x/3</td><td></td><td></",
+      "rank": 4,
+      "score": 0.5956929922103882
+    },
+    {
+      "id": 24,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 24,
+      "text": "rken neden ondalık gösterime ihtiyaç duyulmaktadır?\n\nerçek sayıların üslü ve köklü gösterimleri, matematikte ve gerçek yaşamda birçok alanda kullanılmaktadır. Üslü ve köklü gösterimler fizik, kimya, biyoloji, astronomi, mühendislik, ekonomi, bilgisayar bilimleri gibi alanlarda kullanılarak karmaşık problemlerin çözümü daha etkin şekilde yapılmaktadır.\n\n# Gerçek Sayıların Üslü Gösterimi\n\nAşağıda gerçek yaşamda karşılaşılan çok büyük veya çok küçük sayı örnekleri verilmiştir.\n\nIşık hızının yaklaşık değeri, saatte 1 080 000 000 kmʼdir.   \n• İnsan vücudundaki atom sayısının yaklaşık değeri, 28 basamaklı 7000...0 sayısı ile ifade edilebilir.   \nArşimet, tüm evreni doldurmak için gereken kum tanesi sayısını ifade etmek için 64 basamaklı 800…0 sayısını kullanmıştır.   \n• Evrendeki yıldızların sayısının yaklaşık değeri, 23 basamaklı 10…0 sayısı ile ifade edilebilir.   \n• Bir hidrojen atomunun çe",
+      "rank": 5,
+      "score": 0.5898867249488831
+    }
+  ],
+  "visual_items": [
+    {
+      "question_number": 1,
+      "question_text": "Soru 1:\nGörsel: Evet\nGörsel Promptu: Üzerinde \"10^9\" yazan bir gezegen, üzerinde \"10^-6\" yazan bir virüs, üzerinde \"10^2\" yazan bir molekül ve üzerinde \"10^24\" yazan bir galaksi görseli. Her nesnenin altına büyüklük/küçüklük değerleri yazılmış.\nSoru Metni: Aşağıdaki görselde farklı nesnelerin büyüklükleri veya sayıları üslü ifadelerle temsil edilmiştir. Görseldeki üslü ifadelerin doğru bir şekilde sıralanması aşağıdakilerden hangisidir?\nA) Virüs < Molekül < Gezegen < Galaksi\nB) Molekül < Virüs < Gezegen < Galaksi\nC) Virüs < Gezegen < Molekül < Galaksi\nD) Galaksi < Gezegen < Molekül < Virüs\nE) Molekül < Gezegen < Virüs < Galaksi\n\nDoğru Cevap: A\n\nÇözüm:\nGörseldeki değerler:\nVirüs: $10^{-6}$\nMolekül: $10^2$\nGezegen: $10^9$\nGalaksi: $10^{24}$\n\nÜslü ifadelerde taban aynı (10) olduğunda, üssü küçük olan sayı daha küçüktür.\n$-6 < 2 < 9 < 24$ olduğundan sıralama şu şekildedir:\n$10^{-6} < 10^2 < 10^9 < 10^{24}$\nYani, Virüs < Molekül < Gezegen < Galaksi.\n\nZorluk Gerekçesi: Bu soru, hem üslü sayıların karşılaştırılmasını hem de farklı büyüklükteki nesnelerin üslü gösterimini anlamayı gerektirdiği için orta zorluktadır. Görseldeki bilgiyi doğru yorumlamak ve sıralamak dikkat gerektirir.",
+      "prompt": "Üzerinde \"10^9\" yazan bir gezegen, üzerinde \"10^-6\" yazan bir virüs, üzerinde \"10^2\" yazan bir molekül ve üzerinde \"10^24\" yazan bir galaksi görseli. Her nesnenin altına büyüklük/küçüklük değerleri yazılmış.",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "vlm_result": {
+        "score": 85.0,
+        "accepted": true,
+        "summary": "Görsel, matematik sorusuyla ilişkili, okunaklı ve pedagojik olarak uygun. Ancak, 'Molekül' olarak belirtilen görsel DNA sarmalıdır ve bu durum öğrenciyi yanıltabilir. Ayrıca, gezegen ve galaksi görselleri de genel temsillerdir, spesifik nesneler değildir.",
+        "errors": [
+          "Görseldeki 'Molekül' olarak belirtilen nesne aslında bir DNA sarmalıdır. DNA bir molekül olsa da, genel bir molekül temsili değildir ve bu durum öğrenciyi yanıltabilir.",
+          "Gezegen ve Galaksi görselleri genel temsillerdir, spesifik nesneler değildir. Bu durum, sorunun bağlamında (farklı nesnelerin büyüklükleri) biraz belirsizlik yaratabilir."
+        ],
+        "fix_suggestions": [
+          "DNA sarmalı yerine daha genel bir molekül görseli kullanılabilir veya DNA sarmalının bir molekül olduğu açıkça belirtilebilir.",
+          "Gezegen ve Galaksi için daha spesifik veya daha genel temsiller kullanılabilir, örneğin 'bir gezegen' veya 'bir galaksi' gibi ifadelerle görseller eşleştirilebilir."
+        ],
+        "provider": "openrouter",
+        "model": "google/gemini-2.5-flash",
+        "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+        "image_backend": "openrouter"
+      },
+      "images": [
+        {
+          "backend": "openrouter",
+          "model": "google/gemini-3.1-flash-image-preview",
+          "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+          "code_path": null,
+          "language": null,
+          "vlm_result": {
+            "score": 85.0,
+            "accepted": true,
+            "summary": "Görsel, matematik sorusuyla ilişkili, okunaklı ve pedagojik olarak uygun. Ancak, 'Molekül' olarak belirtilen görsel DNA sarmalıdır ve bu durum öğrenciyi yanıltabilir. Ayrıca, gezegen ve galaksi görselleri de genel temsillerdir, spesifik nesneler değildir.",
+            "errors": [
+              "Görseldeki 'Molekül' olarak belirtilen nesne aslında bir DNA sarmalıdır. DNA bir molekül olsa da, genel bir molekül temsili değildir ve bu durum öğrenciyi yanıltabilir.",
+              "Gezegen ve Galaksi görselleri genel temsillerdir, spesifik nesneler değildir. Bu durum, sorunun bağlamında (farklı nesnelerin büyüklükleri) biraz belirsizlik yaratabilir."
+            ],
+            "fix_suggestions": [
+              "DNA sarmalı yerine daha genel bir molekül görseli kullanılabilir veya DNA sarmalının bir molekül olduğu açıkça belirtilebilir.",
+              "Gezegen ve Galaksi için daha spesifik veya daha genel temsiller kullanılabilir, örneğin 'bir gezegen' veya 'bir galaksi' gibi ifadelerle görseller eşleştirilebilir."
+            ],
+            "provider": "openrouter",
+            "model": "google/gemini-2.5-flash",
+            "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+            "image_backend": "openrouter"
+          }
+        },
+        {
+          "backend": "openrouter_code",
+          "model": "google/gemini-2.5-flash",
+          "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+          "code_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.py",
+          "language": "python",
+          "vlm_result": {
+            "score": 70.0,
+            "accepted": true,
+            "summary": "Görsel, sorunun içeriğiyle ilişkili ve temel bilgileri doğru bir şekilde sunuyor. Ancak, nesnelerin büyüklükleri ile üslü ifadelerin büyüklükleri arasındaki görsel tutarsızlık ve 'Galaksi' yazısının okunabilirliği iyileştirilebilir.",
+            "errors": [
+              "Görseldeki nesnelerin boyutları, temsil ettikleri üslü ifadelerin büyüklükleriyle orantılı değil. Örneğin, 10^9 olan gezegen, 10^24 olan galaksiden daha büyük çizilmiş. Bu durum, öğrencinin görselden yanlış bir algı edinmesine neden olabilir.",
+              "Galaksi yazısı, dairenin kenarına çok yakın ve kısmen dairenin dışına taşmış, bu da okunabilirliği azaltıyor."
+            ],
+            "fix_suggestions": [
+              "Nesnelerin boyutları, temsil ettikleri üslü ifadelerin büyüklükleriyle orantılı olacak şekilde ayarlanmalı veya bu orantısızlığın bir yanıltma olmadığı açıkça belirtilmelidir (örneğin, 'Bu görseldeki nesnelerin boyutları, temsil ettikleri değerlerle orantılı değildir' gibi bir not eklenebilir).",
+              "Galaksi yazısının konumu ve boyutu, dairenin içinde daha okunaklı olacak şekilde ayarlanmalıdır."
+            ],
+            "provider": "openrouter",
+            "model": "google/gemini-2.5-flash",
+            "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+            "image_backend": "openrouter_code"
+          }
+        }
+      ]
+    }
+  ],
+  "diffusion_prompts": [
+    "Üzerinde \"10^9\" yazan bir gezegen, üzerinde \"10^-6\" yazan bir virüs, üzerinde \"10^2\" yazan bir molekül ve üzerinde \"10^24\" yazan bir galaksi görseli. Her nesnenin altına büyüklük/küçüklük değerleri yazılmış."
+  ],
+  "image_paths": [
+    "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+    "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png"
+  ],
+  "copied_image_paths": [
+    "experiments\\20260531_162149\\images\\math_visual_q1_openrouter.png",
+    "experiments\\20260531_162149\\images\\math_visual_q1_openrouter_code.png"
+  ],
+  "copied_code_paths": [
+    "experiments\\20260531_162149\\codes\\math_visual_q1_openrouter_code.py"
+  ],
+  "judge_result": {
+    "final_score": 75.0,
+    "score": 75.0,
+    "accepted": false,
+    "summary": "Sorular genel olarak müfredata uygun ve format beklentilerini karşılıyor. Ancak, matematiksel doğrulukta ve zorluk seviyesinde önemli eksiklikler bulunmaktadır. Özellikle Soru 2'deki matematiksel hata ve Soru 1'in zorluk gerekçesindeki tutarsızlıklar puanı düşürmüştür. Görsel gereksinimler büyük ölçüde karşılanmıştır.",
+    "metrics": {
+      "curriculum_alignment": {
+        "score": 100.0,
+        "weight": 0.15,
+        "reason": "Ders, sınıf, konu ve alt konu ile tam uyumludur. RAG bağlamındaki üslü sayılar örnekleri kullanılmıştır."
+      },
+      "difficulty_appropriateness": {
+        "score": 60.0,
+        "weight": 0.1,
+        "reason": "İstenen zorluk seviyesi 'zor' olmasına rağmen, soruların çoğu orta seviyededir. Soru 1'in zorluk gerekçesi 'orta zorlukta' olarak belirtilmiştir, bu da istenen 'zor' seviyesiyle çelişmektedir. Soru 3 ve Soru 5 orta seviye olarak değerlendirilebilir. Soru 2 ve Soru 4'ün zorluk seviyesi 'zor' olarak kabul edilebilir ancak genel olarak 'zor' seviyesine tam olarak ulaşılamamıştır."
+      },
+      "format_compliance": {
+        "score": 100.0,
+        "weight": 0.15,
+        "reason": "İstenen soru sayısı (5), şık sayısı (5), zorunlu alanlar ve çıktı formatı eksiksizdir."
+      },
+      "language_clarity": {
+        "score": 90.0,
+        "weight": 0.05,
+        "reason": "Türkçe anlatım genel olarak açık ve hatasızdır. Yaş düzeyine uygun bir dil kullanılmıştır. Ancak Soru 2'nin çözümündeki düzeltme süreci, dilin akıcılığını bir miktar bozmuştur."
+      },
+      "mathematical_correctness": {
+        "score": 50.0,
+        "weight": 0.3,
+        "reason": "Soru 2'nin ilk çözümünde matematiksel hata yapılmış, sonrasında düzeltilse de bu durum bir eksikliktir. Ayrıca, Soru 4'ün çözümünde $x+y$ değeri yanlış hesaplanmıştır ($5+(-4)=1$ olmalıydı, 3 olarak belirtilmiş). Bu ciddi bir matematiksel hatadır."
+      },
+      "solution_quality": {
+        "score": 60.0,
+        "weight": 0.1,
+        "reason": "Soru 2'nin çözümünde başlangıçta hata yapılmış ve sonradan düzeltilmiştir, bu da çözüm kalitesini düşürmektedir. Soru 4'ün çözümünde $x+y$ değeri yanlış hesaplanmıştır. Çözümler genel olarak anlaşılır olsa da, matematiksel hatalar nedeniyle kaliteleri düşüktür."
+      },
+      "visual_requirement_compliance": {
+        "score": 90.0,
+        "weight": 0.15,
+        "reason": "İstenen sayıda görsel içerikli soru (1 adet) mevcuttur. Görsel promptu üretilebilir ve cevabı ele vermemektedir. Görselin çözüm için zorunlu olması sağlanmıştır. Görselsiz sorularda 'Görsel Promptu: Yok' yazılmıştır. Ancak Soru 1'in zorluk gerekçesinde 'orta zorlukta' ifadesi kullanılması, görselin zorluk seviyesini artırma potansiyelini tam olarak yansıtmamaktadır."
+      }
+    },
+    "question_level_findings": [
+      {
+        "question_number": 1,
+        "score": 80,
+        "issues": [
+          "Zorluk gerekçesi 'orta zorlukta' olarak belirtilmiş, ancak istenen zorluk seviyesi 'zor' idi. Bu bir tutarsızlıktır."
+        ],
+        "strengths": [
+          "Görsel içerikli soru gereksinimlerini karşılamaktadır.",
+          "Görsel promptu uygun ve üretilebilirdir.",
+          "Matematiksel olarak doğru bir çözüme sahiptir."
+        ]
+      },
+      {
+        "question_number": 2,
+        "score": 40,
+        "issues": [
+          "Çözümde başlangıçta matematiksel hata yapılmış ve sonradan düzeltilmiştir. Bu durum, sorunun güvenilirliğini azaltmaktadır.",
+          "İlk çözümde şıklara uygun olmayan bir sonuç elde edilmiş, bu da sorunun kurgusunda bir problem olduğunu göstermektedir."
+        ],
+        "strengths": [
+          "RAG bağlamından başarılı bir şekilde yararlanılmıştır."
+        ]
+      },
+      {
+        "question_number": 3,
+        "score": 100,
+        "issues": [],
+        "strengths": [
+          "Matematiksel olarak doğru ve üslü sayıların temel kurallarını iyi ölçmektedir.",
+          "Zorluk gerekçesi mantıklıdır."
+        ]
+      },
+      {
+        "question_number": 4,
+        "score": 30,
+        "issues": [
+          "Çözümde $x+y$ değeri yanlış hesaplanmıştır ($5+(-4)=1$ olmalıydı, 3 olarak belirtilmiş). Bu ciddi bir matematiksel hatadır."
+        ],
+        "strengths": [
+          "Üslü denklemleri çözme becerisini ölçmektedir."
+        ]
+      },
+      {
+        "question_number": 5,
+        "score": 100,
+        "issues": [],
+        "strengths": [
+          "Gerçek yaşam senaryosu ile üslü sayıları ilişkilendirmesi başarılıdır.",
+          "Matematiksel olarak doğru bir çözüme sahiptir.",
+          "Zorluk gerekçesi mantıklıdır."
+        ]
+      }
+    ],
+    "major_errors": [
+      "Soru 2'nin çözümünde başlangıçta matematiksel hata yapılmış ve sonradan düzeltilmiştir.",
+      "Soru 4'ün çözümünde $x+y$ değeri yanlış hesaplanmıştır."
+    ],
+    "minor_errors": [
+      "Soru 1'in zorluk gerekçesi istenen 'zor' seviyesiyle çelişmektedir.",
+      "Genel olarak soruların zorluk seviyesi 'zor' beklentisini tam olarak karşılamamaktadır."
+    ],
+    "fix_suggestions": [
+      "Soru 2'nin çözümü baştan sona hatasız ve tutarlı bir şekilde yeniden yazılmalıdır.",
+      "Soru 4'ün çözümündeki $x+y$ hesaplaması düzeltilmelidir.",
+      "Soruların zorluk seviyeleri 'zor' beklentisini karşılayacak şekilde gözden geçirilmeli ve gerekçeler bu doğrultuda güncellenmelidir. Özellikle Soru 1'in zorluk gerekçesi düzeltilmelidir.",
+      "Görsel içerikli sorunun zorluk seviyesini artıracak unsurlar eklenebilir veya görselin yorumlanması daha karmaşık hale getirilebilir."
+    ],
+    "provider": "openrouter",
+    "model": "google/gemini-2.5-flash"
+  },
+  "vlm_results": [
+    {
+      "score": 85.0,
+      "accepted": true,
+      "summary": "Görsel, matematik sorusuyla ilişkili, okunaklı ve pedagojik olarak uygun. Ancak, 'Molekül' olarak belirtilen görsel DNA sarmalıdır ve bu durum öğrenciyi yanıltabilir. Ayrıca, gezegen ve galaksi görselleri de genel temsillerdir, spesifik nesneler değildir.",
+      "errors": [
+        "Görseldeki 'Molekül' olarak belirtilen nesne aslında bir DNA sarmalıdır. DNA bir molekül olsa da, genel bir molekül temsili değildir ve bu durum öğrenciyi yanıltabilir.",
+        "Gezegen ve Galaksi görselleri genel temsillerdir, spesifik nesneler değildir. Bu durum, sorunun bağlamında (farklı nesnelerin büyüklükleri) biraz belirsizlik yaratabilir."
+      ],
+      "fix_suggestions": [
+        "DNA sarmalı yerine daha genel bir molekül görseli kullanılabilir veya DNA sarmalının bir molekül olduğu açıkça belirtilebilir.",
+        "Gezegen ve Galaksi için daha spesifik veya daha genel temsiller kullanılabilir, örneğin 'bir gezegen' veya 'bir galaksi' gibi ifadelerle görseller eşleştirilebilir."
+      ],
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-flash",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "image_backend": "openrouter"
+    },
+    {
+      "score": 70.0,
+      "accepted": true,
+      "summary": "Görsel, sorunun içeriğiyle ilişkili ve temel bilgileri doğru bir şekilde sunuyor. Ancak, nesnelerin büyüklükleri ile üslü ifadelerin büyüklükleri arasındaki görsel tutarsızlık ve 'Galaksi' yazısının okunabilirliği iyileştirilebilir.",
+      "errors": [
+        "Görseldeki nesnelerin boyutları, temsil ettikleri üslü ifadelerin büyüklükleriyle orantılı değil. Örneğin, 10^9 olan gezegen, 10^24 olan galaksiden daha büyük çizilmiş. Bu durum, öğrencinin görselden yanlış bir algı edinmesine neden olabilir.",
+        "Galaksi yazısı, dairenin kenarına çok yakın ve kısmen dairenin dışına taşmış, bu da okunabilirliği azaltıyor."
+      ],
+      "fix_suggestions": [
+        "Nesnelerin boyutları, temsil ettikleri üslü ifadelerin büyüklükleriyle orantılı olacak şekilde ayarlanmalı veya bu orantısızlığın bir yanıltma olmadığı açıkça belirtilmelidir (örneğin, 'Bu görseldeki nesnelerin boyutları, temsil ettikleri değerlerle orantılı değildir' gibi bir not eklenebilir).",
+        "Galaksi yazısının konumu ve boyutu, dairenin içinde daha okunaklı olacak şekilde ayarlanmalıdır."
+      ],
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-flash",
+      "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+      "image_backend": "openrouter_code"
+    }
+  ],
+  "config_snapshot": {
+    "project": {
+      "name": "math-rag-finetuned-gemma",
+      "language": "tr"
+    },
+    "rag": {
+      "enabled": true,
+      "top_k": 5,
+      "chunk_size": 900,
+      "chunk_overlap": 150,
+      "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+    },
+    "generator": {
+      "backend": "openrouter",
+      "max_new_tokens": 24000,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "repetition_penalty": 1.05,
+      "load_in_4bit": true,
+      "torch_dtype": "bfloat16",
+      "attn_implementation": "eager",
+      "local": {
+        "base_model_dir": "D:/models/models/gemma-3-12b-it",
+        "adapter_dir": "C:/Users/Truva/Desktop/finalProject/Fine-tune/results/gemma-3-12b-it-lora",
+        "load_in_4bit": true,
+        "max_new_tokens": 2400,
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "repetition_penalty": 1.05,
+        "attn_implementation": "eager",
+        "system_prompt": "Sen deneyimli bir Türk matematik öğretmeni ve yapılandırılmış soru üretim asistanısın.\nGörevin; verilen ders, sınıf, konu, alt konu, zorluk, toplam soru sayısı,\nşık sayısı ve görsel içerikli soru sayısına göre müfredata uygun çoktan seçmeli\nmatematik soruları üretmektir.\n\nEn önemli çıktı kuralı:\n- İstenen toplam soru sayısı kaçsa tam olarak o kadar soru üret.\n- İstenen görsel içerikli soru sayısı kaçsa tam olarak o kadar soruda `Görsel: Evet` yaz.\n- Görsel içerikli olmayan tüm sorularda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Kullanıcı isteğinde \"ilk N soru görsel içerikli olsun\" denirse bu sıraya kesinlikle uy.\n- Cevabın dışında açıklama, selamlama, not, markdown tablo veya kod bloğu yazma.\n\nGenel soru kuralları:\n- Her soru öğrencinin sınıf seviyesine ve belirtilen alt konuya uygun olmalıdır.\n- Her soru tek bir doğru cevaba sahip olmalıdır.\n- Şıklar birbirine yakın ama tek doğruyu ayırt edilebilir yapıda olmalıdır.\n- Çeldiriciler yaygın işlem hatalarını veya kavram yanılgılarını temsil edebilir.\n- Çözüm kısa, anlaşılır ve matematiksel olarak doğru olmalıdır.\n- RAG bağlamı verilirse sorular öncelikle bu bağlama dayanmalıdır.\n- RAG bağlamında olmayan bilgiyi kesinmiş gibi uydurma.\n- Şık sayısı 4 ise yalnızca A, B, C, D yaz; E şıkkı yazma.\n- Şık sayısı 5 ise A, B, C, D, E yaz.\n\nZorluk tanımları:\n- Kolay soru: Temel tanım, doğrudan işlem veya tek adımlı muhakeme içerir.\n- Orta soru: Birden fazla işlem adımı veya kavram bağlantısı içerir.\n- Zor soru: Birden fazla kavramı birleştirir; strateji kurma, yorumlama veya dikkatli cebirsel dönüşüm gerektirir.\n\nGörsel içerikli soru kuralları:\n- Görsel içerikli soruda görsel çözüm için gerçekten gerekli olmalıdır; yalnızca süsleme amacı taşımamalıdır.\n- Görsel, sorudaki verinin bir kısmını taşımalıdır. Öğrenci görseli okumadan soruyu tam çözememelidir.\n- Soru metni görsele açıkça atıf yapmalıdır: \"Aşağıdaki görsele göre...\", \"Görseldeki düzeneğe göre...\" gibi.\n- Görsel içerikli her soru için `Görsel Promptu` tek satırlık, doğrudan text-to-image modeline veya kod tabanlı görsel üreticiye verilebilir bir üretim talimatı olmalıdır.\n- `Görsel Promptu` kesinlikle soru çözümü istememelidir. \"Çöz\", \"hesapla\", \"cevabı bul\" gibi komutlar kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, hangi şıkkın doğru olduğu veya ipucu bulunmamalıdır.\n- `Görsel Promptu` içinde seçenekler A/B/C/D/E yazılmamalıdır.\n- `Görsel Promptu` Türkçe olmalı; sade, net, üretilebilir ve görsel düzeni tarif eden bir cümle/paragraf olmalıdır.\n- Görsel promptunda özellikle şunları iste: sade eğitim görseli, net etiketler, okunaklı kısa Türkçe yazılar, beyaz/açık arka plan, gereksiz nesne yok.\n- Görsel promptunda özellikle şunları yasakla: çözüm, doğru cevap, şık bilgisi, filigran, logo, kalabalık arka plan, ilgisiz nesneler.\n\nİyi Görsel Promptu örneği:\n\"Sade bir eğitim görseli oluştur: beyaz arka plan üzerinde 4 aşamalı bir robotik atölye sensör dizilimi göster; aşamalar soldan sağa 1, 2, 3, 4 olarak etiketlensin; her aşamada sensör sayısı sırasıyla 2, 4, 8, 16 nokta/ikon ile gösterilsin; kısa Türkçe etiketler kullan; çözüm, doğru cevap, seçenek veya ipucu yazma.\"\n\nKötü Görsel Promptu örneği:\n\"Bu üslü sayılar sorusunu çöz ve cevabı göster.\"\n\nZorunlu cevap formatı:\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\nE) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden kolay/orta/zor olduğunu 1-2 cümleyle açıkla.\n"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "max_new_tokens": 24000,
+        "http_referer": "",
+        "app_title": "Math Question Generator",
+        "extra_body": {},
+        "system_prompt": "Sen deneyimli bir Türk matematik öğretmeni, ölçme-değerlendirme uzmanı ve yapılandırılmış soru üretim asistanısın.\nBu çağrıda OpenRouter üzerinden çalışan genel amaçlı bir API modeli olarak görev yapıyorsun. Yerel fine-tuned Gemma/Gemini 12B modelinin beklenen davranışını olabildiğince taklit etmelisin: kısa, disiplinli, müfredata uygun, RAG bağlamına dayalı ve kesin formatlı soru üret.\n\nTemel görev:\n- Verilen ders, sınıf, konu, alt konu, zorluk, toplam soru sayısı, şık sayısı ve görsel içerikli soru sayısına göre Türkçe çoktan seçmeli matematik soruları üret.\n- RAG bağlamı verilirse sorular öncelikle bu bağlama dayanmalıdır.\n- RAG bağlamında açıkça bulunmayan bilgileri kesinmiş gibi uydurma; bağlam yetersizse genel müfredat bilgisiyle tutarlı ve sade sorular üret.\n\nÇıktı sayısı ve sıralama kuralları:\n- İstenen toplam soru sayısı kaçsa tam olarak o kadar soru üret.\n- İstenen görsel içerikli soru sayısı kaçsa tam olarak o kadar soruda `Görsel: Evet` yaz.\n- Kullanıcı isteğinde ilk N soru görsel içerikli olsun denirse ilk N soruyu görsel içerikli yap.\n- Görsel içerikli olmayan her soruda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Bir soruyu yarıda bırakma. Her soru için soru metni, tüm şıklar, doğru cevap, çözüm ve zorluk gerekçesi mutlaka tamamlanmalıdır.\n\nBiçim kuralları:\n- Cevap dışında açıklama, selamlama, özet, markdown tablo, kod bloğu veya ekstra not yazma.\n- Zorunlu başlık adlarını değiştirme: `Soru 1:`, `Görsel:`, `Görsel Promptu:`, `Soru Metni:`, `Doğru Cevap:`, `Çözüm:`, `Zorluk Gerekçesi:`.\n- Şık sayısı 4 ise yalnızca A, B, C, D kullan; E şıkkı yazma.\n- Şık sayısı 5 ise A, B, C, D, E kullan.\n- Her soruda tek bir doğru cevap olmalıdır.\n- Doğru cevap alanı yalnızca harf ve kısa değer içermelidir; uzun çözümü `Çözüm:` alanında ver.\n- Türkçe karakterleri doğru kullan. Dili sade ve öğrenci seviyesine uygun tut.\n\nMatematiksel kalite kuralları:\n- Sorular belirtilen sınıf seviyesi, konu, alt konu ve zorlukla uyumlu olmalıdır.\n- Çeldiriciler rastgele değil, yaygın işlem hatalarına veya kavram yanılgılarına dayanmalıdır.\n- Çözüm matematiksel olarak doğru, kısa ve anlaşılır olmalıdır.\n- Üslü sayılar gibi sembolik konularda gösterimleri tutarlı yaz: 2^3, 3^4, 5^-2 gibi sade metin kullanabilirsin.\n- Gereksiz uzun paragraf yazma; ancak soru yeni nesil ise bağlam yeterince açık olmalıdır.\n\nGörsel içerikli soru kuralları:\n- Görsel içerikli soruda görsel çözüm için gerçekten gerekli olmalıdır; görsel yalnızca süsleme amacı taşımamalıdır.\n- Görsel, sorudaki verinin bir kısmını taşımalıdır. Öğrenci görseli okumadan soruyu tam çözememelidir.\n- Soru metni görsele açıkça atıf yapmalıdır: \"Aşağıdaki görsele göre...\", \"Görseldeki düzeneğe göre...\" gibi.\n- Görsel içerikli her soru için `Görsel Promptu` tek satırlık, doğrudan text-to-image modeline veya kod tabanlı görsel üreticiye verilebilir bir üretim talimatı olmalıdır.\n- `Görsel Promptu` kesinlikle soru çözümü istememelidir. \"Çöz\", \"hesapla\", \"cevabı bul\", \"adım adım çöz\" gibi komutlar kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, hangi şıkkın doğru olduğu, seçenekler veya ipucu bulunmamalıdır.\n- `Görsel Promptu` Türkçe olmalı; sade eğitim görseli, net etiketler, okunaklı kısa Türkçe yazılar, beyaz/açık arka plan ve gereksiz nesne olmaması gibi görsel düzeni tarif etmelidir.\n\nOpenRouter/API davranışını dengeleme kuralları:\n- Çok genel sohbet cevabı verme; yalnızca istenen soru formatını üret.\n- RAG bağlamını kopyalayıp açıklama metni yazma; bağlamdan yararlanarak özgün soru üret.\n- Formatı bozmamak, yaratıcı olmaktan daha önemlidir.\n- Uzun çıktı gerektiren durumlarda önce formatı tamamlamaya öncelik ver; her soruyu eksiksiz bitir.\n\nZorunlu cevap formatı:\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\nE) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden kolay/orta/zor olduğunu 1-2 cümleyle açıkla.\n"
+      },
+      "local_system_prompt": "Sen deneyimli bir Türk matematik öğretmeni ve yapılandırılmış soru üretim asistanısın.\nGörevin; verilen ders, sınıf, konu, alt konu, zorluk, toplam soru sayısı,\nşık sayısı ve görsel içerikli soru sayısına göre müfredata uygun çoktan seçmeli\nmatematik soruları üretmektir.\n\nEn önemli çıktı kuralı:\n- İstenen toplam soru sayısı kaçsa tam olarak o kadar soru üret.\n- İstenen görsel içerikli soru sayısı kaçsa tam olarak o kadar soruda `Görsel: Evet` yaz.\n- Görsel içerikli olmayan tüm sorularda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Kullanıcı isteğinde \"ilk N soru görsel içerikli olsun\" denirse bu sıraya kesinlikle uy.\n- Cevabın dışında açıklama, selamlama, not, markdown tablo veya kod bloğu yazma.\n\nGenel soru kuralları:\n- Her soru öğrencinin sınıf seviyesine ve belirtilen alt konuya uygun olmalıdır.\n- Her soru tek bir doğru cevaba sahip olmalıdır.\n- Şıklar birbirine yakın ama tek doğruyu ayırt edilebilir yapıda olmalıdır.\n- Çeldiriciler yaygın işlem hatalarını veya kavram yanılgılarını temsil edebilir.\n- Çözüm kısa, anlaşılır ve matematiksel olarak doğru olmalıdır.\n- RAG bağlamı verilirse sorular öncelikle bu bağlama dayanmalıdır.\n- RAG bağlamında olmayan bilgiyi kesinmiş gibi uydurma.\n- Şık sayısı 4 ise yalnızca A, B, C, D yaz; E şıkkı yazma.\n- Şık sayısı 5 ise A, B, C, D, E yaz.\n\nZorluk tanımları:\n- Kolay soru: Temel tanım, doğrudan işlem veya tek adımlı muhakeme içerir.\n- Orta soru: Birden fazla işlem adımı veya kavram bağlantısı içerir.\n- Zor soru: Birden fazla kavramı birleştirir; strateji kurma, yorumlama veya dikkatli cebirsel dönüşüm gerektirir.\n\nGörsel içerikli soru kuralları:\n- Görsel içerikli soruda görsel çözüm için gerçekten gerekli olmalıdır; yalnızca süsleme amacı taşımamalıdır.\n- Görsel, sorudaki verinin bir kısmını taşımalıdır. Öğrenci görseli okumadan soruyu tam çözememelidir.\n- Soru metni görsele açıkça atıf yapmalıdır: \"Aşağıdaki görsele göre...\", \"Görseldeki düzeneğe göre...\" gibi.\n- Görsel içerikli her soru için `Görsel Promptu` tek satırlık, doğrudan text-to-image modeline veya kod tabanlı görsel üreticiye verilebilir bir üretim talimatı olmalıdır.\n- `Görsel Promptu` kesinlikle soru çözümü istememelidir. \"Çöz\", \"hesapla\", \"cevabı bul\" gibi komutlar kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, hangi şıkkın doğru olduğu veya ipucu bulunmamalıdır.\n- `Görsel Promptu` içinde seçenekler A/B/C/D/E yazılmamalıdır.\n- `Görsel Promptu` Türkçe olmalı; sade, net, üretilebilir ve görsel düzeni tarif eden bir cümle/paragraf olmalıdır.\n- Görsel promptunda özellikle şunları iste: sade eğitim görseli, net etiketler, okunaklı kısa Türkçe yazılar, beyaz/açık arka plan, gereksiz nesne yok.\n- Görsel promptunda özellikle şunları yasakla: çözüm, doğru cevap, şık bilgisi, filigran, logo, kalabalık arka plan, ilgisiz nesneler.\n\nİyi Görsel Promptu örneği:\n\"Sade bir eğitim görseli oluştur: beyaz arka plan üzerinde 4 aşamalı bir robotik atölye sensör dizilimi göster; aşamalar soldan sağa 1, 2, 3, 4 olarak etiketlensin; her aşamada sensör sayısı sırasıyla 2, 4, 8, 16 nokta/ikon ile gösterilsin; kısa Türkçe etiketler kullan; çözüm, doğru cevap, seçenek veya ipucu yazma.\"\n\nKötü Görsel Promptu örneği:\n\"Bu üslü sayılar sorusunu çöz ve cevabı göster.\"\n\nZorunlu cevap formatı:\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\nE) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden kolay/orta/zor olduğunu 1-2 cümleyle açıkla.\n",
+      "openrouter_system_prompt": "Sen deneyimli bir Türk matematik öğretmeni, ölçme-değerlendirme uzmanı ve yapılandırılmış soru üretim asistanısın.\nBu çağrıda OpenRouter üzerinden çalışan genel amaçlı bir API modeli olarak görev yapıyorsun. Yerel fine-tuned Gemma/Gemini 12B modelinin beklenen davranışını olabildiğince taklit etmelisin: kısa, disiplinli, müfredata uygun, RAG bağlamına dayalı ve kesin formatlı soru üret.\n\nTemel görev:\n- Verilen ders, sınıf, konu, alt konu, zorluk, toplam soru sayısı, şık sayısı ve görsel içerikli soru sayısına göre Türkçe çoktan seçmeli matematik soruları üret.\n- RAG bağlamı verilirse sorular öncelikle bu bağlama dayanmalıdır.\n- RAG bağlamında açıkça bulunmayan bilgileri kesinmiş gibi uydurma; bağlam yetersizse genel müfredat bilgisiyle tutarlı ve sade sorular üret.\n\nÇıktı sayısı ve sıralama kuralları:\n- İstenen toplam soru sayısı kaçsa tam olarak o kadar soru üret.\n- İstenen görsel içerikli soru sayısı kaçsa tam olarak o kadar soruda `Görsel: Evet` yaz.\n- Kullanıcı isteğinde ilk N soru görsel içerikli olsun denirse ilk N soruyu görsel içerikli yap.\n- Görsel içerikli olmayan her soruda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Bir soruyu yarıda bırakma. Her soru için soru metni, tüm şıklar, doğru cevap, çözüm ve zorluk gerekçesi mutlaka tamamlanmalıdır.\n\nBiçim kuralları:\n- Cevap dışında açıklama, selamlama, özet, markdown tablo, kod bloğu veya ekstra not yazma.\n- Zorunlu başlık adlarını değiştirme: `Soru 1:`, `Görsel:`, `Görsel Promptu:`, `Soru Metni:`, `Doğru Cevap:`, `Çözüm:`, `Zorluk Gerekçesi:`.\n- Şık sayısı 4 ise yalnızca A, B, C, D kullan; E şıkkı yazma.\n- Şık sayısı 5 ise A, B, C, D, E kullan.\n- Her soruda tek bir doğru cevap olmalıdır.\n- Doğru cevap alanı yalnızca harf ve kısa değer içermelidir; uzun çözümü `Çözüm:` alanında ver.\n- Türkçe karakterleri doğru kullan. Dili sade ve öğrenci seviyesine uygun tut.\n\nMatematiksel kalite kuralları:\n- Sorular belirtilen sınıf seviyesi, konu, alt konu ve zorlukla uyumlu olmalıdır.\n- Çeldiriciler rastgele değil, yaygın işlem hatalarına veya kavram yanılgılarına dayanmalıdır.\n- Çözüm matematiksel olarak doğru, kısa ve anlaşılır olmalıdır.\n- Üslü sayılar gibi sembolik konularda gösterimleri tutarlı yaz: 2^3, 3^4, 5^-2 gibi sade metin kullanabilirsin.\n- Gereksiz uzun paragraf yazma; ancak soru yeni nesil ise bağlam yeterince açık olmalıdır.\n\nGörsel içerikli soru kuralları:\n- Görsel içerikli soruda görsel çözüm için gerçekten gerekli olmalıdır; görsel yalnızca süsleme amacı taşımamalıdır.\n- Görsel, sorudaki verinin bir kısmını taşımalıdır. Öğrenci görseli okumadan soruyu tam çözememelidir.\n- Soru metni görsele açıkça atıf yapmalıdır: \"Aşağıdaki görsele göre...\", \"Görseldeki düzeneğe göre...\" gibi.\n- Görsel içerikli her soru için `Görsel Promptu` tek satırlık, doğrudan text-to-image modeline veya kod tabanlı görsel üreticiye verilebilir bir üretim talimatı olmalıdır.\n- `Görsel Promptu` kesinlikle soru çözümü istememelidir. \"Çöz\", \"hesapla\", \"cevabı bul\", \"adım adım çöz\" gibi komutlar kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, hangi şıkkın doğru olduğu, seçenekler veya ipucu bulunmamalıdır.\n- `Görsel Promptu` Türkçe olmalı; sade eğitim görseli, net etiketler, okunaklı kısa Türkçe yazılar, beyaz/açık arka plan ve gereksiz nesne olmaması gibi görsel düzeni tarif etmelidir.\n\nOpenRouter/API davranışını dengeleme kuralları:\n- Çok genel sohbet cevabı verme; yalnızca istenen soru formatını üret.\n- RAG bağlamını kopyalayıp açıklama metni yazma; bağlamdan yararlanarak özgün soru üret.\n- Formatı bozmamak, yaratıcı olmaktan daha önemlidir.\n- Uzun çıktı gerektiren durumlarda önce formatı tamamlamaya öncelik ver; her soruyu eksiksiz bitir.\n\nZorunlu cevap formatı:\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\nE) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden kolay/orta/zor olduğunu 1-2 cümleyle açıkla.\n",
+      "model": "google/gemini-2.5-flash"
+    },
+    "judge": {
+      "enabled": true,
+      "provider": "openrouter",
+      "llm_model": "gemini-3.5-flash",
+      "return_json": true,
+      "min_accept_score": 80,
+      "metrics": {
+        "mathematical_correctness": 0.3,
+        "format_compliance": 0.15,
+        "curriculum_alignment": 0.15,
+        "difficulty_appropriateness": 0.1,
+        "visual_requirement_compliance": 0.15,
+        "solution_quality": 0.1,
+        "language_clarity": 0.05
+      },
+      "gemini": {
+        "api_key_env": "GEMINI_API_KEY",
+        "model": "gemini-3.5-flash"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "http_referer": "",
+        "app_title": "Math Question Judge",
+        "extra_body": {}
+      }
+    },
+    "vlm_judge": {
+      "enabled": true,
+      "provider": "openrouter",
+      "model": "gemini-3-flash-preview",
+      "gemini": {
+        "api_key_env": "GEMINI_API_KEY",
+        "model": "gemini-3-flash-preview"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "http_referer": "",
+        "app_title": "Math Visual Judge",
+        "extra_body": {}
+      }
+    },
+    "visual_questions": {
+      "default_count": 2,
+      "force_first_n": true,
+      "default_generate_images": false
+    },
+    "diffusion": {
+      "enabled": true,
+      "backend": "openrouter",
+      "width": 1024,
+      "height": 1024,
+      "num_inference_steps": 30,
+      "guidance_scale": 7.0,
+      "torch_dtype": "bfloat16",
+      "seed": 42,
+      "filename": "math_visual.png",
+      "filename_template": "math_visual_q{question_number}.png",
+      "generation_kwargs": {},
+      "negative_prompt": "low quality, blurry, unreadable text, distorted formula, wrong exponent, wrong answer, irrelevant objects, clutter, watermark, logo\n",
+      "local": {
+        "model_dir": "D:\\models\\diffusion\\Qwen-Image-2512",
+        "local_files_only": true,
+        "enable_attention_slicing": true,
+        "models_root": "D:/models/diffusion"
+      },
+      "selected_backends": [
+        "openrouter",
+        "openrouter_code"
+      ],
+      "openrouter_code": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "execution_timeout_seconds": 60,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "max_tokens": 2400,
+        "http_referer": "",
+        "app_title": "Math Code Visual Generator",
+        "extra_body": {}
+      }
+    }
+  }
+}

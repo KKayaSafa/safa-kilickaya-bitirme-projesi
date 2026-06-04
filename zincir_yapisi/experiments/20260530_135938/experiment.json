@@ -1,0 +1,732 @@
+{
+  "experiment_id": "20260530_135938",
+  "timestamp": "2026-05-30T13:59:38",
+  "inputs": {
+    "lesson": "Matematik",
+    "grade": "9",
+    "topic": "Üslü Sayılar",
+    "subtopic": "Üslü Sayıların Tanımı ve Gösterimi",
+    "difficulty": "zor",
+    "question_count": 5,
+    "choice_count": 5,
+    "visual_question_count": 2,
+    "generate_visual": true,
+    "generator_provider": "local_peft",
+    "generator_model": "D:/models/models/gemma-3-12b-it",
+    "selected_image_backends": [
+      "openrouter",
+      "openrouter_code"
+    ],
+    "judge_provider": "openrouter",
+    "vlm_judge_provider": "openrouter"
+  },
+  "timings": {
+    "rag_seconds": 0.01,
+    "generation_seconds": 454.21,
+    "judge_seconds": 9.442,
+    "diffusion_seconds": 32.811,
+    "vlm_seconds": 11.142,
+    "total_seconds": 525.58
+  },
+  "summary": {
+    "experiment_id": "20260530_135938",
+    "timestamp": "2026-05-30T13:59:38",
+    "lesson": "Matematik",
+    "grade": "9",
+    "topic": "Üslü Sayılar",
+    "subtopic": "Üslü Sayıların Tanımı ve Gösterimi",
+    "difficulty": "zor",
+    "question_count_requested": 5,
+    "choice_count": 5,
+    "visual_question_count_requested": 2,
+    "visual_prompt_count_found": 2,
+    "image_count_generated": 4,
+    "generator_provider": "local_peft",
+    "generator_model": "D:/models/models/gemma-3-12b-it",
+    "selected_image_backends": "openrouter | openrouter_code",
+    "judge_provider": "openrouter",
+    "vlm_judge_provider": "openrouter",
+    "time_rag_seconds": 0.01,
+    "time_generation_seconds": 454.21,
+    "time_judge_seconds": 9.442,
+    "time_diffusion_seconds": 32.811,
+    "time_vlm_seconds": 11.142,
+    "time_total_seconds": 525.58,
+    "judge_score": 33.0,
+    "judge_final_score": 33.0,
+    "judge_accepted": false,
+    "judge_summary": "Üretilen soruların matematiksel doğruluğu ve format uyumluluğu ciddi sorunlar içermektedir. Özellikle ilk sorudaki matematiksel hata ve zorluk seviyesinin istenen 'zor' seviyeden çok uzak olması kabul edilemez. Görsel gereksinimleri de tam olarak karşılanmamıştır.",
+    "judge_model": "google/gemini-2.5-flash",
+    "metric_curriculum_alignment_score": 80.0,
+    "metric_curriculum_alignment_weight": 0.15,
+    "metric_curriculum_alignment_reason": "Ders, sınıf, konu ve alt konu (Üslü Sayılar, Tanımı ve Gösterimi) genel olarak uyumludur. Ancak, ilk soru üslü sayılarla doğrudan ilgili değildir ve geometri bilgisi gerektirmektedir. RAG bağlamı üslü sayılarla ilgili olmasına rağmen, ilk soruda bu bağlamdan uzaklaşılmıştır.",
+    "metric_difficulty_appropriateness_score": 0.0,
+    "metric_difficulty_appropriateness_weight": 0.1,
+    "metric_difficulty_appropriateness_reason": "İstenen zorluk seviyesi 'zor' olmasına rağmen, üretilen soruların çoğu (Soru 2, 3, 4, 5) kolay veya orta seviyededir. Soru 1'in zorluk gerekçesi de hatalı çözüm nedeniyle anlamsız kalmıştır. Genel olarak, sorular istenen zorluk seviyesini karşılamamaktadır.",
+    "metric_format_compliance_score": 60.0,
+    "metric_format_compliance_weight": 0.15,
+    "metric_format_compliance_reason": "İstenen soru sayısı (5) ve şık sayısı (5) tutturulmuştur. Ancak, zorluk gerekçeleri genellikle yetersizdir ve istenen 'zor' seviyeye uygun değildir. Görsel içerikli soru sayısı 2 olmasına rağmen, görsel promptları ve görselin soruyla entegrasyonu tam değildir.",
+    "metric_language_clarity_score": 80.0,
+    "metric_language_clarity_weight": 0.05,
+    "metric_language_clarity_reason": "Soru metinleri ve şıklar genel olarak açık ve anlaşılırdır. Dilbilgisi veya yazım hatası bulunmamaktadır. Ancak, Soru 1'deki 'ikizkenar' ve 'alan formülü' arasındaki çelişki dilsel bir netlik sorununa yol açmaktadır.",
+    "metric_mathematical_correctness_score": 0.0,
+    "metric_mathematical_correctness_weight": 0.3,
+    "metric_mathematical_correctness_reason": "Soru 1'in çözümü tamamen hatalıdır. Üçgenin ikizkenar olduğu belirtilmesine rağmen eşkenar üçgen formülü kullanılmış ve kenar hesaplamaları yanlış yapılmıştır. Ayrıca, 'ikizkenar' tanımıyla alan formülü çelişmektedir. Diğer soruların çözümleri doğru olsa da ilk sorudaki bu kritik hata kabul edilemez.",
+    "metric_solution_quality_score": 20.0,
+    "metric_solution_quality_weight": 0.1,
+    "metric_solution_quality_reason": "Soru 1'in çözümü tamamen yanlıştır ve matematiksel olarak hatalıdır. Diğer soruların çözümleri doğru ve anlaşılır olsa da, ilk sorudaki bu büyük hata çözüm kalitesini düşürmektedir.",
+    "metric_visual_requirement_compliance_score": 40.0,
+    "metric_visual_requirement_compliance_weight": 0.15,
+    "metric_visual_requirement_compliance_reason": "İlk 2 soru görsel içerikli, kalanlar görselsizdir, bu kurala uyulmuştur. Görsel promptları tek satırdır. Ancak, Soru 1'deki görselin çözüm için zorunlu yorumlanması gerekliliği, sorunun kendisindeki matematiksel hata nedeniyle anlamsız kalmıştır. Soru 2'deki görsel, sadece sayıları listelemek yerine daha karmaşık bir veri sunabilirdi. Görsel promptları 'sade eğitim görseli' ve 'net etiketler' gibi genel ifadeler içerse de, görselin soru verisinin bir kısmını taşıması ve öğrencinin çözüm için görseli yorumlaması zorunluluğu tam olarak sağlanamamıştır."
+  },
+  "questions_table": [
+    {
+      "experiment_id": "20260530_135938",
+      "question_number": 1,
+      "is_visual": true,
+      "has_visual_prompt": true,
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "image_paths": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png | C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+      "image_backends": "openrouter | openrouter_code",
+      "code_paths": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.py",
+      "correct_answer": "B",
+      "question_text": "Aşağıdaki görsele göre, en küçük üçgenin çevresi ile en büyük üçgenin çevresi arasındaki fark kaç birimdir? (Varsayalım ki her üçgen ikizkenardır ve alan formülü A = (a^2 * sqrt(3)) / 4).",
+      "option_A": "3√3",
+      "option_B": "4√3",
+      "option_C": "5√3",
+      "option_D": "6√3",
+      "option_E": "7√3",
+      "visual_prompt": "Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde 3 farklı büyüklükteki üçgen dizisi göster; her üçgenin alanı sırasıyla 4, 9, 16 birimkaredir; kısa Türkçe 'Alan' etiketleri kullan; çözüm, doğru cevap, seçenek veya ipucu yazma.",
+      "difficulty_reason": "Bu soru orta zorluktadır çünkü hem alan formülünü hem de çevre hesaplama kuralını bilmeyi gerektirir. Ayrıca, öğrenciden en küçük ve en büyük alanlara karşılık gelen kenar uzunluklarını ayrı ayrı bulup çevrelerini hesaplamasını ve sonra farkını bulmasını istemektedir.",
+      "openrouter_image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "openrouter_model": "google/gemini-3.1-flash-image-preview",
+      "openrouter_code_path": null,
+      "openrouter_language": null,
+      "openrouter_vlm_score": 90.0,
+      "openrouter_vlm_accepted": true,
+      "openrouter_vlm_summary": "Görsel, prompt'a uygun ve soruyu destekleyici niteliktedir. Okunaklı ve pedagojik olarak uygundur.",
+      "openrouter_vlm_provider": "openrouter",
+      "openrouter_vlm_model": "google/gemini-2.5-flash",
+      "openrouter_code_image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+      "openrouter_code_model": "google/gemini-2.5-flash",
+      "openrouter_code_code_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.py",
+      "openrouter_code_language": "python",
+      "openrouter_code_vlm_score": 70.0,
+      "openrouter_code_vlm_accepted": true,
+      "openrouter_code_vlm_summary": "Görsel prompt'a uygun olarak 3 farklı büyüklükte üçgeni ve alan etiketlerini içeriyor. Ancak, üçgenlerin ikizkenar olduğu belirtilmesine rağmen görseldeki üçgenler eşkenar üçgen gibi çizilmiş. Bu durum, sorunun çözümünde kullanılan formülle çelişiyor ve öğrenciyi yanıltabilir. Ayrıca, üçgenlerin konumlandırması biraz dağınık duruyor.",
+      "openrouter_code_vlm_provider": "openrouter",
+      "openrouter_code_vlm_model": "google/gemini-2.5-flash"
+    },
+    {
+      "experiment_id": "20260530_135938",
+      "question_number": 2,
+      "is_visual": true,
+      "has_visual_prompt": true,
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+      "image_paths": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png | C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png",
+      "image_backends": "openrouter | openrouter_code",
+      "code_paths": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.py",
+      "correct_answer": "C",
+      "question_text": "Aşağıdaki görselde verilen değerlerden en büyüğü hangisidir?",
+      "option_A": "2^(-2)",
+      "option_B": "3^(-1)",
+      "option_C": "(1/2)^(-1)",
+      "option_D": "5^0",
+      "option_E": "10^(-1)",
+      "visual_prompt": "Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde 5 farklı sayısal değer içeren etiketli kutular dizisi göster; etiketler sırasıyla 2^(-2), 3^(-1), (1/2)^(-1), 5^0, 10^(-1) olsun; her kutu farklı bir rengin içinde olsun; çözüm, doğru cevap, seçenek veya ipucu yazma.",
+      "difficulty_reason": "Bu soru kolaydır çünkü basit üslü ifadelerin değerlerini hesaplamayı gerektirir. Öğrencinin sadece üslü ifadeler konusundaki temel bilgisini test eder.",
+      "openrouter_image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+      "openrouter_model": "google/gemini-3.1-flash-image-preview",
+      "openrouter_code_path": null,
+      "openrouter_language": null,
+      "openrouter_vlm_score": 95.0,
+      "openrouter_vlm_accepted": true,
+      "openrouter_vlm_summary": "Görsel, matematik sorusuyla tamamen ilişkili, okunaklı ve pedagojik olarak uygun. Herhangi bir yanıltıcı unsur veya hatalı matematiksel ifade içermiyor. Soru bankası için kullanılabilir kalitede ve doğru cevabı ele vermiyor. Sadece (1/2)^(-1) ifadesindeki parantezlerin biraz daha belirgin olması görsel kaliteyi artırabilir.",
+      "openrouter_vlm_provider": "openrouter",
+      "openrouter_vlm_model": "google/gemini-2.5-flash",
+      "openrouter_code_image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png",
+      "openrouter_code_model": "google/gemini-2.5-flash",
+      "openrouter_code_code_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.py",
+      "openrouter_code_language": "python",
+      "openrouter_code_vlm_score": 60.0,
+      "openrouter_code_vlm_accepted": false,
+      "openrouter_code_vlm_summary": "Görselin genel amacı anlaşılır olsa da, son kutunun boyutu ve içindeki ifadenin konumu görsel kalitesini düşürmektedir. Bu durum, görselin profesyonel bir eğitim materyali olarak kullanılabilirliğini olumsuz etkilemektedir.",
+      "openrouter_code_vlm_provider": "openrouter",
+      "openrouter_code_vlm_model": "google/gemini-2.5-flash"
+    },
+    {
+      "experiment_id": "20260530_135938",
+      "question_number": 3,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "image_paths": "",
+      "image_backends": "",
+      "code_paths": "",
+      "correct_answer": "B",
+      "question_text": "(2^3)^2 ifadesinin eşiti nedir?",
+      "option_A": "2^5",
+      "option_B": "2^6",
+      "option_C": "2^9",
+      "option_D": "4^5",
+      "option_E": "8^2",
+      "visual_prompt": "Yok",
+      "difficulty_reason": "Bu soru kolaydır çünkü üslerin çarpılması kuralını doğrudan uygular. Kavramsal bir zorluk yoktur."
+    },
+    {
+      "experiment_id": "20260530_135938",
+      "question_number": 4,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "image_paths": "",
+      "image_backends": "",
+      "code_paths": "",
+      "correct_answer": "D",
+      "question_text": "Bir dikdörtgenin kısa kenarı 4 cm, uzun kenarı ise kısa kenarının 3 katıdır. Bu dikdörtgenin alanı kaç cm^2'dir?",
+      "option_A": "12",
+      "option_B": "24",
+      "option_C": "36",
+      "option_D": "48",
+      "option_E": "72",
+      "visual_prompt": "Yok",
+      "difficulty_reason": "Bu soru kolaydır çünkü basit çarpma işlemini gerektirir. Dikdörtgenin alanını bulma konusunda temel bir problemi çözer."
+    },
+    {
+      "experiment_id": "20260530_135938",
+      "question_number": 5,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "image_paths": "",
+      "image_backends": "",
+      "code_paths": "",
+      "correct_answer": "A",
+      "question_text": "2^x = 1/8 olduğuna göre x kaçtır?",
+      "option_A": "-3",
+      "option_B": "-2",
+      "option_C": "2",
+      "option_D": "3",
+      "option_E": "4",
+      "visual_prompt": "Yok",
+      "difficulty_reason": "Bu soru orta zorluktadır çünkü negatif üslerin ve kesirli kuvvetlerin anlaşılmasını gerektirir. 1/8'in 2 tabanında üslü gösterimine çevrilebilmesi önemlidir."
+    }
+  ],
+  "generated_questions": "- RAG bağlamı ilgiliyse mutlaka kullan.\n- Bağlam yetersizse bunu belli etmeden, genel matematik bilgisiyle ama müfredata uygun üret.\n- İstenen soru ve şık sayısına uy.\n- Görsel içerikli sorular için `Görsel Promptu` alanını soru çözümü değil, görsel üretim talimatı olarak yaz.\n- Her soru için doğru cevap, çözüm ve zorluk gerekçesi yaz.\nmodel\nSoru 1:\nGörsel: Evet\nGörsel Promptu: Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde 3 farklı büyüklükteki üçgen dizisi göster; her üçgenin alanı sırasıyla 4, 9, 16 birimkaredir; kısa Türkçe 'Alan' etiketleri kullan; çözüm, doğru cevap, seçenek veya ipucu yazma.\nSoru Metni: Aşağıdaki görsele göre, en küçük üçgenin çevresi ile en büyük üçgenin çevresi arasındaki fark kaç birimdir? (Varsayalım ki her üçgen ikizkenardır ve alan formülü A = (a^2 * sqrt(3)) / 4).\nA) 3√3\nB) 4√3\nC) 5√3\nD) 6√3\nE) 7√3\n\nDoğru Cevap:\nB\n\nÇözüm:\nEn küçük üçgenin alanı 4 = (a^2 * sqrt(3)) / 4 => a^2 = 16 / sqrt(3) => a = 4 / (sqrt(3)/2) = 2√3. Çevresi 3a = 6√3. En büyük üçgenin alanı 16 = (a^2 * sqrt(3)) / 4 => a^2 = 64 / sqrt(3) => a = 8 / (sqrt(3)/2) = 4√3. Çevresi 3a = 12√3. Fark: 12√3 - 6√3 = 6√3.\n\nZorluk Gerekçesi:\nBu soru orta zorluktadır çünkü hem alan formülünü hem de çevre hesaplama kuralını bilmeyi gerektirir. Ayrıca, öğrenciden en küçük ve en büyük alanlara karşılık gelen kenar uzunluklarını ayrı ayrı bulup çevrelerini hesaplamasını ve sonra farkını bulmasını istemektedir.\n\nSoru 2:\nGörsel: Evet\nGörsel Promptu: Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde 5 farklı sayısal değer içeren etiketli kutular dizisi göster; etiketler sırasıyla 2^(-2), 3^(-1), (1/2)^(-1), 5^0, 10^(-1) olsun; her kutu farklı bir rengin içinde olsun; çözüm, doğru cevap, seçenek veya ipucu yazma.\nSoru Metni: Aşağıdaki görselde verilen değerlerden en büyüğü hangisidir?\nA) 2^(-2)\nB) 3^(-1)\nC) (1/2)^(-1)\nD) 5^0\nE) 10^(-1)\n\nDoğru Cevap:\nC\n\nÇözüm:\nDeğerleri hesaplayalım: 2^(-2) = 1/4 = 0.25, 3^(-1) = 1/3 ≈ 0.33, (1/2)^(-1) = 2, 5^0 = 1, 10^(-1) = 1/10 = 0.1. En büyük değer 2'dir.\n\nZorluk Gerekçesi:\nBu soru kolaydır çünkü basit üslü ifadelerin değerlerini hesaplamayı gerektirir. Öğrencinin sadece üslü ifadeler konusundaki temel bilgisini test eder.\n\nSoru 3:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: (2^3)^2 ifadesinin eşiti nedir?\nA) 2^5\nB) 2^6\nC) 2^9\nD) 4^5\nE) 8^2\n\nDoğru Cevap:\nB\n\nÇözüm:\nÜssün üssü alındığında üsler çarpılır. (2^3)^2 = 2^(3*2) = 2^6.\n\nZorluk Gerekçesi:\nBu soru kolaydır çünkü üslerin çarpılması kuralını doğrudan uygular. Kavramsal bir zorluk yoktur.\n\nSoru 4:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: Bir dikdörtgenin kısa kenarı 4 cm, uzun kenarı ise kısa kenarının 3 katıdır. Bu dikdörtgenin alanı kaç cm^2'dir?\nA) 12\nB) 24\nC) 36\nD) 48\nE) 72\n\nDoğru Cevap:\nD\n\nÇözüm:\nUzun kenar = 4 * 3 = 12 cm. Alan = Kısa kenar * Uzun kenar = 4 * 12 = 48 cm^2.\n\nZorluk Gerekçesi:\nBu soru kolaydır çünkü basit çarpma işlemini gerektirir. Dikdörtgenin alanını bulma konusunda temel bir problemi çözer.\n\nSoru 5:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: 2^x = 1/8 olduğuna göre x kaçtır?\nA) -3\nB) -2\nC) 2\nD) 3\nE) 4\n\nDoğru Cevap:\nA\n\nÇözüm:\n1/8 = 1/(2^3) = 2^-3'tür. 2^x = 2^-3 ise x = -3'tür.\n\nZorluk Gerekçesi:\nBu soru orta zorluktadır çünkü negatif üslerin ve kesirli kuvvetlerin anlaşılmasını gerektirir. 1/8'in 2 tabanında üslü gösterimine çevrilebilmesi önemlidir.",
+  "user_request": "Ders: Matematik\nSınıf: 9\nKonu: Üslü Sayılar\nAlt Konu: Üslü Sayıların Tanımı ve Gösterimi\nZorluk: zor\nSoru Sayısı: 5\nŞık Sayısı: 5\nGörsel İçerikli Soru Sayısı: 2\n\nGörsel içerikli soru üretim sözleşmesi:\n- İlk 2 soru kesinlikle görsel içerikli olsun; kalan sorular kesinlikle görselsiz olsun.\n- Görsel içerikli soru sayısı tam olarak 2 olmalıdır; eksik veya fazla üretme.\n- Görsel içerikli sorularda `Görsel: Evet` yaz.\n- Görsel içermeyen sorularda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Görsel içerikli sorularda öğrencinin çözüm için görseli yorumlaması zorunlu olsun.\n- Görsel yalnızca süsleme olmasın; soru verisinin bir kısmını taşısın.\n- Soru metni görsele açıkça atıf yapsın: \"Aşağıdaki görsele göre...\" veya \"Görseldeki düzeneğe göre...\" gibi.\n- Her görsel içerikli soru için `Görsel Promptu` alanında tek satırlık, doğrudan text-to-image modeline veya kod tabanlı görsel üreticiye verilebilir Türkçe bir prompt yaz.\n- `Görsel Promptu` bir matematik çözümü değil, yalnızca görsel üretim talimatı olmalıdır.\n- `Görsel Promptu` içinde \"çöz\", \"hesapla\", \"cevabı bul\", \"adım adım çöz\" gibi ifadeler kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, şıklar veya hangi şıkkın doğru olduğu bulunmasın.\n- `Görsel Promptu` sade eğitim görseli, net etiketler, kısa Türkçe yazılar, açık arka plan ve gereksiz nesne olmaması gibi görsel kalite talimatları içersin.\n- `Görsel Promptu` tek satır olsun; madde işareti veya çok satırlı açıklama yazma.\n\nBu parametrelere göre tam olarak 5 adet 5 şıklı çoktan seçmeli soru üret.\nCevapta yalnızca aşağıdaki formatta sorular bulunsun; format dışı açıklama yazma.\n\nHer soru için zorunlu format:\n\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\nE) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden zor olduğunu 1-2 cümleyle açıkla.",
+  "rag_context": "[Kaynak 1 | skor=0.6699 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nöntemiyle yazınız. Sonuçlarınızı sınıf arkadaşlarınızın sonuçları ile karşılaştırınız. Elde ettiğiniz sayı kümesini sembol kullanarak yazınız.   \n8. Doğal sayıları ( N ), tam sayıları $( \\mathbb { Z } )$ , rasyonel sayıları ( $\\mathbb { Q }$ ) ve irrasyonel sayıları ( $\\mathbb { Q } ^ { \\prime }$ ) kapsayan bir küme var mıdır? Fikirlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# 9. Sıra Sizde\n\n# Aşağıdaki soruları cevaplayınız.\n\n1.\t Tabloda verilen sayı kümelerini listeleme veya ortak özellik yöntemi ile ifade ederek tabloyu doldurunuz.\n\n<table><tr><td>Kümenin \nAdı</td><td>Kümenin Sözel İfadesi</td><td>Listeleme Yöntemi</td><td>Ortak Özellik \nYöntemi</td></tr><tr><td>T</td><td>tek tam sayilar kümesi</td><td></td><td></td></tr><tr><td>D</td><td>5/2 ile 10√2arasında olanDOGAL sayilar kümesi</td><td></td><td></td></tr><tr><td>Ç</td><td>-3·10-2ile 42arasındaki Çift tam sayilar kümesi</td><td>\n\n[Kaynak 2 | skor=0.6685 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\ni} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma\n$$\n\nBoşlukları uygun şekilde doldurup önermenizi matematiksel olarak doğrulayınız.\n\na ve b nin negatif tam sayı olduğu durumlar için oluşturduğunuz önermeleri matematiksel olarak doğrulayınız. Doğrulama yöntemlerinizi sınıf arkadaşlarınızın kullandığı yöntemlerle karşılaştırarak kullanışlılık açısından değerlendiriniz.\n\n# 1. ÖRNEK\n\nÜslü gösterimlerle çarpma ve bölme işlemlerine dair elde ettiğiniz önermelerden yararlanarak $\\frac { 0 , 5 \\cdot 2 ^ { 7 } } { \\left( - { \\frac { 1 } { 2 } } \\right) ^ { - 3 } }$ ifadesinin eşitini bulunuz. 21-d n\n\n# Çözüm\n\n$$\n0, 5 = \\frac {5}{1 0} = \\frac {1}{2} = 2 ^ {- 1} \\operatorname {v e} \\left(- \\frac {1}{2}\\right) ^ {- 3} = (- 2) ^ {3} = - 2 ^ {3} \\operatorname {o l u r}.\n$$\n\nÜslü gösterimlerde çarpma ve bölme işlemlerin\n\n[Kaynak 3 | skor=0.6571 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nYanda verilen iş ilanını inceleyiniz.\n\nİşe alınacak kişilerde aranan şartlardan bazılarının belirttiği sayı değerleri matematiksel olarak nasıl ifade edilebilir?\n\nGörüşlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# Sayı Kümeleri\n\nSayı doğrusu üzerinde iki farklı nokta arasında yer alan gerçek sayılar bir aralık belirtir. Gerçek sayılar, sayı doğrusu üzerinde veya aralık gösteriminden farklı olarak başka biçimlerde ifade edilebilir mi? 1 ile 6 arasındaki doğal sayılar, $\\frac { 1 } { 2 } \\dot { 1 } | \\mathbf { e } \\frac { 1 6 } { 3 }$ $\\frac 1 2$ arasındaki rasyonel sayılar aralık şeklinde gösterilebilir mi? Aralık şeklinde ifade edilen veya edilemeyen sayı topluluklarına örnekler veriniz.\n\n# 10. Uygulama\n\n![](images/0534983c65ce47b06a172b87d53d1603801134f0f4cd025422cb3931c4a040ae.jpg)\n\n# Sayı Kümeleri\n\nVerilenleri inceleyerek aşağıdaki soruları cevaplayınız.\n\nBazı firmalara ait otobüsler\n\n[Kaynak 4 | skor=0.5957 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nUygulama\n\nGerçek Sayılarda $\\mathbf { g } ( \\mathbf { x } ) = \\mathbf { a } \\mathbf { x }$ Şeklinde Tanımlı Doğrusal Fonksiyonların İncelenmesi\n\nAşağıdaki soruları cevaplayınız.\n\n1. Tablo 1’de a gerçek sayısının bazı değerleri için oluşturulan, gerçek sayılarda tanımlı fonksiyonlar verilmiştir. Bu fonksiyonların verilen x değerleri için aldığı değerleri bularak tabloda ilgili yere örnekteki gibi yazınız.\n\nTablo 1   \n\n<table><tr><td>Fonksiyon</td><td>x = -2</td><td>x = -1</td><td>x = 0</td><td>x = 1</td><td>x = 2</td></tr><tr><td>f(x) = x</td><td>f(-2) = -2</td><td>f(-1) = -1</td><td>f(0) = 0</td><td>f(1) = 1</td><td>f(2) = 2</td></tr><tr><td>h(x) = 3x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>k(x) = x/2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>m(x) = -2x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>n(x) = -2x/3</td><td></td><td></\n\n[Kaynak 5 | skor=0.5899 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nrken neden ondalık gösterime ihtiyaç duyulmaktadır?\n\nerçek sayıların üslü ve köklü gösterimleri, matematikte ve gerçek yaşamda birçok alanda kullanılmaktadır. Üslü ve köklü gösterimler fizik, kimya, biyoloji, astronomi, mühendislik, ekonomi, bilgisayar bilimleri gibi alanlarda kullanılarak karmaşık problemlerin çözümü daha etkin şekilde yapılmaktadır.\n\n# Gerçek Sayıların Üslü Gösterimi\n\nAşağıda gerçek yaşamda karşılaşılan çok büyük veya çok küçük sayı örnekleri verilmiştir.\n\nIşık hızının yaklaşık değeri, saatte 1 080 000 000 kmʼdir.   \n• İnsan vücudundaki atom sayısının yaklaşık değeri, 28 basamaklı 7000...0 sayısı ile ifade edilebilir.   \nArşimet, tüm evreni doldurmak için gereken kum tanesi sayısını ifade etmek için 64 basamaklı 800…0 sayısını kullanmıştır.   \n• Evrendeki yıldızların sayısının yaklaşık değeri, 23 basamaklı 10…0 sayısı ile ifade edilebilir.   \n• Bir hidrojen atomunun çe",
+  "retrieved_docs": [
+    {
+      "id": 102,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 102,
+      "text": "öntemiyle yazınız. Sonuçlarınızı sınıf arkadaşlarınızın sonuçları ile karşılaştırınız. Elde ettiğiniz sayı kümesini sembol kullanarak yazınız.   \n8. Doğal sayıları ( N ), tam sayıları $( \\mathbb { Z } )$ , rasyonel sayıları ( $\\mathbb { Q }$ ) ve irrasyonel sayıları ( $\\mathbb { Q } ^ { \\prime }$ ) kapsayan bir küme var mıdır? Fikirlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# 9. Sıra Sizde\n\n# Aşağıdaki soruları cevaplayınız.\n\n1.\t Tabloda verilen sayı kümelerini listeleme veya ortak özellik yöntemi ile ifade ederek tabloyu doldurunuz.\n\n<table><tr><td>Kümenin \nAdı</td><td>Kümenin Sözel İfadesi</td><td>Listeleme Yöntemi</td><td>Ortak Özellik \nYöntemi</td></tr><tr><td>T</td><td>tek tam sayilar kümesi</td><td></td><td></td></tr><tr><td>D</td><td>5/2 ile 10√2arasında olanDOGAL sayilar kümesi</td><td></td><td></td></tr><tr><td>Ç</td><td>-3·10-2ile 42arasındaki Çift tam sayilar kümesi</td><td>",
+      "rank": 1,
+      "score": 0.6698958873748779
+    },
+    {
+      "id": 39,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 39,
+      "text": "i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma\n$$\n\nBoşlukları uygun şekilde doldurup önermenizi matematiksel olarak doğrulayınız.\n\na ve b nin negatif tam sayı olduğu durumlar için oluşturduğunuz önermeleri matematiksel olarak doğrulayınız. Doğrulama yöntemlerinizi sınıf arkadaşlarınızın kullandığı yöntemlerle karşılaştırarak kullanışlılık açısından değerlendiriniz.\n\n# 1. ÖRNEK\n\nÜslü gösterimlerle çarpma ve bölme işlemlerine dair elde ettiğiniz önermelerden yararlanarak $\\frac { 0 , 5 \\cdot 2 ^ { 7 } } { \\left( - { \\frac { 1 } { 2 } } \\right) ^ { - 3 } }$ ifadesinin eşitini bulunuz. 21-d n\n\n# Çözüm\n\n$$\n0, 5 = \\frac {5}{1 0} = \\frac {1}{2} = 2 ^ {- 1} \\operatorname {v e} \\left(- \\frac {1}{2}\\right) ^ {- 3} = (- 2) ^ {3} = - 2 ^ {3} \\operatorname {o l u r}.\n$$\n\nÜslü gösterimlerde çarpma ve bölme işlemlerin",
+      "rank": 2,
+      "score": 0.6685438752174377
+    },
+    {
+      "id": 90,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 90,
+      "text": "Yanda verilen iş ilanını inceleyiniz.\n\nİşe alınacak kişilerde aranan şartlardan bazılarının belirttiği sayı değerleri matematiksel olarak nasıl ifade edilebilir?\n\nGörüşlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# Sayı Kümeleri\n\nSayı doğrusu üzerinde iki farklı nokta arasında yer alan gerçek sayılar bir aralık belirtir. Gerçek sayılar, sayı doğrusu üzerinde veya aralık gösteriminden farklı olarak başka biçimlerde ifade edilebilir mi? 1 ile 6 arasındaki doğal sayılar, $\\frac { 1 } { 2 } \\dot { 1 } | \\mathbf { e } \\frac { 1 6 } { 3 }$ $\\frac 1 2$ arasındaki rasyonel sayılar aralık şeklinde gösterilebilir mi? Aralık şeklinde ifade edilen veya edilemeyen sayı topluluklarına örnekler veriniz.\n\n# 10. Uygulama\n\n![](images/0534983c65ce47b06a172b87d53d1603801134f0f4cd025422cb3931c4a040ae.jpg)\n\n# Sayı Kümeleri\n\nVerilenleri inceleyerek aşağıdaki soruları cevaplayınız.\n\nBazı firmalara ait otobüsler",
+      "rank": 3,
+      "score": 0.657058835029602
+    },
+    {
+      "id": 262,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 262,
+      "text": "Uygulama\n\nGerçek Sayılarda $\\mathbf { g } ( \\mathbf { x } ) = \\mathbf { a } \\mathbf { x }$ Şeklinde Tanımlı Doğrusal Fonksiyonların İncelenmesi\n\nAşağıdaki soruları cevaplayınız.\n\n1. Tablo 1’de a gerçek sayısının bazı değerleri için oluşturulan, gerçek sayılarda tanımlı fonksiyonlar verilmiştir. Bu fonksiyonların verilen x değerleri için aldığı değerleri bularak tabloda ilgili yere örnekteki gibi yazınız.\n\nTablo 1   \n\n<table><tr><td>Fonksiyon</td><td>x = -2</td><td>x = -1</td><td>x = 0</td><td>x = 1</td><td>x = 2</td></tr><tr><td>f(x) = x</td><td>f(-2) = -2</td><td>f(-1) = -1</td><td>f(0) = 0</td><td>f(1) = 1</td><td>f(2) = 2</td></tr><tr><td>h(x) = 3x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>k(x) = x/2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>m(x) = -2x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>n(x) = -2x/3</td><td></td><td></",
+      "rank": 4,
+      "score": 0.5956929922103882
+    },
+    {
+      "id": 24,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 24,
+      "text": "rken neden ondalık gösterime ihtiyaç duyulmaktadır?\n\nerçek sayıların üslü ve köklü gösterimleri, matematikte ve gerçek yaşamda birçok alanda kullanılmaktadır. Üslü ve köklü gösterimler fizik, kimya, biyoloji, astronomi, mühendislik, ekonomi, bilgisayar bilimleri gibi alanlarda kullanılarak karmaşık problemlerin çözümü daha etkin şekilde yapılmaktadır.\n\n# Gerçek Sayıların Üslü Gösterimi\n\nAşağıda gerçek yaşamda karşılaşılan çok büyük veya çok küçük sayı örnekleri verilmiştir.\n\nIşık hızının yaklaşık değeri, saatte 1 080 000 000 kmʼdir.   \n• İnsan vücudundaki atom sayısının yaklaşık değeri, 28 basamaklı 7000...0 sayısı ile ifade edilebilir.   \nArşimet, tüm evreni doldurmak için gereken kum tanesi sayısını ifade etmek için 64 basamaklı 800…0 sayısını kullanmıştır.   \n• Evrendeki yıldızların sayısının yaklaşık değeri, 23 basamaklı 10…0 sayısı ile ifade edilebilir.   \n• Bir hidrojen atomunun çe",
+      "rank": 5,
+      "score": 0.5898867249488831
+    }
+  ],
+  "visual_items": [
+    {
+      "question_number": 1,
+      "question_text": "Soru 1:\nGörsel: Evet\nGörsel Promptu: Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde 3 farklı büyüklükteki üçgen dizisi göster; her üçgenin alanı sırasıyla 4, 9, 16 birimkaredir; kısa Türkçe 'Alan' etiketleri kullan; çözüm, doğru cevap, seçenek veya ipucu yazma.\nSoru Metni: Aşağıdaki görsele göre, en küçük üçgenin çevresi ile en büyük üçgenin çevresi arasındaki fark kaç birimdir? (Varsayalım ki her üçgen ikizkenardır ve alan formülü A = (a^2 * sqrt(3)) / 4).\nA) 3√3\nB) 4√3\nC) 5√3\nD) 6√3\nE) 7√3\n\nDoğru Cevap:\nB\n\nÇözüm:\nEn küçük üçgenin alanı 4 = (a^2 * sqrt(3)) / 4 => a^2 = 16 / sqrt(3) => a = 4 / (sqrt(3)/2) = 2√3. Çevresi 3a = 6√3. En büyük üçgenin alanı 16 = (a^2 * sqrt(3)) / 4 => a^2 = 64 / sqrt(3) => a = 8 / (sqrt(3)/2) = 4√3. Çevresi 3a = 12√3. Fark: 12√3 - 6√3 = 6√3.\n\nZorluk Gerekçesi:\nBu soru orta zorluktadır çünkü hem alan formülünü hem de çevre hesaplama kuralını bilmeyi gerektirir. Ayrıca, öğrenciden en küçük ve en büyük alanlara karşılık gelen kenar uzunluklarını ayrı ayrı bulup çevrelerini hesaplamasını ve sonra farkını bulmasını istemektedir.",
+      "prompt": "Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde 3 farklı büyüklükteki üçgen dizisi göster; her üçgenin alanı sırasıyla 4, 9, 16 birimkaredir; kısa Türkçe 'Alan' etiketleri kullan; çözüm, doğru cevap, seçenek veya ipucu yazma.",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "vlm_result": {
+        "score": 90.0,
+        "accepted": true,
+        "summary": "Görsel, prompt'a uygun ve soruyu destekleyici niteliktedir. Okunaklı ve pedagojik olarak uygundur.",
+        "errors": [],
+        "fix_suggestions": [
+          "Üçgenlerin ikizkenar olduğu belirtilmiş ancak görselde eşkenar üçgenler çizilmiş gibi duruyor. Eğer soru metnindeki 'ikizkenar' ifadesi eşkenar üçgeni kastediyorsa sorun yok, ancak genel bir ikizkenar üçgen ise görselin bu durumu daha net yansıtması gerekebilir. Ancak alan formülü eşkenar üçgen formülü olduğu için görselin eşkenar üçgenleri temsil ettiği varsayılabilir."
+        ],
+        "provider": "openrouter",
+        "model": "google/gemini-2.5-flash",
+        "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+        "image_backend": "openrouter"
+      },
+      "images": [
+        {
+          "backend": "openrouter",
+          "model": "google/gemini-3.1-flash-image-preview",
+          "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+          "code_path": null,
+          "language": null,
+          "vlm_result": {
+            "score": 90.0,
+            "accepted": true,
+            "summary": "Görsel, prompt'a uygun ve soruyu destekleyici niteliktedir. Okunaklı ve pedagojik olarak uygundur.",
+            "errors": [],
+            "fix_suggestions": [
+              "Üçgenlerin ikizkenar olduğu belirtilmiş ancak görselde eşkenar üçgenler çizilmiş gibi duruyor. Eğer soru metnindeki 'ikizkenar' ifadesi eşkenar üçgeni kastediyorsa sorun yok, ancak genel bir ikizkenar üçgen ise görselin bu durumu daha net yansıtması gerekebilir. Ancak alan formülü eşkenar üçgen formülü olduğu için görselin eşkenar üçgenleri temsil ettiği varsayılabilir."
+            ],
+            "provider": "openrouter",
+            "model": "google/gemini-2.5-flash",
+            "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+            "image_backend": "openrouter"
+          }
+        },
+        {
+          "backend": "openrouter_code",
+          "model": "google/gemini-2.5-flash",
+          "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+          "code_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.py",
+          "language": "python",
+          "vlm_result": {
+            "score": 70.0,
+            "accepted": true,
+            "summary": "Görsel prompt'a uygun olarak 3 farklı büyüklükte üçgeni ve alan etiketlerini içeriyor. Ancak, üçgenlerin ikizkenar olduğu belirtilmesine rağmen görseldeki üçgenler eşkenar üçgen gibi çizilmiş. Bu durum, sorunun çözümünde kullanılan formülle çelişiyor ve öğrenciyi yanıltabilir. Ayrıca, üçgenlerin konumlandırması biraz dağınık duruyor.",
+            "errors": [
+              "Görseldeki üçgenler ikizkenar olarak belirtilmesine rağmen, eşkenar üçgen gibi çizilmiş. Bu durum, sorunun çözümünde kullanılan eşkenar üçgen alan formülüyle (A = (a^2 * sqrt(3)) / 4) çelişiyor ve öğrenciyi yanıltabilir.",
+              "Üçgenlerin görseldeki konumlandırması biraz dağınık ve estetik açıdan daha düzenli olabilir."
+            ],
+            "fix_suggestions": [
+              "Görseldeki üçgenler, soruda belirtilen 'ikizkenar' özelliğini yansıtacak şekilde çizilmelidir. Eğer çözümde eşkenar üçgen formülü kullanılacaksa, soru metninde 'eşkenar' olduğu belirtilmelidir.",
+              "Üçgenler daha düzenli bir şekilde (örneğin, boyutlarına göre sıralı veya hizalı) yerleştirilebilir."
+            ],
+            "provider": "openrouter",
+            "model": "google/gemini-2.5-flash",
+            "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+            "image_backend": "openrouter_code"
+          }
+        }
+      ]
+    },
+    {
+      "question_number": 2,
+      "question_text": "Soru 2:\nGörsel: Evet\nGörsel Promptu: Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde 5 farklı sayısal değer içeren etiketli kutular dizisi göster; etiketler sırasıyla 2^(-2), 3^(-1), (1/2)^(-1), 5^0, 10^(-1) olsun; her kutu farklı bir rengin içinde olsun; çözüm, doğru cevap, seçenek veya ipucu yazma.\nSoru Metni: Aşağıdaki görselde verilen değerlerden en büyüğü hangisidir?\nA) 2^(-2)\nB) 3^(-1)\nC) (1/2)^(-1)\nD) 5^0\nE) 10^(-1)\n\nDoğru Cevap:\nC\n\nÇözüm:\nDeğerleri hesaplayalım: 2^(-2) = 1/4 = 0.25, 3^(-1) = 1/3 ≈ 0.33, (1/2)^(-1) = 2, 5^0 = 1, 10^(-1) = 1/10 = 0.1. En büyük değer 2'dir.\n\nZorluk Gerekçesi:\nBu soru kolaydır çünkü basit üslü ifadelerin değerlerini hesaplamayı gerektirir. Öğrencinin sadece üslü ifadeler konusundaki temel bilgisini test eder.",
+      "prompt": "Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde 5 farklı sayısal değer içeren etiketli kutular dizisi göster; etiketler sırasıyla 2^(-2), 3^(-1), (1/2)^(-1), 5^0, 10^(-1) olsun; her kutu farklı bir rengin içinde olsun; çözüm, doğru cevap, seçenek veya ipucu yazma.",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+      "vlm_result": {
+        "score": 95.0,
+        "accepted": true,
+        "summary": "Görsel, matematik sorusuyla tamamen ilişkili, okunaklı ve pedagojik olarak uygun. Herhangi bir yanıltıcı unsur veya hatalı matematiksel ifade içermiyor. Soru bankası için kullanılabilir kalitede ve doğru cevabı ele vermiyor. Sadece (1/2)^(-1) ifadesindeki parantezlerin biraz daha belirgin olması görsel kaliteyi artırabilir.",
+        "errors": [],
+        "fix_suggestions": [
+          "(1/2)^(-1) ifadesindeki parantezlerin kalınlığı veya belirginliği artırılabilir."
+        ],
+        "provider": "openrouter",
+        "model": "google/gemini-2.5-flash",
+        "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+        "image_backend": "openrouter"
+      },
+      "images": [
+        {
+          "backend": "openrouter",
+          "model": "google/gemini-3.1-flash-image-preview",
+          "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+          "code_path": null,
+          "language": null,
+          "vlm_result": {
+            "score": 95.0,
+            "accepted": true,
+            "summary": "Görsel, matematik sorusuyla tamamen ilişkili, okunaklı ve pedagojik olarak uygun. Herhangi bir yanıltıcı unsur veya hatalı matematiksel ifade içermiyor. Soru bankası için kullanılabilir kalitede ve doğru cevabı ele vermiyor. Sadece (1/2)^(-1) ifadesindeki parantezlerin biraz daha belirgin olması görsel kaliteyi artırabilir.",
+            "errors": [],
+            "fix_suggestions": [
+              "(1/2)^(-1) ifadesindeki parantezlerin kalınlığı veya belirginliği artırılabilir."
+            ],
+            "provider": "openrouter",
+            "model": "google/gemini-2.5-flash",
+            "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+            "image_backend": "openrouter"
+          }
+        },
+        {
+          "backend": "openrouter_code",
+          "model": "google/gemini-2.5-flash",
+          "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png",
+          "code_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.py",
+          "language": "python",
+          "vlm_result": {
+            "score": 60.0,
+            "accepted": false,
+            "summary": "Görselin genel amacı anlaşılır olsa da, son kutunun boyutu ve içindeki ifadenin konumu görsel kalitesini düşürmektedir. Bu durum, görselin profesyonel bir eğitim materyali olarak kullanılabilirliğini olumsuz etkilemektedir.",
+            "errors": [
+              "Son kutunun (10^(-1) ifadesini içeren) boyutu diğer kutularla orantısız ve çok küçüktür.",
+              "10^(-1) ifadesi, kutunun içinde ortalanmamış ve sağa doğru kaymıştır."
+            ],
+            "fix_suggestions": [
+              "Tüm kutuların boyutları eşit olmalı ve içlerindeki ifadeler kutuların merkezinde yer almalıdır.",
+              "Kutuların renkleri daha belirgin ve birbirinden ayrışan tonlarda seçilebilir."
+            ],
+            "provider": "openrouter",
+            "model": "google/gemini-2.5-flash",
+            "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png",
+            "image_backend": "openrouter_code"
+          }
+        }
+      ]
+    }
+  ],
+  "diffusion_prompts": [
+    "Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde 3 farklı büyüklükteki üçgen dizisi göster; her üçgenin alanı sırasıyla 4, 9, 16 birimkaredir; kısa Türkçe 'Alan' etiketleri kullan; çözüm, doğru cevap, seçenek veya ipucu yazma.",
+    "Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde 5 farklı sayısal değer içeren etiketli kutular dizisi göster; etiketler sırasıyla 2^(-2), 3^(-1), (1/2)^(-1), 5^0, 10^(-1) olsun; her kutu farklı bir rengin içinde olsun; çözüm, doğru cevap, seçenek veya ipucu yazma."
+  ],
+  "image_paths": [
+    "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+    "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+    "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+    "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png"
+  ],
+  "copied_image_paths": [
+    "experiments\\20260530_135938\\images\\math_visual_q1_openrouter.png",
+    "experiments\\20260530_135938\\images\\math_visual_q1_openrouter_code.png",
+    "experiments\\20260530_135938\\images\\math_visual_q2_openrouter.png",
+    "experiments\\20260530_135938\\images\\math_visual_q2_openrouter_code.png"
+  ],
+  "copied_code_paths": [
+    "experiments\\20260530_135938\\codes\\math_visual_q1_openrouter_code.py",
+    "experiments\\20260530_135938\\codes\\math_visual_q2_openrouter_code.py"
+  ],
+  "judge_result": {
+    "final_score": 33.0,
+    "score": 33.0,
+    "accepted": false,
+    "summary": "Üretilen soruların matematiksel doğruluğu ve format uyumluluğu ciddi sorunlar içermektedir. Özellikle ilk sorudaki matematiksel hata ve zorluk seviyesinin istenen 'zor' seviyeden çok uzak olması kabul edilemez. Görsel gereksinimleri de tam olarak karşılanmamıştır.",
+    "metrics": {
+      "curriculum_alignment": {
+        "score": 80.0,
+        "weight": 0.15,
+        "reason": "Ders, sınıf, konu ve alt konu (Üslü Sayılar, Tanımı ve Gösterimi) genel olarak uyumludur. Ancak, ilk soru üslü sayılarla doğrudan ilgili değildir ve geometri bilgisi gerektirmektedir. RAG bağlamı üslü sayılarla ilgili olmasına rağmen, ilk soruda bu bağlamdan uzaklaşılmıştır."
+      },
+      "difficulty_appropriateness": {
+        "score": 0.0,
+        "weight": 0.1,
+        "reason": "İstenen zorluk seviyesi 'zor' olmasına rağmen, üretilen soruların çoğu (Soru 2, 3, 4, 5) kolay veya orta seviyededir. Soru 1'in zorluk gerekçesi de hatalı çözüm nedeniyle anlamsız kalmıştır. Genel olarak, sorular istenen zorluk seviyesini karşılamamaktadır."
+      },
+      "format_compliance": {
+        "score": 60.0,
+        "weight": 0.15,
+        "reason": "İstenen soru sayısı (5) ve şık sayısı (5) tutturulmuştur. Ancak, zorluk gerekçeleri genellikle yetersizdir ve istenen 'zor' seviyeye uygun değildir. Görsel içerikli soru sayısı 2 olmasına rağmen, görsel promptları ve görselin soruyla entegrasyonu tam değildir."
+      },
+      "language_clarity": {
+        "score": 80.0,
+        "weight": 0.05,
+        "reason": "Soru metinleri ve şıklar genel olarak açık ve anlaşılırdır. Dilbilgisi veya yazım hatası bulunmamaktadır. Ancak, Soru 1'deki 'ikizkenar' ve 'alan formülü' arasındaki çelişki dilsel bir netlik sorununa yol açmaktadır."
+      },
+      "mathematical_correctness": {
+        "score": 0.0,
+        "weight": 0.3,
+        "reason": "Soru 1'in çözümü tamamen hatalıdır. Üçgenin ikizkenar olduğu belirtilmesine rağmen eşkenar üçgen formülü kullanılmış ve kenar hesaplamaları yanlış yapılmıştır. Ayrıca, 'ikizkenar' tanımıyla alan formülü çelişmektedir. Diğer soruların çözümleri doğru olsa da ilk sorudaki bu kritik hata kabul edilemez."
+      },
+      "solution_quality": {
+        "score": 20.0,
+        "weight": 0.1,
+        "reason": "Soru 1'in çözümü tamamen yanlıştır ve matematiksel olarak hatalıdır. Diğer soruların çözümleri doğru ve anlaşılır olsa da, ilk sorudaki bu büyük hata çözüm kalitesini düşürmektedir."
+      },
+      "visual_requirement_compliance": {
+        "score": 40.0,
+        "weight": 0.15,
+        "reason": "İlk 2 soru görsel içerikli, kalanlar görselsizdir, bu kurala uyulmuştur. Görsel promptları tek satırdır. Ancak, Soru 1'deki görselin çözüm için zorunlu yorumlanması gerekliliği, sorunun kendisindeki matematiksel hata nedeniyle anlamsız kalmıştır. Soru 2'deki görsel, sadece sayıları listelemek yerine daha karmaşık bir veri sunabilirdi. Görsel promptları 'sade eğitim görseli' ve 'net etiketler' gibi genel ifadeler içerse de, görselin soru verisinin bir kısmını taşıması ve öğrencinin çözüm için görseli yorumlaması zorunluluğu tam olarak sağlanamamıştır."
+      }
+    },
+    "question_level_findings": [
+      {
+        "question_number": 1,
+        "score": 0,
+        "issues": [
+          "Matematiksel olarak hatalı çözüm ve soru kökü (ikizkenar üçgen için eşkenar üçgen alanı kullanılmış, kenar hesaplamaları yanlış).",
+          "Zorluk gerekçesi hatalı çözüm nedeniyle geçersiz.",
+          "Konu (Üslü Sayılar) ile doğrudan ilgisi yok, geometri sorusu.",
+          "Görselin yorumlanması gerekliliği, sorunun hatalı olması nedeniyle anlamsız."
+        ],
+        "strengths": []
+      },
+      {
+        "question_number": 2,
+        "score": 60,
+        "issues": [
+          "Zorluk seviyesi 'zor' yerine 'kolay' olarak belirtilmiş ve gerekçesi yetersiz.",
+          "Görsel, sadece sayıları listelemek yerine daha entegre bir veri sunabilirdi."
+        ],
+        "strengths": [
+          "Matematiksel olarak doğru.",
+          "Görsel gereksinimlerine kısmen uyumlu."
+        ]
+      },
+      {
+        "question_number": 3,
+        "score": 70,
+        "issues": [
+          "Zorluk seviyesi 'zor' yerine 'kolay' olarak belirtilmiş ve gerekçesi yetersiz."
+        ],
+        "strengths": [
+          "Matematiksel olarak doğru.",
+          "Format uyumlu."
+        ]
+      },
+      {
+        "question_number": 4,
+        "score": 50,
+        "issues": [
+          "Zorluk seviyesi 'zor' yerine 'kolay' olarak belirtilmiş ve gerekçesi yetersiz.",
+          "Konu (Üslü Sayılar) ile doğrudan ilgisi yok, temel geometri sorusu."
+        ],
+        "strengths": [
+          "Matematiksel olarak doğru.",
+          "Format uyumlu."
+        ]
+      },
+      {
+        "question_number": 5,
+        "score": 60,
+        "issues": [
+          "Zorluk seviyesi 'zor' yerine 'orta' olarak belirtilmiş ve gerekçesi yetersiz."
+        ],
+        "strengths": [
+          "Matematiksel olarak doğru.",
+          "Format uyumlu."
+        ]
+      }
+    ],
+    "major_errors": [
+      "Soru 1'deki matematiksel hata (yanlış alan formülü ve hesaplamalar).",
+      "İstenen 'zor' zorluk seviyesinin hiçbir soruda karşılanmaması.",
+      "Soru 1 ve Soru 4'ün 'Üslü Sayılar' konusuyla doğrudan ilgili olmaması."
+    ],
+    "minor_errors": [
+      "Zorluk gerekçelerinin yetersizliği.",
+      "Görsel içerikli soruların görsel entegrasyonunun daha güçlü olmaması."
+    ],
+    "fix_suggestions": [
+      "Soru 1 tamamen yeniden yazılmalı veya çıkarılmalıdır. Üslü sayılarla ilgili, zor seviyede yeni bir soru eklenmelidir.",
+      "Diğer soruların zorluk seviyeleri 'zor' seviyeye yükseltilmeli veya zorluk gerekçeleri daha detaylı ve ikna edici hale getirilmelidir.",
+      "Görsel içerikli soruların görselleri, çözüm için daha kritik ve karmaşık veri içerecek şekilde tasarlanmalıdır.",
+      "Tüm soruların 'Üslü Sayılar' konusuyla doğrudan ve derinlemesine ilgili olduğundan emin olunmalıdır."
+    ],
+    "provider": "openrouter",
+    "model": "google/gemini-2.5-flash"
+  },
+  "vlm_results": [
+    {
+      "score": 90.0,
+      "accepted": true,
+      "summary": "Görsel, prompt'a uygun ve soruyu destekleyici niteliktedir. Okunaklı ve pedagojik olarak uygundur.",
+      "errors": [],
+      "fix_suggestions": [
+        "Üçgenlerin ikizkenar olduğu belirtilmiş ancak görselde eşkenar üçgenler çizilmiş gibi duruyor. Eğer soru metnindeki 'ikizkenar' ifadesi eşkenar üçgeni kastediyorsa sorun yok, ancak genel bir ikizkenar üçgen ise görselin bu durumu daha net yansıtması gerekebilir. Ancak alan formülü eşkenar üçgen formülü olduğu için görselin eşkenar üçgenleri temsil ettiği varsayılabilir."
+      ],
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-flash",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "image_backend": "openrouter"
+    },
+    {
+      "score": 70.0,
+      "accepted": true,
+      "summary": "Görsel prompt'a uygun olarak 3 farklı büyüklükte üçgeni ve alan etiketlerini içeriyor. Ancak, üçgenlerin ikizkenar olduğu belirtilmesine rağmen görseldeki üçgenler eşkenar üçgen gibi çizilmiş. Bu durum, sorunun çözümünde kullanılan formülle çelişiyor ve öğrenciyi yanıltabilir. Ayrıca, üçgenlerin konumlandırması biraz dağınık duruyor.",
+      "errors": [
+        "Görseldeki üçgenler ikizkenar olarak belirtilmesine rağmen, eşkenar üçgen gibi çizilmiş. Bu durum, sorunun çözümünde kullanılan eşkenar üçgen alan formülüyle (A = (a^2 * sqrt(3)) / 4) çelişiyor ve öğrenciyi yanıltabilir.",
+        "Üçgenlerin görseldeki konumlandırması biraz dağınık ve estetik açıdan daha düzenli olabilir."
+      ],
+      "fix_suggestions": [
+        "Görseldeki üçgenler, soruda belirtilen 'ikizkenar' özelliğini yansıtacak şekilde çizilmelidir. Eğer çözümde eşkenar üçgen formülü kullanılacaksa, soru metninde 'eşkenar' olduğu belirtilmelidir.",
+        "Üçgenler daha düzenli bir şekilde (örneğin, boyutlarına göre sıralı veya hizalı) yerleştirilebilir."
+      ],
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-flash",
+      "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+      "image_backend": "openrouter_code"
+    },
+    {
+      "score": 95.0,
+      "accepted": true,
+      "summary": "Görsel, matematik sorusuyla tamamen ilişkili, okunaklı ve pedagojik olarak uygun. Herhangi bir yanıltıcı unsur veya hatalı matematiksel ifade içermiyor. Soru bankası için kullanılabilir kalitede ve doğru cevabı ele vermiyor. Sadece (1/2)^(-1) ifadesindeki parantezlerin biraz daha belirgin olması görsel kaliteyi artırabilir.",
+      "errors": [],
+      "fix_suggestions": [
+        "(1/2)^(-1) ifadesindeki parantezlerin kalınlığı veya belirginliği artırılabilir."
+      ],
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-flash",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+      "image_backend": "openrouter"
+    },
+    {
+      "score": 60.0,
+      "accepted": false,
+      "summary": "Görselin genel amacı anlaşılır olsa da, son kutunun boyutu ve içindeki ifadenin konumu görsel kalitesini düşürmektedir. Bu durum, görselin profesyonel bir eğitim materyali olarak kullanılabilirliğini olumsuz etkilemektedir.",
+      "errors": [
+        "Son kutunun (10^(-1) ifadesini içeren) boyutu diğer kutularla orantısız ve çok küçüktür.",
+        "10^(-1) ifadesi, kutunun içinde ortalanmamış ve sağa doğru kaymıştır."
+      ],
+      "fix_suggestions": [
+        "Tüm kutuların boyutları eşit olmalı ve içlerindeki ifadeler kutuların merkezinde yer almalıdır.",
+        "Kutuların renkleri daha belirgin ve birbirinden ayrışan tonlarda seçilebilir."
+      ],
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-flash",
+      "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png",
+      "image_backend": "openrouter_code"
+    }
+  ],
+  "config_snapshot": {
+    "project": {
+      "name": "math-rag-finetuned-gemma",
+      "language": "tr"
+    },
+    "rag": {
+      "enabled": true,
+      "top_k": 5,
+      "chunk_size": 900,
+      "chunk_overlap": 150,
+      "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+    },
+    "generator": {
+      "backend": "local_peft",
+      "max_new_tokens": 2400,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "repetition_penalty": 1.05,
+      "load_in_4bit": true,
+      "torch_dtype": "bfloat16",
+      "attn_implementation": "eager",
+      "local": {
+        "base_model_dir": "D:/models/models/gemma-3-12b-it",
+        "adapter_dir": "C:/Users/Truva/Desktop/finalProject/Fine-tune/results/gemma-3-12b-it-lora",
+        "load_in_4bit": true,
+        "max_new_tokens": 2400,
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "repetition_penalty": 1.05,
+        "attn_implementation": "eager"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "max_new_tokens": 2400,
+        "http_referer": "",
+        "app_title": "Math Question Generator",
+        "extra_body": {}
+      }
+    },
+    "judge": {
+      "enabled": true,
+      "provider": "openrouter",
+      "llm_model": "gemini-3.5-flash",
+      "return_json": true,
+      "min_accept_score": 80,
+      "metrics": {
+        "mathematical_correctness": 0.3,
+        "format_compliance": 0.15,
+        "curriculum_alignment": 0.15,
+        "difficulty_appropriateness": 0.1,
+        "visual_requirement_compliance": 0.15,
+        "solution_quality": 0.1,
+        "language_clarity": 0.05
+      },
+      "gemini": {
+        "api_key_env": "GEMINI_API_KEY",
+        "model": "gemini-3.5-flash"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "http_referer": "",
+        "app_title": "Math Question Judge",
+        "extra_body": {}
+      }
+    },
+    "vlm_judge": {
+      "enabled": true,
+      "provider": "openrouter",
+      "model": "gemini-3-flash-preview",
+      "gemini": {
+        "api_key_env": "GEMINI_API_KEY",
+        "model": "gemini-3-flash-preview"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "http_referer": "",
+        "app_title": "Math Visual Judge",
+        "extra_body": {}
+      }
+    },
+    "visual_questions": {
+      "default_count": 2,
+      "force_first_n": true,
+      "default_generate_images": false
+    },
+    "diffusion": {
+      "enabled": true,
+      "backend": "openrouter",
+      "width": 1024,
+      "height": 1024,
+      "num_inference_steps": 30,
+      "guidance_scale": 7.0,
+      "torch_dtype": "bfloat16",
+      "seed": 42,
+      "filename": "math_visual.png",
+      "filename_template": "math_visual_q{question_number}.png",
+      "generation_kwargs": {},
+      "negative_prompt": "low quality, blurry, unreadable text, distorted formula, wrong exponent, wrong answer, irrelevant objects, clutter, watermark, logo\n",
+      "local": {
+        "model_dir": "D:\\models\\diffusion\\Qwen-Image-2512",
+        "local_files_only": true,
+        "enable_attention_slicing": true,
+        "models_root": "D:/models/diffusion"
+      },
+      "selected_backends": [
+        "openrouter",
+        "openrouter_code"
+      ],
+      "openrouter_code": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "execution_timeout_seconds": 60,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "max_tokens": 2400,
+        "http_referer": "",
+        "app_title": "Math Code Visual Generator",
+        "extra_body": {}
+      }
+    }
+  }
+}

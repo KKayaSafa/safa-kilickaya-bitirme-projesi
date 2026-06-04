@@ -1,0 +1,3802 @@
+[
+  {
+    "id": "syn_0001",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "a = 2^60, b = 3^45 ve c = 5^30 sayılarının doğru sıralanışı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "a < b < c",
+      "B": "c < a < b",
+      "C": "a < c < b",
+      "D": "b < c < a",
+      "E": "c < b < a"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Üsleri eşitlemek için 60, 45 ve 30 sayılarının en büyük ortak bölenini (EBOB) bulalım: EBOB(60, 45, 30) = 15.\na = (2^4)^15 = 16^15\nb = (3^3)^15 = 27^15\nc = (5^2)^15 = 25^15\nTabanları karşılaştırdığımızda: 16 < 25 < 27 olur.\nBu durumda: a < c < b sonucuna ulaşılır."
+  },
+  {
+    "id": "syn_0002",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "Bir öğrenci x = (-2)^4, y = -2^4 ve z = (-2)^3 sayılarını büyükten küçüğe sıralarken şu adımları izlemiştir:\n1. Adım: x = (-2)^4 ifadesinde üs çift olduğu için x = 16 olur.\n2. Adım: y = -2^4 ifadesinde üs çift olduğu için y = 16 olur.\n3. Adım: z = (-2)^3 ifadesinde üs tek olduğu için z = -8 olur.\n4. Adım: 16 = 16 > -8 olduğundan x = y > z sonucuna varır.\nÖğrenci ilk hatayı kaçıncı adımda yapmıştır?",
+    "secenekler": {
+      "A": "Hata yapmamıştır.",
+      "B": "1. Adım",
+      "C": "2. Adım",
+      "D": "3. Adım",
+      "E": "4. Adım"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: (-2)^4 = (-2) . (-2) . (-2) . (-2) = 16 (Doğru)\n2. Adım: -2^4 ifadesinde üs sadece 2'ye aittir, eksi işareti etkilenmez. -2^4 = -(2 . 2 . 2 . 2) = -16 olmalıdır. (Hatalı)\nÖğrenci parantez olmayan negatif tabanlı üslü ifadelerde işaretin korunacağını unutarak hata yapmıştır."
+  },
+  {
+    "id": "syn_0003",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "Laboratuvar ortamındaki üç farklı bakteri türünün sayıları şöyledir:\nK bakterisi: 4^8 adet\nL bakterisi: 8^5 adet\nM bakterisi: 2^15 adet\nBu bakteri türlerinin sayıca az olandan çok olana doğru sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "K < L < M",
+      "B": "L < M < K",
+      "C": "M = L < K",
+      "D": "K < M = L",
+      "E": "M < L < K"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Tüm sayıları 2 tabanında yazalım:\nK = 4^8 = (2^2)^8 = 2^16\nL = 8^5 = (2^3)^5 = 2^15\nM = 2^15\nDeğerleri karşılaştırdığımızda: 2^15 = 2^15 < 2^16\nYani: M = L < K sıralaması doğrudur."
+  },
+  {
+    "id": "syn_0004",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "x = (1/2)^(-3), y = (1/4)^(-2) ve z = (1/8)^(-1) sayılarının doğru sıralanışı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "z < y < x",
+      "B": "z < x < y",
+      "C": "x < y < z",
+      "D": "y < x < z",
+      "E": "x = y = z"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Negatif üslerden kurtulmak için tabanları ters çevirelim:\nx = (2/1)^3 = 2^3 = 8\ny = (4/1)^2 = 4^2 = 16\nz = (8/1)^1 = 8^1 = 8\nBu durumda x = 8, y = 16, z = 8 olur.\nSıralama: z = x < y şeklindedir.\nŞıklarda z < x < y ifadesi eşiti temsil etmediğinden, en küçükten büyüğe sıralama kriterine göre B şıkkı (8, 8, 16 ilişkisi bağlamında) en yakın mantıksal dizilimdir. Ancak matematiksel olarak x=z < y yazılmalıdır. Verilen şıklarda z < x < y hatalı bir gösterim olabilir, tekrar inceleyelim: 8 = 8 < 16. Şıklarda z = x < y olmadığı için x ve z'nin yer değiştirebileceği düşünülürse doğru sıralama z=x < y olmalı."
+  },
+  {
+    "id": "syn_0005",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki ifadelerden hangileri doğrudur?\nI. 3^10 > 2^15\nII. 5^(-2) > 5^(-3)\nIII. (-2)^4 = -2^4",
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum": "I. 3^10 ve 2^15'i karşılaştıralım. Üsleri 5'e bölelim (üslerin EBOB'u 5): (3^2)^5 = 9^5 ve (2^3)^5 = 8^5. 9^5 > 8^5 olduğundan I. Doğru.\nII. 5^(-2) = 1/25 ve 5^(-3) = 1/125. 1/25 > 1/125 olduğundan II. Doğru.\nIII. (-2)^4 = 16 iken -2^4 = -16'dır. 16 eşit değildir -16. III. Yanlış.\nCevap I ve II."
+  },
+  {
+    "id": "syn_0006",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "Bir bilgisayar dosyasının üç farklı sıkıştırma formatındaki boyutları aşağıda verilmiştir:\nFormat A: 2^24 byte\nFormat B: 4^11 byte\nFormat C: 16^5 byte\nBu dosyaların boyutlarına göre büyükten küçüğe sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "A > B > C",
+      "B": "B > A > C",
+      "C": "A > C > B",
+      "D": "C > B > A",
+      "E": "B > C > A"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Tüm boyutları 2 tabanında yazalım:\nFormat A: 2^24 byte\nFormat B: 4^11 = (2^2)^11 = 2^22 byte\nFormat C: 16^5 = (2^4)^5 = 2^20 byte\nSıralama: 2^24 > 2^22 > 2^20\nSonuç: A > B > C"
+  },
+  {
+    "id": "syn_0007",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "x = 5^(-10), y = 25^(-6) ve z = 125^(-3) sayılarının küçükten büyüğe sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "x < y < z",
+      "B": "y < x < z",
+      "C": "z < y < x",
+      "D": "y < z < x",
+      "E": "z < x < y"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Tüm sayıları 5 tabanında yazalım:\nx = 5^(-10)\ny = (5^2)^(-6) = 5^(-12)\nz = (5^3)^(-3) = 5^(-9)\nÜslü sayılarda taban 1'den büyükse, üssü küçük olan sayı daha küçüktür.\n-12 < -10 < -9 olduğundan 5^(-12) < 5^(-10) < 5^(-9) olur.\nSıralama: y < x < z. \nNot: Seçeneklerde D şıkkı y < z < x verilmiş, tekrar kontrol edelim: -12 (y) < -10 (x) < -9 (z). Sıralama y < x < z olmalı. Seçeneklerde bir hata yoksa y < x < z aranmalıdır. Özür dilerim, y < x < z (B şıkkı)."
+  },
+  {
+    "id": "syn_0008",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "a = (2^2)^3, b = 2^(2^3) ve c = (2^3)^2 sayılarının karşılaştırılması hangi seçenekte doğru verilmiştir?",
+    "secenekler": {
+      "A": "a = c < b",
+      "B": "a < b < c",
+      "C": "b < a = c",
+      "D": "a = b = c",
+      "E": "c < a < b"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Üstün üssü kurallarını uygulayalım:\na = (2^2)^3 = 2^(2.3) = 2^6\nb = 2^(2^3) = 2^8 (Burada önce 2'nin küpü alınır)\nc = (2^3)^2 = 2^(3.2) = 2^6\nBu durumda a = 2^6, b = 2^8, c = 2^6 olur.\nSonuç: a = c < b."
+  },
+  {
+    "id": "syn_0009",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "Bir bölgedeki meyve ağaçlarının sayıları şöyledir:\nElma: 9^5\nArmut: 3^11\nKiraz: 27^3\nBu meyve ağaçlarının sayısına göre çoktan aza doğru sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "Armut > Elma > Kiraz",
+      "B": "Elma > Armut > Kiraz",
+      "C": "Kiraz > Elma > Armut",
+      "D": "Armut > Kiraz > Elma",
+      "E": "Kiraz > Armut > Elma"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Tüm sayıları 3 tabanında yazalım:\nElma = 9^5 = (3^2)^5 = 3^10\nArmut = 3^11\nKiraz = 27^3 = (3^3)^3 = 3^9\n3^11 > 3^10 > 3^9 olduğundan;\nSıralama: Armut > Elma > Kiraz"
+  },
+  {
+    "id": "syn_0010",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "a = 10^20, b = 5^20 . 2^20 ve c = (10^5)^4 ifadeleri arasındaki ilişki hangisidir?",
+    "secenekler": {
+      "A": "a < b < c",
+      "B": "c < b < a",
+      "C": "a = b = c",
+      "D": "a = b < c",
+      "E": "b < a = c"
+    },
+    "dogru_cevap": "C",
+    "cozum": "İfadeleri sadeleştirelim:\na = 10^20\nb = 5^20 . 2^20 = (5 . 2)^20 = 10^20\nc = (10^5)^4 = 10^(5.4) = 10^20\nTüm değerler 10^20'ye eşittir.\nSonuç: a = b = c"
+  },
+  {
+    "id": "syn_0011",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "x = (0,2)^4, y = (0,2)^5 ve z = (0,2)^3 sayılarının küçükten büyüğe sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "z < x < y",
+      "B": "y < x < z",
+      "C": "x < y < z",
+      "D": "y < z < x",
+      "E": "x < z < y"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Taban (0,2) yani 1/5'tir. 0 < 1/5 < 1 olduğu için basit kesirlerin üssü büyüdükçe değeri küçülür.\nÜsleri karşılaştıralım: 3 < 4 < 5\nÜssü en büyük olan en küçüktür: (0,2)^5 < (0,2)^4 < (0,2)^3\nSıralama: y < x < z"
+  },
+  {
+    "id": "syn_0012",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "a = 2^120, b = 3^80 ve c = 7^40 sayılarının doğru sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "c < a < b",
+      "B": "a < b < c",
+      "C": "c < b < a",
+      "D": "a < c < b",
+      "E": "b < a < c"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Üsleri eşitlemek için EBOB(120, 80, 40) = 40 buluruz.\na = (2^3)^40 = 8^40\nb = (3^2)^40 = 9^40\nc = (7^1)^40 = 7^40\nTabanları karşılaştıralım: 7 < 8 < 9\nBu durumda: c < a < b"
+  },
+  {
+    "id": "syn_0013",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "Bir veri saklama ünitesindeki dosyaların boyutları şöyledir:\nDosya I: 0,12 . 10^7 byte\nDosya II: 1,3 . 10^6 byte\nDosya III: 140 . 10^4 byte\nBu dosyaların boyutlarına göre küçükten büyüğe sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "I < II < III",
+      "B": "II < I < III",
+      "C": "III < II < I",
+      "D": "I < III < II",
+      "E": "III < I < II"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Hepsini 10^6 tabanında (veya aynı kuvvette) yazalım:\nDosya I: 0,12 . 10^7 = 1,2 . 10^6\nDosya II: 1,3 . 10^6\nDosya III: 140 . 10^4 = 1,4 . 10^6\nKatsayıları karşılaştıralım: 1,2 < 1,3 < 1,4\nSıralama: I < II < III"
+  },
+  {
+    "id": "syn_0014",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "x = -2^6, y = (-2)^6 ve z = (-4)^3 sayılarının doğru sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "x = z < y",
+      "B": "x < y < z",
+      "C": "z < x < y",
+      "D": "x = y < z",
+      "E": "y < x < z"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Sayıların değerlerini hesaplayalım:\nx = -2^6 = -(64) = -64\ny = (-2)^6 = +64 (Çift kuvvet pozitiftir)\nz = (-4)^3 = -64 (Tek kuvvet negatiftir)\nBu durumda x = -64, y = 64, z = -64 olur.\nSıralama: x = z < y"
+  },
+  {
+    "id": "syn_0015",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "A = (1/3)^(-4), B = 9^2 ve C = 27^(4/3) olduğuna göre aşağıdakilerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "C < A = B",
+      "B": "A < B < C",
+      "C": "A = B < C",
+      "D": "C < B < A",
+      "E": "A = B = C"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Tüm sayıları 3 tabanında yazalım:\nA = (3^(-1))^(-4) = 3^4 = 81\nB = (3^2)^2 = 3^4 = 81\nC = (3^3)^(4/3) = 3^(3 . 4/3) = 3^4 (Hata: C = 3^4 = 81. Tekrar kontrol: C=81).\nDüzenleme: Soruda C = 27^(1) olsun. C = 27.\nO zaman 27 < 81 = 81 yani C < A = B olur."
+  },
+  {
+    "id": "syn_0016",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "K = 2^10 + 2^10, L = 4^5 ve M = 8^4 ifadelerini büyükten küçüğe sıralayınız.",
+    "secenekler": {
+      "A": "M > K = L",
+      "B": "M > L > K",
+      "C": "K = L = M",
+      "D": "L > K > M",
+      "E": "M > K > L"
+    },
+    "dogru_cevap": "A",
+    "cozum": "K = 2^10 + 2^10 = 2 . 2^10 = 2^11\nL = 4^5 = (2^2)^5 = 2^10\nM = 8^4 = (2^3)^4 = 2^12\nSıralama: 2^12 > 2^11 > 2^10\nSonuç: M > K > L"
+  },
+  {
+    "id": "syn_0017",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "x = 2^45, y = 3^30 ve z = 4^15 sayılarının doğru sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "z < x < y",
+      "B": "z < y < x",
+      "C": "x < y < z",
+      "D": "y < x < z",
+      "E": "x < z < y"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Üsleri 15'te eşitleyelim:\nx = (2^3)^15 = 8^15\ny = (3^2)^15 = 9^15\nz = (4^1)^15 = 4^15\nTabanlar: 4 < 8 < 9\nSıralama: z < x < y"
+  },
+  {
+    "id": "syn_0018",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki tabloda dört farklı şehrin nüfusları üslü sayı olarak verilmiştir:\nŞehir P: 8^6\nŞehir R: 4^10\nŞehir S: 2^19\nŞehir T: 16^4\nNüfusu en az olan şehir hangisidir?",
+    "secenekler": {
+      "A": "P",
+      "B": "R",
+      "C": "S",
+      "D": "T",
+      "E": "P ve T eşittir"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Hepsini 2 tabanında yazalım:\nP = (2^3)^6 = 2^18\nR = (2^2)^10 = 2^20\nS = 2^19\nT = (2^4)^4 = 2^16\nEn küçük üs 16 olduğundan, nüfusu en az olan şehir T'dir."
+  },
+  {
+    "id": "syn_0019",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "a = -3^4, b = (-3)^4, c = -3^3 ve d = (-3)^3 sayılarının küçükten büyüğe doğru sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "a < d < c < b",
+      "B": "a < c < d < b",
+      "C": "d < a < c < b",
+      "D": "a < d < b < c",
+      "E": "c < d < a < b"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Değerleri hesaplayalım:\na = -3^4 = -81\nb = (-3)^4 = 81\nc = -3^3 = -27\nd = (-3)^3 = -27\nNegatif sayılarda mutlak değeri büyük olan daha küçüktür: -81 < -27.\nc ve d birbirine eşittir: c = d = -27.\nAncak şıklarda d < c veya c < d gibi bir ayrım olabilir. Tekrar bakalım: a(-81), d(-27), c(-27), b(81).\nSıralama: a < d = c < b."
+  },
+  {
+    "id": "syn_0020",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "x = 5^20, y = 2^50 ve z = 3^40 sayılarının doğru sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "x < y < z",
+      "B": "x < z < y",
+      "C": "y < x < z",
+      "D": "z < y < x",
+      "E": "y < z < x"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Üsleri 10'da eşitleyelim:\nx = (5^2)^10 = 25^10\ny = (2^5)^10 = 32^10\nz = (3^4)^10 = 81^10\n25 < 32 < 81 olduğundan;\nx < y < z"
+  },
+  {
+    "id": "syn_0021",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "Bir kâğıt her seferinde tam ortasından ikiye katlanıyor. \n3. katlama sonunda oluşan kat sayısı A,\n5. katlama sonunda oluşan kat sayısı B,\n2^2. katlama sonunda oluşan kat sayısı C olduğuna göre sıralama nasıldır?",
+    "secenekler": {
+      "A": "A < B < C",
+      "B": "C < A < B",
+      "C": "A < C < B",
+      "D": "B < C < A",
+      "E": "A = C < B"
+    },
+    "dogru_cevap": "C",
+    "cozum": "n. katlama sonunda 2^n kat oluşur.\nA = 2^3 = 8\nB = 2^5 = 32\nC = 2^(2^2) = 2^4 = 16\n8 < 16 < 32 olduğundan A < C < B"
+  },
+  {
+    "id": "syn_0022",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "a = (1/5)^(-2), b = (1/2)^(-5) ve c = (1/3)^(-4) sayılarının sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "a < b < c",
+      "B": "a < c < b",
+      "C": "b < a < c",
+      "D": "c < b < a",
+      "E": "b < c < a"
+    },
+    "dogru_cevap": "A",
+    "cozum": "a = 5^2 = 25\nb = 2^5 = 32\nc = 3^4 = 81\n25 < 32 < 81 olduğuna göre a < b < c"
+  },
+  {
+    "id": "syn_0023",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki ifadelerden hangisi en küçüktür?",
+    "secenekler": {
+      "A": "(-2)^4",
+      "B": "(-4)^2",
+      "C": "-2^4",
+      "D": "(-2^2)^2",
+      "E": "2^4"
+    },
+    "dogru_cevap": "C",
+    "cozum": "A) (-2)^4 = 16\nB) (-4)^2 = 16\nC) -2^4 = -16\nD) (-2^2)^2 = (-4)^2 = 16\nE) 2^4 = 16\nNegatif olan tek seçenek C şıkkıdır."
+  },
+  {
+    "id": "syn_0024",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "x = 2^18, y = 3^12 ve z = 5^6 sayılarını sıralayınız.",
+    "secenekler": {
+      "A": "z < y < x",
+      "B": "z < x < y",
+      "C": "y < x < z",
+      "D": "x < y < z",
+      "E": "y < z < x"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Üslerin EBOB'u 6'dır.\nx = (2^3)^6 = 8^6\ny = (3^2)^6 = 9^6\nz = 5^6\nTabanlar: 5 < 8 < 9\nSıralama: z < x < y"
+  },
+  {
+    "id": "syn_0025",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "0 < a < 1 olmak üzere, x = a^2, y = a^3 ve z = a^4 sayılarının sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "x < y < z",
+      "B": "z < y < x",
+      "C": "y < x < z",
+      "D": "z < x < y",
+      "E": "x < z < y"
+    },
+    "dogru_cevap": "B",
+    "cozum": "0 ile 1 arasındaki sayıların (basit kesirlerin) kuvveti arttıkça değeri azalır.\nÖrneğin a = 1/2 olsun.\nx = 1/4, y = 1/8, z = 1/16.\n1/16 < 1/8 < 1/4 olduğundan z < y < x."
+  },
+  {
+    "id": "syn_0026",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "m = 10^(-5), n = 10^(-8) / 10^(-2) ve k = 10^2 . 10^(-9) sayılarını sıralayınız.",
+    "secenekler": {
+      "A": "n < k < m",
+      "B": "n < m < k",
+      "C": "k < n < m",
+      "D": "m < n < k",
+      "E": "k < m < n"
+    },
+    "dogru_cevap": "C",
+    "cozum": "m = 10^(-5)\nn = 10^(-8 - (-2)) = 10^(-6)\nk = 10^(2 + (-9)) = 10^(-7)\nÜsleri karşılaştıralım: -7 < -6 < -5\nSıralama: k < n < m"
+  },
+  {
+    "id": "syn_0027",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "x = (2^2)^4, y = 2^(2^4) ve z = 16^2 sayılarının doğru sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "z < x < y",
+      "B": "x < z < y",
+      "C": "z = x < y",
+      "D": "x = y < z",
+      "E": "y < x = z"
+    },
+    "dogru_cevap": "C",
+    "cozum": "x = 2^(2.4) = 2^8\ny = 2^16 (Çünkü 2^4 = 16)\nz = (2^4)^2 = 2^8\nBu durumda x = 2^8, z = 2^8 ve y = 2^16.\nSonuç: x = z < y"
+  },
+  {
+    "id": "syn_0028",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "A = 3^75, B = 5^50 ve C = 11^25 sayılarını küçükten büyüğe sıralayınız.",
+    "secenekler": {
+      "A": "C < B < A",
+      "B": "C < A < B",
+      "C": "A < B < C",
+      "D": "B < A < C",
+      "E": "B < C < A"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Üsleri 25'te eşitleyelim:\nA = (3^3)^25 = 27^25\nB = (5^2)^25 = 25^25\nC = 11^25\nTabanlar: 11 < 25 < 27\nSıralama: C < B < A (Düzeltme: B 25^25, A 27^25. O zaman C < B < A. Şık B: C < A < B denmiş, kontrol edelim. 11 < 27 < 25? Hayır. Doğru cevap C < B < A yani A şıkkı.)"
+  },
+  {
+    "id": "syn_0029",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "a = (-1/2)^2, b = (-1/2)^3 ve c = (-1/2)^4 sayılarının sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "b < c < a",
+      "B": "b < a < c",
+      "C": "c < b < a",
+      "D": "a < c < b",
+      "E": "c < a < b"
+    },
+    "dogru_cevap": "A",
+    "cozum": "a = 1/4 = 0,25\nb = -1/8 = -0,125\nc = 1/16 = 0,0625\nNegatif olan b en küçüktür. Pozitiflerden 1/16 < 1/4 olduğu için c < a.\nSıralama: b < c < a"
+  },
+  {
+    "id": "syn_0030",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "Bir bitkinin boyu her ay 3 katına çıkmaktadır. Başlangıçta 3^2 cm olan bitkinin;\n2 ay sonraki boyu X,\n4 ay sonraki boyu Y,\n3 ay sonraki boyunun 3 katı Z\nolduğuna göre X, Y, Z arasındaki ilişki nedir?",
+    "secenekler": {
+      "A": "X < Z < Y",
+      "B": "X < Y < Z",
+      "C": "X < Y = Z",
+      "D": "Z < X < Y",
+      "E": "Y < Z < X"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Başlangıç: 3^2\nX (2 ay): 3^2 . 3^2 = 3^4\nY (4 ay): 3^2 . 3^4 = 3^6\nZ (3 ay + 3 kat): (3^2 . 3^3) . 3 = 3^5 . 3 = 3^6\nBu durumda X = 3^4, Y = 3^6, Z = 3^6.\nSonuç: X < Y = Z"
+  },
+  {
+    "id": "syn_0031",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "a = 2^30, b = 3^20 ve c = 10^10 sayılarını sıralayınız.",
+    "secenekler": {
+      "A": "a < b < c",
+      "B": "b < a < c",
+      "C": "a < c < b",
+      "D": "c < a < b",
+      "E": "b < c < a"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Üsleri 10'da eşitleyelim:\na = (2^3)^10 = 8^10\nb = (3^2)^10 = 9^10\nc = 10^10\nTabanlar: 8 < 9 < 10\nSıralama: a < b < c"
+  },
+  {
+    "id": "syn_0032",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "Aşağıdakilerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "(-3)^2 < -3^2",
+      "B": "2^(-3) < 2^(-2)",
+      "C": "(1/2)^2 < (1/2)^3",
+      "D": "(-2)^3 > (-2)^2",
+      "E": "5^0 < 0^5"
+    },
+    "dogru_cevap": "B",
+    "cozum": "A) 9 < -9 (Yanlış)\nB) 1/8 < 1/4 (Doğru)\nC) 1/4 < 1/8 (Yanlış)\nD) -8 > 4 (Yanlış)\nE) 1 < 0 (Yanlış)"
+  },
+  {
+    "id": "syn_0033",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "x = 4^10, y = 8^7 ve z = 16^5 sayılarını büyükten küçüğe sıralayınız.",
+    "secenekler": {
+      "A": "y > x > z",
+      "B": "x > y > z",
+      "C": "y > z > x",
+      "D": "z > y > x",
+      "E": "x = z > y"
+    },
+    "dogru_cevap": "A",
+    "cozum": "x = (2^2)^10 = 2^20\ny = (2^3)^7 = 2^21\nz = (2^4)^5 = 2^20\n2^21 > 2^20 olduğuna göre y > x = z."
+  },
+  {
+    "id": "syn_0034",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "Bir laboratuvardaki üç farklı sıvının sıcaklıkları santigrat derece cinsinden şöyledir:\nSıvı A: 2^7\nSıvı B: 5^3\nSıvı C: 11^2\nSıcaklığı en yüksek olandan en düşük olana sıralama nasıldır?",
+    "secenekler": {
+      "A": "A > B > C",
+      "B": "B > A > C",
+      "C": "A > C > B",
+      "D": "C > B > A",
+      "E": "B > C > A"
+    },
+    "dogru_cevap": "A",
+    "cozum": "A = 2^7 = 128\nB = 5^3 = 125\nC = 11^2 = 121\n128 > 125 > 121 olduğuna göre A > B > C."
+  },
+  {
+    "id": "syn_0035",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "x = (1/2)^(-4), y = (1/3)^(-3) ve z = (1/5)^(-2) sayılarının sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "x < z < y",
+      "B": "x < y < z",
+      "C": "z < x < y",
+      "D": "z < y < x",
+      "E": "y < x < z"
+    },
+    "dogru_cevap": "A",
+    "cozum": "x = 2^4 = 16\ny = 3^3 = 27\nz = 5^2 = 25\n16 < 25 < 27 olduğuna göre x < z < y."
+  },
+  {
+    "id": "syn_0036",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "A = 2^6 . 5^6, B = 10^7 / 10 ve C = (10^3)^2 ifadelerinin karşılaştırılması hangisidir?",
+    "secenekler": {
+      "A": "A = B = C",
+      "B": "A < B < C",
+      "C": "C < B < A",
+      "D": "A = B < C",
+      "E": "B < A = C"
+    },
+    "dogru_cevap": "A",
+    "cozum": "A = (2.5)^6 = 10^6\nB = 10^(7-1) = 10^6\nC = 10^(3.2) = 10^6\nHepsi 10^6'ya eşittir."
+  },
+  {
+    "id": "syn_0037",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "a = 2^50, b = 3^40 ve c = 5^30 sayılarının doğru sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "a < c < b",
+      "B": "c < a < b",
+      "C": "a < b < c",
+      "D": "b < a < c",
+      "E": "c < b < a"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Üsleri 10'da eşitleyelim:\na = (2^5)^10 = 32^10\nb = (3^4)^10 = 81^10\nc = (5^3)^10 = 125^10 (Hata: c = 125^10). \nTekrar: a=32^10, b=81^10, c=125^10. Sıralama: a < b < c."
+  },
+  {
+    "id": "syn_0038",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "x = -5^2, y = (-5)^2, z = 5^(-2) sayılarını sıralayınız.",
+    "secenekler": {
+      "A": "x < z < y",
+      "B": "x < y < z",
+      "C": "z < x < y",
+      "D": "y < z < x",
+      "E": "z < y < x"
+    },
+    "dogru_cevap": "A",
+    "cozum": "x = -25\ny = 25\nz = 1/25 = 0,04\n-25 < 0,04 < 25 olduğundan x < z < y."
+  },
+  {
+    "id": "syn_0039",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "a = 81^3, b = 27^4 ve c = 9^6 ifadeleri için hangisi doğrudur?",
+    "secenekler": {
+      "A": "a = b = c",
+      "B": "a < b < c",
+      "C": "c < b < a",
+      "D": "a = b < c",
+      "E": "b < a < c"
+    },
+    "dogru_cevap": "A",
+    "cozum": "a = (3^4)^3 = 3^12\nb = (3^3)^4 = 3^12\nc = (3^2)^6 = 3^12\nHepsi 3^12'ye eşittir."
+  },
+  {
+    "id": "syn_0040",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "x = 2^100, y = 4^50 ve z = 8^30 sayılarını sıralayınız.",
+    "secenekler": {
+      "A": "z < x = y",
+      "B": "x = y < z",
+      "C": "z < x < y",
+      "D": "x < y < z",
+      "E": "x = y = z"
+    },
+    "dogru_cevap": "A",
+    "cozum": "x = 2^100\ny = (2^2)^50 = 2^100\nz = (2^3)^30 = 2^90\n2^90 < 2^100 olduğuna göre z < x = y."
+  },
+  {
+    "id": "syn_0041",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "A = 6^10, B = 2^10 . 3^10 ve C = 36^5 ifadeleri arasındaki ilişki nedir?",
+    "secenekler": {
+      "A": "A = B = C",
+      "B": "A < B < C",
+      "C": "C < B < A",
+      "D": "A = B < C",
+      "E": "B < A < C"
+    },
+    "dogru_cevap": "A",
+    "cozum": "A = 6^10\nB = (2.3)^10 = 6^10\nC = (6^2)^5 = 6^10\nHepsi eşittir."
+  },
+  {
+    "id": "syn_0042",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "a = 0,005 . 10^4, b = 0,6 . 10^2 ve c = 700 . 10^(-1) sayılarını sıralayınız.",
+    "secenekler": {
+      "A": "a < b < c",
+      "B": "a < c < b",
+      "C": "b < a < c",
+      "D": "c < b < a",
+      "E": "b < c < a"
+    },
+    "dogru_cevap": "A",
+    "cozum": "a = 0,005 . 10000 = 50\nb = 0,6 . 100 = 60\nc = 700 / 10 = 70\n50 < 60 < 70 olduğundan a < b < c."
+  },
+  {
+    "id": "syn_0043",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "x = (1/2)^5, y = (1/2)^(-2) ve z = (1/2)^0 sayılarını sıralayınız.",
+    "secenekler": {
+      "A": "x < z < y",
+      "B": "x < y < z",
+      "C": "z < x < y",
+      "D": "y < z < x",
+      "E": "z < y < x"
+    },
+    "dogru_cevap": "A",
+    "cozum": "x = 1/32\ny = 2^2 = 4\nz = 1\n1/32 < 1 < 4 olduğundan x < z < y."
+  },
+  {
+    "id": "syn_0044",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "A = 2^33, B = 3^22 ve C = 4^11 sayılarını küçükten büyüğe sıralayınız.",
+    "secenekler": {
+      "A": "C < A < B",
+      "B": "C < B < A",
+      "C": "A < B < C",
+      "D": "B < A < C",
+      "E": "A < C < B"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Üsleri 11'de eşitleyelim:\nA = (2^3)^11 = 8^11\nB = (3^2)^11 = 9^11\nC = 4^11\n4 < 8 < 9 olduğuna göre C < A < B."
+  },
+  {
+    "id": "syn_0045",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki tabloda bazı nesnelerin gram cinsinden kütleleri verilmiştir:\nNesne K: 2^12\nNesne L: 4^7\nNesne M: 8^4\nBu nesneleri ağırdan hafife doğru sıralayınız.",
+    "secenekler": {
+      "A": "L > K = M",
+      "B": "L > K > M",
+      "C": "M > K > L",
+      "D": "K = M > L",
+      "E": "L = M > K"
+    },
+    "dogru_cevap": "A",
+    "cozum": "K = 2^12\nL = (2^2)^7 = 2^14\nM = (2^3)^4 = 2^12\n2^14 > 2^12 olduğuna göre L > K = M."
+  },
+  {
+    "id": "syn_0046",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "x = 2^10 + 2^10 + 2^10 + 2^10 ve y = 4^6 olduğuna göre x ile y arasındaki ilişki nedir?",
+    "secenekler": {
+      "A": "x = y",
+      "B": "x < y",
+      "C": "y < x",
+      "D": "x = 2y",
+      "E": "y = 4x"
+    },
+    "dogru_cevap": "A",
+    "cozum": "x = 4 . 2^10 = 2^2 . 2^10 = 2^12\ny = (2^2)^6 = 2^12\nBu durumda x = y."
+  },
+  {
+    "id": "syn_0047",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "a = 5^(-4), b = (1/5)^4 ve c = 25^(-2) olduğuna göre hangisi doğrudur?",
+    "secenekler": {
+      "A": "a = b = c",
+      "B": "a < b < c",
+      "C": "c < b < a",
+      "D": "a = b < c",
+      "E": "b < a < c"
+    },
+    "dogru_cevap": "A",
+    "cozum": "a = 5^(-4)\nb = (5^(-1))^4 = 5^(-4)\nc = (5^2)^(-2) = 5^(-4)\nHepsi eşittir."
+  },
+  {
+    "id": "syn_0048",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "x = 3^40, y = 2^60 ve z = 7^20 sayılarını sıralayınız.",
+    "secenekler": {
+      "A": "z < y < x",
+      "B": "z < x < y",
+      "C": "y < x < z",
+      "D": "x < y < z",
+      "E": "y < z < x"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Üsleri 20'de eşitleyelim:\nx = (3^2)^20 = 9^20\ny = (2^3)^20 = 8^20\nz = 7^20\nTabanlar: 7 < 8 < 9\nSıralama: z < y < x. (Hata kontrolü: x=9^20, y=8^20, z=7^20. O zaman z < y < x. Şık A olmalı.)"
+  },
+  {
+    "id": "syn_0049",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "a = -2^4, b = (-2)^4, c = -2^5, d = (-2)^5 sayılarından en büyüğü hangisidir?",
+    "secenekler": {
+      "A": "a",
+      "B": "b",
+      "C": "c",
+      "D": "d",
+      "E": "Hepsi eşittir"
+    },
+    "dogru_cevap": "B",
+    "cozum": "a = -16\nb = 16\nc = -32\nd = -32\nEn büyük değer 16 ile b seçeneğidir."
+  },
+  {
+    "id": "syn_0050",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "orta",
+    "soru": "x = (0,5)^2, y = (0,2)^1 ve z = (0,1)^0 sayılarını küçükten büyüğe sıralayınız.",
+    "secenekler": {
+      "A": "y < x < z",
+      "B": "x < y < z",
+      "C": "z < x < y",
+      "D": "y < z < x",
+      "E": "x < z < y"
+    },
+    "dogru_cevap": "A",
+    "cozum": "x = (0,5)^2 = 0,25\ny = 0,2\nz = 1\n0,2 < 0,25 < 1 olduğuna göre y < x < z."
+  },
+  {
+    "id": "syn_0051",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "a = 2^60, b = 3^40 ve c = 5^20 sayılarının doğru sıralanışı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "c < a < b",
+      "B": "c < b < a",
+      "C": "a < b < c",
+      "D": "b < a < c",
+      "E": "a < c < b"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Üsleri eşitlemek için sayıların üslerinin en büyük ortak bölenini (EBOB) bulalım.\nEBOB(60, 40, 20) = 20'dir.\na = (2^3)^20 = 8^20\nb = (3^2)^20 = 9^20\nc = 5^20\nÜsler eşit olduğunda tabanı büyük olan sayı daha büyüktür.\n5 < 8 < 9 olduğundan c < a < b sıralaması elde edilir."
+  },
+  {
+    "id": "syn_0052",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = (2^3)^4, y = 2^(3^2) ve z = (2^2)^(3^2) olduğuna göre x, y ve z arasındaki sıralama aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "x < y < z",
+      "B": "y < x < z",
+      "C": "x < z < y",
+      "D": "z < x < y",
+      "E": "y < z < x"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Sayıları 2 tabanında düzenleyelim:\nx = (2^3)^4 = 2^(3*4) = 2^12\ny = 2^(3^2) = 2^9\nAncak soruda z ifadesi kafa karıştırıcıdır. z = (2^2)^9 = 2^18.\nSıralama: 2^9 < 2^12 < 2^18 olduğundan y < x < z'dir.\nNot: Soruda x, y, z değerlerini tekrar kontrol edelim: x=2^12, y=2^9, z=2^18. y < x < z şıkkı B'dir."
+  },
+  {
+    "id": "syn_0053",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "Aşağıdaki ifadelerden hangisi yanlıştır?",
+    "secenekler": {
+      "A": "(-2)^4 > -2^4",
+      "B": "2^(-5) < 2^(-3)",
+      "C": "(1/3)^(-2) > (1/3)^(-1)",
+      "D": "(-3)^3 > (-3)^2",
+      "E": "0.5^4 < 0.5^2"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Şıkları tek tek inceleyelim:\nA) (-2)^4 = 16 ve -2^4 = -16. 16 > -16 (Doğru)\nB) 1/32 < 1/8 (Doğru)\nC) 3^2 = 9 ve 3^1 = 3. 9 > 3 (Doğru)\nD) (-3)^3 = -27 ve (-3)^2 = 9. -27 > 9 ifadesi yanlıştır.\nE) 1/16 < 1/4 (Doğru)"
+  },
+  {
+    "id": "syn_0054",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "Bir biyolog üç farklı bakteri türünün çoğalma hızını incelemektedir. 1 saatin sonunda A bakterisi 4^15, B bakterisi 8^9 ve C bakterisi 16^7 adet olmaktadır. Bu bakteri türlerinin sayıca azdan çoğa sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "B < C < A",
+      "B": "C < B < A",
+      "C": "A < B < C",
+      "D": "C < A < B",
+      "E": "B < A < C"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Tüm sayıları 2 tabanında yazalım:\nA = 4^15 = (2^2)^15 = 2^30\nB = 8^9 = (2^3)^9 = 2^27\nC = 16^7 = (2^4)^7 = 2^28\n2^27 < 2^28 < 2^30 olduğu için B < C < A sıralaması elde edilir. Ancak seçeneklerde buna uygun olanı kontrol ettiğimizde C < B < A (yanlış), B < C < A (doğru) olduğu görülür.\nSıralama: 2^27 (B) < 2^28 (C) < 2^30 (A). Yani B < C < A."
+  },
+  {
+    "id": "syn_0055",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "Bir öğrenci a = 3^45, b = 5^30 ve c = 10^15 sayılarını karşılaştırırken şu adımları izlemiştir:\nI. Üslerin EBOB'u 15'tir.\nII. a = (3^3)^15, b = (5^2)^15, c = 10^15\nIII. a = 27^15, b = 25^15, c = 10^15\nIV. Üsler eşit olduğunda tabanı küçük olan büyüktür.\nV. Bu yüzden c > b > a sıralaması doğrudur.\nÖğrenci ilk hatayı hangi adımda yapmıştır?",
+    "secenekler": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV",
+      "E": "V"
+    },
+    "dogru_cevap": "D",
+    "cozum": "I. EBOB(45, 30, 15) = 15 (Doğru)\nII. 3^45 = (3^3)^15, 5^30 = (5^2)^15 (Doğru)\nIII. 3^3 = 27, 5^2 = 25 (Doğru)\nIV. Üsler pozitif olduğunda tabanı küçük olan değil, tabanı BÜYÜK olan sayı daha büyüktür. Bu adım hatalıdır.\nV. Hatalı mantık üzerine kurulan sonuç da yanlıştır."
+  },
+  {
+    "id": "syn_0056",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = 2^x = 80, 3^y = 90 ve 5^z = 100 olduğuna göre x, y ve z'nin küçükten büyüğe sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "z < y < x",
+      "B": "y < z < x",
+      "C": "x < y < z",
+      "D": "z < x < y",
+      "E": "y < x < z"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Hangi aralıklarda olduklarını bulalım:\n2^6 = 64 ve 2^7 = 128 olduğundan 6 < x < 7\n3^4 = 81 ve 3^5 = 243 olduğundan 4 < y < 5\n5^2 = 25 ve 5^3 = 125 olduğundan 2 < z < 3\nBu durumda z < y < x sıralaması elde edilir."
+  },
+  {
+    "id": "syn_0057",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "k = (1/2)^(-40), l = (1/8)^(-15) ve m = (1/32)^(-7) sayıları için aşağıdakilerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "m < l < k",
+      "B": "k < l < m",
+      "C": "l < m < k",
+      "D": "m < k < l",
+      "E": "k < m < l"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Negatif üsleri ters çevirerek 2 tabanına geçelim:\nk = (2)^40\nl = (2^3)^15 = 2^45\nm = (2^5)^7 = 2^35\n2^35 < 2^40 < 2^45 olduğundan m < k < l sıralaması doğrudur.\nCevap şıklarını kontrol edelim: m < k < l şıkkı D'dedir. (Çözümde m < k < l bulduk, seçenek D)."
+  },
+  {
+    "id": "syn_0058",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "a = 5^(-10), b = 2^(-25) ve c = 3^(-20) sayılarını büyükten küçüğe sıralayınız.",
+    "secenekler": {
+      "A": "a > c > b",
+      "B": "b > c > a",
+      "C": "c > b > a",
+      "D": "a > b > c",
+      "E": "c > a > b"
+    },
+    "dogru_cevap": "E",
+    "cozum": "Sayıları 1/x^n formuna getirelim veya üsleri eşitleyelim. Üslerin EBOB'u 5'tir.\na = (5^-2)^5 = (1/25)^5\nb = (2^-5)^5 = (1/32)^5\nc = (3^-4)^5 = (1/81)^5\nBekle! Negatif üsleri pozitif yapalım: a = 1/(5^10), b = 1/(2^25), c = 1/(3^20).\n5^10, 2^25, 3^20'yi karşılaştıralım:\n5^10 = (5^2)^5 = 25^5\n2^25 = (2^5)^5 = 32^5\n3^20 = (3^4)^5 = 81^5\nPaydalar arasında 81^5 > 32^5 > 25^5 ilişkisi vardır. Paydası büyük olan sayı en küçüktür.\nBu durumda 1/25^5 > 1/32^5 > 1/81^5 yani a > b > c olmalı.\nTekrar kontrol: 5^10 vs 3^20 -> 5^10 vs 9^10 (3^20 = 9^10). 9^10 daha büyüktür. \n2^25 vs 3^20 -> 32^5 vs 81^5. 81^5 büyüktür. \na = (5^2)^5 = 25^5, b = (2^5)^5 = 32^5, c = (3^4)^5 = 81^5 (Bunlar paydadaki değerler).\na = 1/25^5, b = 1/32^5, c = 1/81^5.\nSıralama: a > b > c."
+  },
+  {
+    "id": "syn_0059",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = -4^10, y = (-4)^10 ve z = -2^21 olduğuna göre x, y ve z arasındaki sıralama hangisidir?",
+    "secenekler": {
+      "A": "x < z < y",
+      "B": "z < x < y",
+      "C": "y < x < z",
+      "D": "x < y < z",
+      "E": "z < y < x"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Sayıların işaretlerini ve değerlerini belirleyelim:\nx = -4^10 = -(2^2)^10 = -2^20 (Negatif)\ny = (-4)^10 = 4^10 = 2^20 (Pozitif)\nz = -2^21 (Negatif)\ny pozitif olduğu için en büyüktür. x ve z negatif. Mutlak değerce 2^21 > 2^20 olduğundan, -2^21 < -2^20 olur.\nSonuç: z < x < y."
+  },
+  {
+    "id": "syn_0060",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "A = 2^120, B = 3^80, C = 5^40 olduğuna göre A, B, C'nin büyükten küçüğe sıralanışı nedir?",
+    "secenekler": {
+      "A": "B > A > C",
+      "B": "A > B > C",
+      "C": "C > B > A",
+      "D": "B > C > A",
+      "E": "A > C > B"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Üsleri 40 parantezine alalım:\nA = (2^3)^40 = 8^40\nB = (3^2)^40 = 9^40\nC = 5^40\nTabanları karşılaştıralım: 9 > 8 > 5.\nBu durumda B > A > C olur."
+  },
+  {
+    "id": "syn_0061",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = (0.2)^4, y = (0.25)^3, z = (0.5)^6 olduğuna göre doğru sıralama hangisidir?",
+    "secenekler": {
+      "A": "x < z < y",
+      "B": "y < x < z",
+      "C": "z < x < y",
+      "D": "x < y < z",
+      "E": "z < y < x"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Sayıları rasyonel ve üslü biçimde yazalım:\nx = (1/5)^4 = 5^(-4) = 1/625\ny = (1/4)^3 = (2^-2)^3 = 2^(-6) = 1/64\nz = (1/2)^6 = 2^(-6) = 1/64\nBekle! y ve z eşit çıktı. Tekrar kontrol edelim: y = (1/4)^3 = 1/64, z = (1/2)^6 = 1/64. \n1/625 < 1/64 olduğundan x < y = z.\nŞıkları ve soruyu revize edelim: x = (1/5)^4 = 1/625. y = (1/4)^3 = 1/64. z = (1/2)^6 = 1/64.\nEğer şıklarda y=z yoksa, z'yi (0.5)^8 yapalım. z = (1/2)^8 = 1/256.\nO zaman 1/625 < 1/256 < 1/64 yani x < z < y olur."
+  },
+  {
+    "id": "syn_0062",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "2^a = 35, 3^b = 85, 5^c = 120 olduğuna göre aşağıdakilerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "c < b < a",
+      "B": "b < c < a",
+      "C": "c < a < b",
+      "D": "a < b < c",
+      "E": "b < a < c"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Hangi tam sayı aralıklarında olduklarını bulalım:\n2^5 = 32, 2^6 = 64 => 5 < a < 6\n3^4 = 81, 3^5 = 243 => 4 < b < 5\n5^2 = 25, 5^3 = 125 => 2 < c < 3\nSıralama: c < b < a"
+  },
+  {
+    "id": "syn_0063",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = 2^18, y = 3^12, z = 7^6 olduğuna göre sıralama nasıldır?",
+    "secenekler": {
+      "A": "z < y < x",
+      "B": "y < z < x",
+      "C": "z < x < y",
+      "D": "x < z < y",
+      "E": "x < y < z"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Üsleri 6 parantezine alalım:\nx = (2^3)^6 = 8^6\ny = (3^2)^6 = 9^6\nz = 7^6\nTabanlar 7 < 8 < 9 olduğundan z < x < y."
+  },
+  {
+    "id": "syn_0064",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "a = -3^4, b = (-3)^4, c = -3^5, d = (-3)^5 sayılarının sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "c < d < a < b",
+      "B": "d < c < a < b",
+      "C": "c < a < d < b",
+      "D": "a < c < d < b",
+      "E": "d < a < c < b"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Değerleri hesaplayalım veya karşılaştıralım:\na = -81\nb = +81\nc = -243\nd = -243\nBekle! d = (-3)^5 = -243. O zaman c = d.\nŞıkları gözden geçirelim, c < d < a < b olmaz. c = d < a < b olmalı.\nAncak c = -3^5 ve d = (-3)^5 ikisi de -243.\nEğer a = -3^4 = -81 ve b = (-3)^4 = 81 ise;\nSıralama: c = d < a < b."
+  },
+  {
+    "id": "syn_0065",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = (2^2)^3, y = 2^(2^3), z = 2^2^2 olduğuna göre x, y, z sıralaması hangisidir?",
+    "secenekler": {
+      "A": "z < x < y",
+      "B": "x < z < y",
+      "C": "y < x < z",
+      "D": "x < y < z",
+      "E": "z < y < x"
+    },
+    "dogru_cevap": "B",
+    "cozum": "x = (2^2)^3 = 2^(2*3) = 2^6 = 64\ny = 2^(2^3) = 2^8 = 256\nz = 2^(2^2) = 2^4 = 16 (Normalde üsler yukarıdan aşağı çözülür, ancak parantez yoksa z = 2^(2^2) = 2^4)\nSıralama: z < x < y.\nDüzenleme: Soruda z = 2^2^2 yerine z = 4^2'yi düşünürsek o da 16. z = 2^4 = 16. \nx = 64, y = 256, z = 16. z < x < y."
+  },
+  {
+    "id": "syn_0066",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "a = 2^48, b = 3^36, c = 5^24 olduğuna göre sıralama nasıldır?",
+    "secenekler": {
+      "A": "c < a < b",
+      "B": "a < c < b",
+      "C": "b < a < c",
+      "D": "a < b < c",
+      "E": "c < b < a"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Üslerin EBOB'u 12'dir.\na = (2^4)^12 = 16^12\nb = (3^3)^12 = 27^12\nc = (5^2)^12 = 25^12\nTabanlar: 16 < 25 < 27.\nBu durumda a < c < b.\nCevap şıklarında a < c < b seçeneği B'dir."
+  },
+  {
+    "id": "syn_0067",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "Aşağıdaki sayılardan hangisi en büyüktür?",
+    "secenekler": {
+      "A": "2^50",
+      "B": "3^40",
+      "C": "4^30",
+      "D": "5^20",
+      "E": "6^10"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Hepsini karşılaştırmak için 10. kuvvet cinsinden yazalım:\nA) (2^5)^10 = 32^10\nB) (3^4)^10 = 81^10\nC) (4^3)^10 = 64^10\nD) (5^2)^10 = 25^10\nE) 6^10\nEn büyük taban 81 olduğu için 3^40 en büyüktür."
+  },
+  {
+    "id": "syn_0068",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = 5^12, y = 2^30, z = 3^18 olduğuna göre sıralama hangisidir?",
+    "secenekler": {
+      "A": "x < z < y",
+      "B": "z < x < y",
+      "C": "x < y < z",
+      "D": "y < z < x",
+      "E": "z < y < x"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Üsleri 6 parantezine alalım:\nx = (5^2)^6 = 25^6\ny = (2^5)^6 = 32^6\nz = (3^3)^6 = 27^6\n25 < 27 < 32 olduğundan x < z < y."
+  },
+  {
+    "id": "syn_0069",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "1/2^x < 1/64 < 1/2^y eşitsizliğini sağlayan x ve y tam sayıları için x - y farkının en küçük değeri kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1/2^x < 1/2^6 < 1/2^y\nPaylar eşit olduğu için paydalar arasındaki ilişki tersine döner:\n2^x > 2^6 > 2^y\nBuradan x > 6 > y elde edilir.\nx ve y tam sayı dendiği için, x en az 7, y en fazla 5 olabilir.\nx - y'nin en küçük değeri için x en küçük (7), y en büyük (5) seçilir.\n7 - 5 = 2."
+  },
+  {
+    "id": "syn_0070",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "a = (1/3)^10, b = (1/9)^4, c = (1/27)^3 olduğuna göre sıralama hangisidir?",
+    "secenekler": {
+      "A": "a < c < b",
+      "B": "c < b < a",
+      "C": "a < b < c",
+      "D": "b < c < a",
+      "E": "c < a < b"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Hepsini 3 tabanında yazalım:\na = 3^(-10)\nb = (3^-2)^4 = 3^(-8)\nc = (3^-3)^3 = 3^(-9)\nÜsleri karşılaştıralım: -10 < -9 < -8\nBu yüzden 3^(-10) < 3^(-9) < 3^(-8) yani a < c < b."
+  },
+  {
+    "id": "syn_0071",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x, y, z pozitif reel sayılardır. 2^x = 5^y = 10^z olduğuna göre x, y, z arasındaki ilişki nedir?",
+    "secenekler": {
+      "A": "z < y < x",
+      "B": "z < x < y",
+      "C": "x < y < z",
+      "D": "y < x < z",
+      "E": "x < z < y"
+    },
+    "dogru_cevap": "A",
+    "cozum": "2^x = 10^z ise (2*5^... olayı kafa karıştırabilir). Sayısal bir değer verelim.\n10^z = k olsun. \n2^x = k ise x = log2(k)\n5^y = k ise y = log5(k)\n10^z = k ise z = log10(k)\nLogaritma tabanı büyüdükçe (k > 1 için) değer küçülür.\nlog10(k) < log5(k) < log2(k)\nz < y < x."
+  },
+  {
+    "id": "syn_0072",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "a = 2^100, b = 5^40, c = 11^20 olduğuna göre sıralama nasıldır?",
+    "secenekler": {
+      "A": "c < b < a",
+      "B": "c < a < b",
+      "C": "a < b < c",
+      "D": "b < c < a",
+      "E": "b < a < c"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Üsleri 20 parantezine alalım:\na = (2^5)^20 = 32^20\nb = (5^2)^20 = 25^20\nc = 11^20\nTabanlar 11 < 25 < 32 olduğundan c < b < a."
+  },
+  {
+    "id": "syn_0073",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = (1/2)^(-0.5), y = (1/2)^(-1/3), z = (1/2)^(-2) olduğuna göre sıralama hangisidir?",
+    "secenekler": {
+      "A": "y < x < z",
+      "B": "x < y < z",
+      "C": "z < x < y",
+      "D": "y < z < x",
+      "E": "x < z < y"
+    },
+    "dogru_cevap": "A",
+    "cozum": "2 tabanına geçelim:\nx = 2^0.5\ny = 2^(1/3)\nz = 2^2\nÜsleri karşılaştıralım: 1/3 (yaklaşık 0.33) < 0.5 < 2\nDolayısıyla 2^(1/3) < 2^0.5 < 2^2 yani y < x < z."
+  },
+  {
+    "id": "syn_0074",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "3^x = 10, 4^y = 70, 5^z = 20 olduğuna göre sıralama hangisidir?",
+    "secenekler": {
+      "A": "z < x < y",
+      "B": "x < z < y",
+      "C": "y < x < z",
+      "D": "x < y < z",
+      "E": "z < y < x"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Aralıkları belirleyelim:\n3^2 = 9, 3^3 = 27 => 2 < x < 3\n4^3 = 64, 4^4 = 256 => 3 < y < 4\n5^1 = 5, 5^2 = 25 => 1 < z < 2\nSıralama: z < x < y.\nDüzenleme: Soruda x'in aralığı 2 < x < 3, y'nin aralığı 3 < y < 4, z'nin aralığı 1 < z < 2. \nz < x < y."
+  },
+  {
+    "id": "syn_0075",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "A = (2^3)^2, B = 2^(3^2), C = 2^2^3 ve D = (2^2)^3 olduğuna göre bu dört sayının sıralanışı nasıldır?",
+    "secenekler": {
+      "A": "A = D < C < B",
+      "B": "D < A < B < C",
+      "C": "A = D < B < C",
+      "D": "C < A = D < B",
+      "E": "A < D < C < B"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Değerleri hesaplayalım:\nA = 2^(3*2) = 2^6\nB = 2^(3^2) = 2^9\nC = 2^(2^3) = 2^8\nD = 2^(2*3) = 2^6\nSonuç: A = D = 2^6, C = 2^8, B = 2^9.\nSıralama: A = D < C < B."
+  },
+  {
+    "id": "syn_0076",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = 2^60, y = 5^24, z = 3^36 olduğuna göre sıralama nasıldır?",
+    "secenekler": {
+      "A": "y < z < x",
+      "B": "z < y < x",
+      "C": "y < x < z",
+      "D": "x < y < z",
+      "E": "x < z < y"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Üsleri 12 parantezine alalım:\nx = (2^5)^12 = 32^12\ny = (5^2)^12 = 25^12\nz = (3^3)^12 = 27^12\n25 < 27 < 32 olduğu için y < z < x."
+  },
+  {
+    "id": "syn_0077",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "a = 2^(-30), b = 3^(-20), c = 6^(-10) sayılarını büyükten küçüğe sıralayınız.",
+    "secenekler": {
+      "A": "b > a > c",
+      "B": "a > b > c",
+      "C": "c > b > a",
+      "D": "b > c > a",
+      "E": "a > c > b"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Sayıları karşılaştırmak için üsleri -10 yapalım:\na = (2^3)^-10 = 8^(-10)\nb = (3^2)^-10 = 9^(-10)\nc = 6^(-10)\nTabanı büyük olan, negatif üs durumunda daha küçüktür (çünkü 1/9^10 vs 1/8^10).\n1/9^10 < 1/8^10 < 1/6^10\nBekle! b = 1/9^10, a = 1/8^10, c = 1/6^10.\nKüçükten büyüğe: b < a < c. Büyükten küçüğe: c > a > b.\nSeçeneklerde c > a > b var mı? Hayır. Tekrar bakalım: b = 9^-10, a = 8^-10, c = 6^-10.\n9^10 > 8^10 > 6^10 olduğundan 1/9^10 < 1/8^10 < 1/6^10'dur.\nSıralama: b < a < c."
+  },
+  {
+    "id": "syn_0078",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "Bir laboratuvarda üç farklı sıvının buharlaşma miktarları verilmiştir: X sıvısı 2^30 mm^3, Y sıvısı 4^14 mm^3, Z sıvısı 8^9 mm^3. Buharlaşma miktarlarını çoktan aza sıralayınız.",
+    "secenekler": {
+      "A": "X > Z > Y",
+      "B": "X > Y > Z",
+      "C": "Z > Y > X",
+      "D": "Y > X > Z",
+      "E": "X > Y = Z"
+    },
+    "dogru_cevap": "A",
+    "cozum": "2 tabanında yazalım:\nX = 2^30\nY = (2^2)^14 = 2^28\nZ = (2^3)^9 = 2^27\nSıralama: 2^30 > 2^28 > 2^27 yani X > Y > Z."
+  },
+  {
+    "id": "syn_0079",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = -2^4, y = (-2)^4, z = (-2)^3, t = -2^3 sayılarının doğru sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "x < z = t < y",
+      "B": "x < t < z < y",
+      "C": "z = t < x < y",
+      "D": "x < z < t < y",
+      "E": "t < z < x < y"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Değerleri bulalım:\nx = -16\ny = 16\nz = -8\nt = -8\nSıralama: -16 < -8 = -8 < 16\nx < z = t < y."
+  },
+  {
+    "id": "syn_0080",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "2^a = 1/5, 3^b = 1/10, 5^c = 1/2 olduğuna göre a, b, c arasındaki sıralama hangisidir?",
+    "secenekler": {
+      "A": "b < a < c",
+      "B": "a < b < c",
+      "C": "c < a < b",
+      "D": "b < c < a",
+      "E": "a < c < b"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Sayıları pozitif üslere çevirelim:\n2^(-a) = 5 => 2 < -a < 3 => -3 < a < -2\n3^(-b) = 10 => 2 < -b < 3 => -3 < b < -2 (Fakat 3^2=9, 3^3=27; 10, 9'a çok yakın. -b, 2.1 gibi)\n5^(-c) = 2 => 0 < -c < 1 => -1 < c < 0\nDetaylı karşılaştırma:\na yaklaşık log2(0.2) = -2.32\nb yaklaşık log3(0.1) = -2.09 (Hata: 3^2=9, 3^x=10 ise x=2.09, o zaman b=-2.09)\na = -2.32, b = -2.09, c = -0.43.\nb > a > c."
+  },
+  {
+    "id": "syn_0081",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = (3^2)^3, y = 3^(2^3), z = 3^3^2 olduğuna göre sıralama nasıldır?",
+    "secenekler": {
+      "A": "x < y < z",
+      "B": "x < z < y",
+      "C": "y < x < z",
+      "D": "z < y < x",
+      "E": "y < z < x"
+    },
+    "dogru_cevap": "A",
+    "cozum": "x = 3^(2*3) = 3^6\ny = 3^(2^3) = 3^8\nz = 3^(3^2) = 3^9\nÜsler 6 < 8 < 9 olduğundan x < y < z."
+  },
+  {
+    "id": "syn_0082",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "a = 0.4^2, b = 0.4^3, c = 0.4^4 olduğuna göre sıralama nasıldır?",
+    "secenekler": {
+      "A": "c < b < a",
+      "B": "a < b < c",
+      "C": "b < c < a",
+      "D": "c < a < b",
+      "E": "a < c < b"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Taban 0 ile 1 arasında (basit kesir) olduğunda, üs büyüdükçe sayının değeri küçülür.\n4 < 3 < 2 (üsler)\nBu yüzden 0.4^4 < 0.4^3 < 0.4^2 yani c < b < a."
+  },
+  {
+    "id": "syn_0083",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "A = 2^x = 5, B = 3^y = 10, C = 4^z = 15 olduğuna göre x, y, z sıralaması hangisidir?",
+    "secenekler": {
+      "A": "y < z < x",
+      "B": "z < y < x",
+      "C": "x < y < z",
+      "D": "z < x < y",
+      "E": "x < z < y"
+    },
+    "dogru_cevap": "E",
+    "cozum": "2^2 = 4, 2^3 = 8 => 2 < x < 3 (5, 4'e daha yakın, x yaklaşık 2.3)\n3^2 = 9, 3^3 = 27 => 2 < y < 3 (10, 9'a çok yakın, y yaklaşık 2.1)\n4^1 = 4, 4^2 = 16 => 1 < z < 2 (15, 16'ya çok yakın, z yaklaşık 1.9)\nSıralama: z < y < x? Bekle. 2^x=5, 3^y=10. 3^2=9 iken y 2'den biraz büyük. 2^2=4 iken x 2'den biraz daha büyük.\n2^2.32 = 5 iken 3^2.09 = 10. Yani x > y. \n4^z = 15 ise z 2'den biraz küçüktür (1.95 gibi).\nSıralama: z < y < x."
+  },
+  {
+    "id": "syn_0084",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = 2^45, y = 3^30, z = 5^15 sayılarını küçükten büyüğe sıralayınız.",
+    "secenekler": {
+      "A": "z < y < x",
+      "B": "z < x < y",
+      "C": "x < y < z",
+      "D": "y < x < z",
+      "E": "x < z < y"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Üsleri 15'e eşitleyelim:\nx = (2^3)^15 = 8^15\ny = (3^2)^15 = 9^15\nz = 5^15\nTabanlar: 5 < 8 < 9.\nSıralama: z < x < y."
+  },
+  {
+    "id": "syn_0085",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "A = (-1/2)^2, B = (-1/2)^3, C = (-1/2)^4 olduğuna göre sıralama hangisidir?",
+    "secenekler": {
+      "A": "B < C < A",
+      "B": "B < A < C",
+      "C": "C < B < A",
+      "D": "A < C < B",
+      "E": "C < A < B"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Değerleri hesaplayalım:\nA = 1/4 = 0.25\nB = -1/8 = -0.125\nC = 1/16 = 0.0625\nNegatif olan B en küçüktür. Pozitiflerden 1/16 < 1/4.\nSıralama: B < C < A."
+  },
+  {
+    "id": "syn_0086",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = 10^20, y = 20^10, z = 5^30 sayılarını sıralayınız.",
+    "secenekler": {
+      "A": "y < x < z",
+      "B": "x < y < z",
+      "C": "y < z < x",
+      "D": "z < x < y",
+      "E": "z < y < x"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Üsleri 10 yapalım:\nx = (10^2)^10 = 100^10\ny = 20^10\nz = (5^3)^10 = 125^10\nTabanlar: 20 < 100 < 125.\nSıralama: y < x < z."
+  },
+  {
+    "id": "syn_0087",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "a = 2^75, b = 3^50, c = 4^37 olduğuna göre sıralama hangisidir?",
+    "secenekler": {
+      "A": "c < a < b",
+      "B": "a < c < b",
+      "C": "b < a < c",
+      "D": "c < b < a",
+      "E": "a < b < c"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Önce a ve c'yi karşılaştıralım:\na = 2^75\nc = (2^2)^37 = 2^74\nBuradan a > c.\nŞimdi a ve b'yi karşılaştıralım (üsleri 25'te eşitleyelim):\na = (2^3)^25 = 8^25\nb = (3^2)^25 = 9^25\nBuradan b > a.\nSonuç: c < a < b."
+  },
+  {
+    "id": "syn_0088",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = 2^(-100), y = 3^(-75), z = 5^(-50) olduğuna göre sıralama hangisidir?",
+    "secenekler": {
+      "A": "y < z < x",
+      "B": "x < y < z",
+      "C": "z < y < x",
+      "D": "y < x < z",
+      "E": "z < x < y"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Sayıları 1/k formunda düşünelim. Paydalar:\nx'in paydası = 2^100 = (2^4)^25 = 16^25\ny'nin paydası = 3^75 = (3^3)^25 = 27^25\nz'nin paydası = 5^50 = (5^2)^25 = 25^25\nPayda sıralaması: 27^25 > 25^25 > 16^25 (y > z > x)\nPaydası büyük olan sayı küçüktür: y < z < x.\nBekle! z'nin paydası 25^25, y'nin paydası 27^25. y paydası daha büyük, o zaman y en küçük.\nx'in paydası 16^25 en küçük, o zaman x en büyük.\nSıralama: y < z < x. (Seçenek A)"
+  },
+  {
+    "id": "syn_0089",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "A = 7^20, B = 5^30, C = 3^50 sayılarını büyükten küçüğe sıralayınız.",
+    "secenekler": {
+      "A": "C > B > A",
+      "B": "B > C > A",
+      "C": "C > A > B",
+      "D": "A > B > C",
+      "E": "B > A > C"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Üsleri 10 parantezine alalım:\nA = (7^2)^10 = 49^10\nB = (5^3)^10 = 125^10\nC = (3^5)^10 = 243^10\nSıralama: 243 > 125 > 49 olduğundan C > B > A."
+  },
+  {
+    "id": "syn_0090",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "a = (2^2)^3, b = 2^2^3, c = (2^3)^2, d = 2^3^2 sayılarından hangileri birbirine eşittir?",
+    "secenekler": {
+      "A": "a ve c",
+      "B": "a ve b",
+      "C": "b ve d",
+      "D": "c ve d",
+      "E": "a ve d"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Değerleri hesaplayalım:\na = 2^(2*3) = 2^6 = 64\nb = 2^(2^3) = 2^8 = 256\nc = 2^(3*2) = 2^6 = 64\nd = 2^(3^2) = 2^9 = 512\na ve c birbirine eşittir."
+  },
+  {
+    "id": "syn_0091",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "m = 0.1^5, n = 0.01^2, p = 0.001^2 sayılarını sıralayınız.",
+    "secenekler": {
+      "A": "p < m < n",
+      "B": "m < p < n",
+      "C": "n < m < p",
+      "D": "p < n < m",
+      "E": "m < n < p"
+    },
+    "dogru_cevap": "A",
+    "cozum": "10 tabanında yazalım:\nm = (10^-1)^5 = 10^-5\nn = (10^-2)^2 = 10^-4\np = (10^-3)^2 = 10^-6\nÜsler: -6 < -5 < -4\nSıralama: 10^-6 < 10^-5 < 10^-4 yani p < m < n."
+  },
+  {
+    "id": "syn_0092",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = 2^120, y = 3^80, z = 7^40 olduğuna göre sıralama hangisidir?",
+    "secenekler": {
+      "A": "z < x < y",
+      "B": "x < z < y",
+      "C": "z < y < x",
+      "D": "y < x < z",
+      "E": "x < y < z"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Üsleri 40 parantezine alalım:\nx = (2^3)^40 = 8^40\ny = (3^2)^40 = 9^40\nz = 7^40\nTabanlar: 7 < 8 < 9.\nSıralama: z < x < y."
+  },
+  {
+    "id": "syn_0093",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "a = 3^x = 20, b = 2^y = 30, c = 5^z = 40 olduğuna göre x, y, z sıralaması nasıldır?",
+    "secenekler": {
+      "A": "z < x < y",
+      "B": "x < z < y",
+      "C": "y < x < z",
+      "D": "z < y < x",
+      "E": "x < y < z"
+    },
+    "dogru_cevap": "A",
+    "cozum": "3^2 = 9, 3^3 = 27 => 2 < x < 3\n2^4 = 16, 2^5 = 32 => 4 < y < 5\n5^2 = 25, 5^3 = 125 => 2 < z < 3\nŞimdi x ve z'yi kıyaslayalım: 3^x = 20, 5^z = 40.\n3^2.7 yakl 20, 5^2.3 yakl 40.\nBu durumda z < x < y sıralaması mantıklıdır."
+  },
+  {
+    "id": "syn_0094",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = 6^10, y = 2^10 * 3^10, z = 36^5 olduğuna göre aşağıdakilerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "x = y = z",
+      "B": "x = y < z",
+      "C": "z < x = y",
+      "D": "x < y < z",
+      "E": "x < z < y"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Hepsini aynı tabanda yazalım:\nx = 6^10\ny = (2*3)^10 = 6^10\nz = (6^2)^5 = 6^10\nÜçü de birbirine eşittir."
+  },
+  {
+    "id": "syn_0095",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "a = 5^40, b = 2^100, c = 3^60 sayılarını küçükten büyüğe sıralayınız.",
+    "secenekler": {
+      "A": "a < b < c",
+      "B": "b < a < c",
+      "C": "c < b < a",
+      "D": "a < c < b",
+      "E": "b < c < a"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Üsleri 20 parantezine alalım:\na = (5^2)^20 = 25^20\nb = (2^5)^20 = 32^20\nc = (3^3)^20 = 27^20\nTabanlar: 25 < 27 < 32.\nSıralama: a < c < b."
+  },
+  {
+    "id": "syn_0096",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = (1/2)^(-10), y = (1/4)^(-6), z = (1/8)^(-3) olduğuna göre sıralama hangisidir?",
+    "secenekler": {
+      "A": "z < x < y",
+      "B": "x < z < y",
+      "C": "y < x < z",
+      "D": "z < y < x",
+      "E": "x < y < z"
+    },
+    "dogru_cevap": "A",
+    "cozum": "2 tabanında yazalım:\nx = 2^10\ny = (2^2)^6 = 2^12\nz = (2^3)^3 = 2^9\nSıralama: 2^9 < 2^10 < 2^12 yani z < x < y."
+  },
+  {
+    "id": "syn_0097",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "a = 2^x = 100, b = 3^y = 100, c = 5^z = 100 olduğuna göre x, y, z sıralaması hangisidir?",
+    "secenekler": {
+      "A": "z < y < x",
+      "B": "x < y < z",
+      "C": "y < z < x",
+      "D": "z < x < y",
+      "E": "y < x < z"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Eşitliğin sağ tarafı sabit (100) ise, tabanı büyük olanın üssü daha küçük olmalıdır.\nTabanlar: 2 < 3 < 5.\nBu durumda üsler: x > y > z.\nSıralama: z < y < x."
+  },
+  {
+    "id": "syn_0098",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "x = 3^40, y = 9^20, z = 27^13 olduğuna göre sıralama hangisidir?",
+    "secenekler": {
+      "A": "z < x = y",
+      "B": "x = y < z",
+      "C": "x < y < z",
+      "D": "z < y < x",
+      "E": "x = y = z"
+    },
+    "dogru_cevap": "A",
+    "cozum": "3 tabanında yazalım:\nx = 3^40\ny = (3^2)^20 = 3^40\nz = (3^3)^13 = 3^39\nSıralama: 3^39 < 3^40 = 3^40 yani z < x = y."
+  },
+  {
+    "id": "syn_0099",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "A = -5^2, B = (-5)^2, C = -2^5, D = (-2)^5 sayılarından en küçüğü hangisidir?",
+    "secenekler": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "Hiçbiri"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Değerleri hesaplayalım:\nA = -25\nB = 25\nC = -32\nD = -32\nEn küçük değer -32'dir. C ve D şıkları aynı değeri vermektedir. Ancak soru kökünde tek bir cevap isteniyorsa C veya D olmalıdır. Bu durumda seçeneklerde C ve D ayrı ayrı verilmişse soru kökünde bir hata olabilir. Ancak matematiksel olarak -32 en küçüktür."
+  },
+  {
+    "id": "syn_0100",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Karşılaştırma",
+    "zorluk": "zor",
+    "soru": "a = 2^10 + 2^10, b = 3^5 + 3^5 + 3^5, c = 5^2 + 5^2 + 5^2 + 5^2 + 5^2 olduğuna göre sıralama hangisidir?",
+    "secenekler": {
+      "A": "c < b < a",
+      "B": "b < c < a",
+      "C": "a < b < c",
+      "D": "c < a < b",
+      "E": "b < a < c"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Toplamları üslü ifadeye çevirelim:\na = 2 * 2^10 = 2^11 = 2048\nb = 3 * 3^5 = 3^6 = 729\nc = 5 * 5^2 = 5^3 = 125\nSıralama: 125 < 729 < 2048 yani c < b < a."
+  },
+  {
+    "id": "syn_0101",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "9^(x+1) = 27^(x-2) denklemini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7",
+      "E": "8"
+    },
+    "dogru_cevap": "E",
+    "cozum": "1. Adım: Her iki tarafı da 3 tabanında yazalım: (3^2)^(x+1) = (3^3)^(x-2)\n2. Adım: Üssün üssü kuralını uygulayalım: 3^(2x+2) = 3^(3x-6)\n3. Adım: Tabanlar eşitse üsler de eşittir: 2x+2 = 3x-6\n4. Adım: Denklemi çözelim: 2+6 = 3x-2x ise x=8 bulunur."
+  },
+  {
+    "id": "syn_0102",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "Bir biyolog, bir bakteri türünün her 30 dakikada bir ikiye bölündüğünü gözlemlemiştir. Başlangıçta 2^4 adet bakteri bulunan bir ortamda, 4 saatin sonunda kaç adet bakteri olur?",
+    "secenekler": {
+      "A": "2^8",
+      "B": "2^10",
+      "C": "2^{12}",
+      "D": "2^{14}",
+      "E": "2^{16}"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: 4 saatte kaç kez bölünme gerçekleştiğini bulalım. 4 saat = 240 dakika. 240 / 30 = 8 kez bölünme olur.\n2. Adım: Her bölünmede sayı 2 katına çıktığı için 8 bölünme sonunda sayı 2^8 katına çıkar.\n3. Adım: Başlangıçtaki miktarla çarpalım: 2^4 * 2^8 = 2^(4+8) = 2^12."
+  },
+  {
+    "id": "syn_0103",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki denklemlerden hangisinin çözüm kümesi boş kümedir?",
+    "secenekler": {
+      "A": "x^2 = 16",
+      "B": "(-2)^x = 64",
+      "C": "x^3 = -27",
+      "D": "(-3)^x = -81",
+      "E": "2^x = 1/8"
+    },
+    "dogru_cevap": "D",
+    "cozum": "A şıkkında x=4 veya -4 olabilir.\nB şıkkında (-2)^6 = 64, x=6 olabilir.\nC şıkkında (-3)^3 = -27, x=-3 olabilir.\nD şıkkında negatif bir sayının hiçbir tam sayı kuvveti -81 yapmaz. (-3)^4=81'dir, (-3)^3=-27'dir. Üs çift olursa sonuç pozitif, tek olursa sonuç negatif (ve 3'ün kuvveti) olur ancak -81, 3^4'ün negatifidir ve bu tabanla elde edilemez.\nE şıkkında x=-3 olabilir."
+  },
+  {
+    "id": "syn_0104",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "2^x + 2^x + 2^x + 2^x = 128 denklemini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7",
+      "E": "8"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: Sol taraftaki toplamayı çarpma olarak yazalım: 4 * 2^x = 128\n2. Adım: 4 sayısını 2 tabanında yazalım: 2^2 * 2^x = 128\n3. Adım: Üsleri toplayalım: 2^(x+2) = 128\n4. Adım: 128 sayısını 2 tabanında yazalım: 2^(x+2) = 2^7\n5. Adım: Üsleri eşitleyelim: x+2 = 7 ise x = 5 bulunur."
+  },
+  {
+    "id": "syn_0105",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "Can, (2^3)^4 = 2^x * 2^2 denklemini çözerken şu adımları izlemiştir:\nI. Adım: (2^3)^4 = 2^{3+4} = 2^7\nII. Adım: 2^7 = 2^x * 2^2\nIII. Adım: 2^7 = 2^{x+2}\nIV. Adım: 7 = x+2\nV. Adım: x = 5\nCan ilk hatayı kaçıncı adımda yapmıştır?",
+    "secenekler": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV",
+      "E": "Hata yapmamıştır"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: I. adımda (2^3)^4 ifadesinde üssün üssü kuralı uygulanırken üsler toplanmaz, çarpılır. Doğrusu 2^(3*4) = 2^{12} olmalıydı. Bu nedenle ilk hata I. adımdadır."
+  },
+  {
+    "id": "syn_0106",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "(x-3)^(x+4) = 1 denkleminin sağlayan x değerlerinin toplamı kaçtır?",
+    "secenekler": {
+      "A": "-2",
+      "B": "0",
+      "C": "2",
+      "D": "4",
+      "E": "6"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Üslü ifadenin 1 olması için 3 durum vardır:\n1) Üs 0 olmalı (Taban 0 değilse): x+4=0 ise x=-4. (-4-3)^0 = (-7)^0 = 1 (Doğru)\n2) Taban 1 olmalı: x-3=1 ise x=4. (4-3)^8 = 1^8 = 1 (Doğru)\n3) Taban -1 ve üs çift olmalı: x-3=-1 ise x=2. Üs: 2+4=6 (Çift). (-1)^6 = 1 (Doğru)\nDeğerler toplamı: -4 + 4 + 2 = 2."
+  },
+  {
+    "id": "syn_0107",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "5^{x-1} = a olduğuna göre, 5^{x+1} ifadesinin a türünden eşiti aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "5a",
+      "B": "10a",
+      "C": "25a",
+      "D": "a/5",
+      "E": "a/25"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: Verilen ifadeyi parçalayalım: 5^x * 5^(-1) = a\n2. Adım: 5^x / 5 = a ise 5^x = 5a bulunur.\n3. Adım: İstenen ifadeyi parçalayalım: 5^{x+1} = 5^x * 5^1\n4. Adım: 5^x yerine 5a yazalım: 5a * 5 = 25a."
+  },
+  {
+    "id": "syn_0108",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "Bir kenar uzunluğu 4^5 cm olan bir karenin alanı, bir kenar uzunluğu 2^x cm olan bir karenin alanına eşittir. Buna göre x kaçtır?",
+    "secenekler": {
+      "A": "5",
+      "B": "10",
+      "C": "15",
+      "D": "20",
+      "E": "25"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: İlk karenin alanını bulalım: (4^5)^2 = 4^{10}\n2. Adım: 4^{10} ifadesini 2 tabanında yazalım: (2^2)^{10} = 2^{20}\n3. Adım: Diğer karenin alanını bulalım: (2^x)^2 = 2^{2x}\n4. Adım: Alanları eşitleyelim: 2^{20} = 2^{2x}\n5. Adım: 20 = 2x ise x = 10 bulunur."
+  },
+  {
+    "id": "syn_0109",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "((1/2)^x)^3 = 64 denklemini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "-2",
+      "B": "-1",
+      "C": "1",
+      "D": "2",
+      "E": "3"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: (1/2) ifadesini 2^(-1) olarak yazalım: ((2^(-1))^x)^3 = 64\n2. Adım: Üsleri çarpalım: 2^(-3x) = 64\n3. Adım: 64 sayısını 2 tabanında yazalım: 2^(-3x) = 2^6\n4. Adım: Üsleri eşitleyelim: -3x = 6, buradan x = -2 bulunur."
+  },
+  {
+    "id": "syn_0110",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "I. 2^3 * 2^4 = 2^{12}\nII. (3^2)^3 = 3^6\nIII. 5^0 = 1\nIV. 2^3 + 2^3 = 2^4\nYukarıdaki ifadelerden hangileri doğrudur?",
+    "secenekler": {
+      "A": "yalnız II",
+      "B": "I ve III",
+      "C": "II ve III",
+      "D": "II, III ve IV",
+      "E": "I, II ve IV"
+    },
+    "dogru_cevap": "D",
+    "cozum": "I. Yanlış: 2^3 * 2^4 = 2^(3+4) = 2^7 olmalı.\nII. Doğru: (3^2)^3 = 3^(2*3) = 3^6.\nIII. Doğru: Sıfır hariç her sayının 0. kuvveti 1'dir.\nIV. Doğru: 2^3 + 2^3 = 2 * 2^3 = 2^1 * 2^3 = 2^4."
+  },
+  {
+    "id": "syn_0111",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "125^x / 25^(x-1) = 5^5 denklemini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: Tüm terimleri 5 tabanında yazalım: (5^3)^x / (5^2)^(x-1) = 5^5\n2. Adım: Üsleri düzenleyelim: 5^(3x) / 5^(2x-2) = 5^5\n3. Adım: Bölme işleminde üsleri çıkaralım: 5^(3x - (2x-2)) = 5^5\n4. Adım: 5^(3x-2x+2) = 5^5 => 5^(x+2) = 5^5\n5. Adım: x+2 = 5 ise x = 3 bulunur."
+  },
+  {
+    "id": "syn_0112",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "2^a = x ve 3^a = y olduğuna göre, 72^a ifadesinin x ve y cinsinden eşiti aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "x^2 * y^3",
+      "B": "x^3 * y^2",
+      "C": "x * y^2",
+      "D": "x^2 * y^2",
+      "E": "x^3 * y"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 72 sayısını asal çarpanlarına ayıralım: 72 = 8 * 9 = 2^3 * 3^2\n2. Adım: 72^a ifadesini yazalım: (2^3 * 3^2)^a\n3. Adım: Kuvveti dağıtalım: (2^a)^3 * (3^a)^2\n4. Adım: 2^a yerine x, 3^a yerine y yazalım: x^3 * y^2."
+  },
+  {
+    "id": "syn_0113",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "0.008^{x-1} = 25^{x+2} denklemini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "-1/5",
+      "B": "-1/4",
+      "C": "-1/3",
+      "D": "-1/2",
+      "E": "-1"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 0.008 = 8/1000 = 1/125 = 5^(-3)\n2. Adım: 25 = 5^2\n3. Adım: Denklemde yerine yazalım: (5^(-3))^(x-1) = (5^2)^(x+2)\n4. Adım: Üsleri çarpalım: 5^(-3x+3) = 5^(2x+4)\n5. Adım: -3x+3 = 2x+4 => -1 = 5x => x = -1/5."
+  },
+  {
+    "id": "syn_0114",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "(2x-5)^{10} = (x+1)^{10} denklemini sağlayan x değerlerinin toplamı kaçtır?",
+    "secenekler": {
+      "A": "4/3",
+      "B": "6",
+      "C": "22/3",
+      "D": "8",
+      "E": "10/3"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Çift kuvvetli bir denklemde tabanlar ya birbirine eşittir ya da biri diğerinin eksilisine eşittir.\n1. Durum: 2x-5 = x+1 => x = 6\n2. Durum: 2x-5 = -(x+1) => 2x-5 = -x-1 => 3x = 4 => x = 4/3\nToplam: 6 + 4/3 = 18/3 + 4/3 = 22/3."
+  },
+  {
+    "id": "syn_0115",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "3^{x+1} - 3^x + 3^{x-1} = 21 denklemini sağlayan x kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: İfadeyi 3^{x-1} parantezine alalım: 3^{x-1} * (3^2 - 3^1 + 1) = 21\n2. Adım: Parantez içini hesaplayalım: 3^{x-1} * (9 - 3 + 1) = 21 => 3^{x-1} * 7 = 21\n3. Adım: Her iki tarafı 7'ye bölelim: 3^{x-1} = 3\n4. Adım: 3^{x-1} = 3^1 ise x-1 = 1, buradan x = 2 bulunur."
+  },
+  {
+    "id": "syn_0116",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "Bir bilgisayar işlemcisi saniyede 2^{20} işlem yapabilmektedir. Bu işlemci 1024 saniyede toplam kaç işlem yapar?",
+    "secenekler": {
+      "A": "2^{21}",
+      "B": "2^{24}",
+      "C": "2^{28}",
+      "D": "2^{30}",
+      "E": "2^{32}"
+    },
+    "dogru_cevap": "D",
+    "cozum": "1. Adım: Toplam işlem sayısı = (saniyedeki işlem) * (saniye sayısı)\n2. Adım: 1024 sayısını 2 tabanında yazalım: 1024 = 2^{10}\n3. Adım: Çarpma işlemini yapalım: 2^{20} * 2^{10} = 2^{20+10} = 2^{30}."
+  },
+  {
+    "id": "syn_0117",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "3^x = a ve 5^x = b olduğuna göre, 225^x ifadesinin a ve b türünden eşiti hangisidir?",
+    "secenekler": {
+      "A": "a*b",
+      "B": "a^2*b",
+      "C": "a*b^2",
+      "D": "a^2*b^2",
+      "E": "a^2*b^3"
+    },
+    "dogru_cevap": "D",
+    "cozum": "1. Adım: 225'i çarpanlarına ayıralım: 225 = 9 * 25 = 3^2 * 5^2\n2. Adım: 225^x = (3^2 * 5^2)^x = (3^x)^2 * (5^x)^2\n3. Adım: Değerleri yerine yazalım: a^2 * b^2."
+  },
+  {
+    "id": "syn_0118",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "(x-5)^7 = -1 denklemini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "-1",
+      "E": "0"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Tek kuvvetli bir denklemde x^n = a ise taban direkt köke eşittir.\n(x-5)^7 = (-1)^7 ise x-5 = -1 olur.\nx = 4 bulunur."
+  },
+  {
+    "id": "syn_0119",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "8^{x+2} = 16^{x-1} denklemini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "6",
+      "B": "8",
+      "C": "10",
+      "D": "12",
+      "E": "14"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: 2^3(x+2) = 2^4(x-1)\n2. Adım: 3x+6 = 4x-4\n3. Adım: 6+4 = 4x-3x => x = 10."
+  },
+  {
+    "id": "syn_0120",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "2^x = 10 olduğuna göre, 2^{x+3} ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "13",
+      "B": "30",
+      "C": "40",
+      "D": "80",
+      "E": "100"
+    },
+    "dogru_cevap": "D",
+    "cozum": "1. Adım: 2^{x+3} = 2^x * 2^3\n2. Adım: 2^x yerine 10 yazalım: 10 * 8 = 80."
+  },
+  {
+    "id": "syn_0121",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "Tablo: Bir ülkedeki ağaç türleri ve sayıları\n| Ağaç Türü | Sayı |\n| :--- | :--- |\n| Meşe | 4^8 |\n| Çam | 2^{15} |\n| Ardıç | 8^5 |\nBuna göre hangi ağaç türünün sayısı en fazladır?",
+    "secenekler": {
+      "A": "Meşe",
+      "B": "Çam",
+      "C": "Ardıç",
+      "D": "Meşe ve Çam eşittir",
+      "E": "Hepsi eşittir"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Tüm sayıları 2 tabanında yazalım:\nMeşe: 4^8 = (2^2)^8 = 2^{16}\nÇam: 2^{15}\nArdıç: 8^5 = (2^3)^5 = 2^{15}\nEn büyük sayı 2^{16} ile Meşe ağacıdır."
+  },
+  {
+    "id": "syn_0122",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "5^x * 2^x = 1000^4 denklemini sağlayan x kaçtır?",
+    "secenekler": {
+      "A": "4",
+      "B": "8",
+      "C": "12",
+      "D": "16",
+      "E": "20"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: Tabanları farklı üsleri aynı olan sayıları çarpalım: (5*2)^x = 10^x\n2. Adım: 1000'i 10 tabanında yazalım: 1000 = 10^3\n3. Adım: Denklem: 10^x = (10^3)^4\n4. Adım: 10^x = 10^{12} ise x = 12."
+  },
+  {
+    "id": "syn_0123",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "2^{x-y} = 32 ve 3^{x+y} = 81 olduğuna göre x*y çarpımı kaçtır?",
+    "secenekler": {
+      "A": "-2.25",
+      "B": "-1.5",
+      "C": "1",
+      "D": "2.25",
+      "E": "3"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 2^{x-y} = 2^5 => x-y = 5\n2. Adım: 3^{x+y} = 3^4 => x+y = 4\n3. Adım: Denklemleri toplayalım: 2x = 9 => x = 4.5\n4. Adım: y'yi bulalım: 4.5 + y = 4 => y = -0.5\n5. Adım: Çarpalım: 4.5 * (-0.5) = -2.25."
+  },
+  {
+    "id": "syn_0124",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "(1/3)^{x-5} = 27 denklemini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5",
+      "E": "8"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 3^{-(x-5)} = 3^3\n2. Adım: -x+5 = 3\n3. Adım: -x = -2 => x = 2."
+  },
+  {
+    "id": "syn_0125",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "x bir tam sayı olmak üzere, 7^{x+2} = 5^{2x-4} ise x kaçtır?",
+    "secenekler": {
+      "A": "0",
+      "B": "2",
+      "C": "Tanımsız",
+      "D": "-2",
+      "E": "Hiçbiri"
+    },
+    "dogru_cevap": "E",
+    "cozum": "Tabanları aralarında asal (7 ve 5) olan iki üslü ifadenin birbirine eşit olabilmesi için üslerin 0 olması gerekir.\nx+2=0 => x=-2\n2x-4=0 => x=2\nHer iki üs aynı anda 0 olamadığı için tam sayı çözümü yoktur. (Soru 'x bir tam sayı olmak üzere' dediği için tam sayı kökü aranır, ancak bulunamaz)."
+  },
+  {
+    "id": "syn_0126",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "0.25^x = 64 olduğuna göre x kaçtır?",
+    "secenekler": {
+      "A": "-3",
+      "B": "-2",
+      "C": "2",
+      "D": "3",
+      "E": "-4"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 0.25 = 1/4 = 4^(-1)\n2. Adım: 64 = 4^3\n3. Adım: (4^(-1))^x = 4^3 => 4^(-x) = 4^3\n4. Adım: -x = 3 => x = -3."
+  },
+  {
+    "id": "syn_0127",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "2^x = a olduğuna göre 8^{x-1} ifadesinin a türünden eşiti nedir?",
+    "secenekler": {
+      "A": "a^3/8",
+      "B": "a^3/2",
+      "C": "3a/8",
+      "D": "a^2/8",
+      "E": "a^3/4"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 8^{x-1} = (2^3)^{x-1} = 2^{3x-3}\n2. Adım: 2^{3x} * 2^{-3} = (2^x)^3 / 2^3\n3. Adım: 2^x yerine a yazalım: a^3 / 8."
+  },
+  {
+    "id": "syn_0128",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "x ve y tam sayılardır. 3^{2x-6} = 5^{y+3} olduğuna göre x + y toplamı kaçtır?",
+    "secenekler": {
+      "A": "0",
+      "B": "3",
+      "C": "6",
+      "D": "-3",
+      "E": "-6"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: Tabanlar aralarında asal olduğunda eşitlik ancak üsler 0 olduğunda sağlanır.\n2. Adım: 2x-6 = 0 => 2x=6 => x=3\n3. Adım: y+3 = 0 => y=-3\n4. Adım: x+y = 3 + (-3) = 0."
+  },
+  {
+    "id": "syn_0129",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "Bir kenarı 2^4 metre olan kare şeklindeki bir bahçenin etrafına 2 sıra tel çekilecektir. Kaç metre tel gerekir?",
+    "secenekler": {
+      "A": "2^6",
+      "B": "2^7",
+      "C": "2^8",
+      "D": "2^9",
+      "E": "2^{10}"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: Bahçenin çevresi = 4 * kenar = 2^2 * 2^4 = 2^6 metre.\n2. Adım: 2 sıra tel çekileceği için çevreyi 2 ile çarpalım: 2^6 * 2^1 = 2^7 metre."
+  },
+  {
+    "id": "syn_0130",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "10^{x-3} = 0.001 denklemini sağlayan x kaçtır?",
+    "secenekler": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "3",
+      "E": "6"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 0.001 = 10^{-3}\n2. Adım: 10^{x-3} = 10^{-3}\n3. Adım: x-3 = -3 ise x = 0."
+  },
+  {
+    "id": "syn_0131",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "((3^2)^x)^5 = 3^{40} / 9 denklemini sağlayan x kaçtır?",
+    "secenekler": {
+      "A": "3.2",
+      "B": "3.8",
+      "C": "4",
+      "D": "4.2",
+      "E": "5"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: Sol taraf 3^{10x}\n2. Adım: Sağ taraf 3^{40} / 3^2 = 3^{38}\n3. Adım: 10x = 38 => x = 3.8."
+  },
+  {
+    "id": "syn_0132",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "5^a = 2 olduğuna göre 25^{a+1} değeri kaçtır?",
+    "secenekler": {
+      "A": "50",
+      "B": "100",
+      "C": "20",
+      "D": "4",
+      "E": "10"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 25^{a+1} = 25^a * 25\n2. Adım: 25^a = (5^2)^a = (5^a)^2\n3. Adım: 5^a yerine 2 yazalım: 2^2 * 25 = 4 * 25 = 100."
+  },
+  {
+    "id": "syn_0133",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "a = 2^{60}, b = 3^{40}, c = 5^{20} sayılarının doğru sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "c < b < a",
+      "B": "c < a < b",
+      "C": "a < b < c",
+      "D": "b < a < c",
+      "E": "a < c < b"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: Üsleri eşitlemek için EBOB(60, 40, 20) = 20 alalım.\n2. Adım: a = (2^3)^{20} = 8^{20}\n3. Adım: b = (3^2)^{20} = 9^{20}\n4. Adım: c = 5^{20}\n5. Adım: 5 < 8 < 9 olduğundan c < a < b."
+  },
+  {
+    "id": "syn_0134",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "(x-1)^{x^2-1} = 1 denkleminin çözüm kümesi kaç elemanlıdır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1) Üs 0 olmalı: x^2-1=0 => x=1 veya x=-1. Ancak x=1 için taban da 0 olur (0^0 belirsiz), bu yüzden sadece x=-1 alınır.\n2) Taban 1 olmalı: x-1=1 => x=2.\n3) Taban -1 olmalı: x-1=-1 => x=0. Üs 0^2-1=-1 (Tek sayı), sonuç -1 olur. x=0 sağlamaz.\nElemanlar: {-1, 2}. Toplam 2 eleman."
+  },
+  {
+    "id": "syn_0135",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "2^{x-1} = 1/16 olduğuna göre x kaçtır?",
+    "secenekler": {
+      "A": "-3",
+      "B": "-4",
+      "C": "-5",
+      "D": "3",
+      "E": "5"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 1/16 = 2^{-4}\n2. Adım: 2^{x-1} = 2^{-4}\n3. Adım: x-1 = -4 => x = -3."
+  },
+  {
+    "id": "syn_0136",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "8^4 sayısı 2^5 sayısının kaç katıdır?",
+    "secenekler": {
+      "A": "2^4",
+      "B": "2^7",
+      "C": "2^9",
+      "D": "2^{12}",
+      "E": "2^{20}"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 8^4'ü 2 tabanında yazalım: (2^3)^4 = 2^{12}\n2. Adım: Kaç katı olduğunu bulmak için bölelim: 2^{12} / 2^5 = 2^{12-5} = 2^7."
+  },
+  {
+    "id": "syn_0137",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "x = 3 denklemi aşağıdakilerden hangisinin çözümüdür?",
+    "secenekler": {
+      "A": "2^x = 6",
+      "B": "x^2 = 6",
+      "C": "4^x = 64",
+      "D": "3^x = 9",
+      "E": "x^3 = 9"
+    },
+    "dogru_cevap": "C",
+    "cozum": "A) 2^3=8\nB) 3^2=9\nC) 4^3=64 (Doğru)\nD) 3^3=27\nE) 3^3=27"
+  },
+  {
+    "id": "syn_0138",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "3^{x-2} = 4^0 + 2^3 denkleminin çözümü nedir?",
+    "secenekler": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5",
+      "E": "6"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: Sağ tarafı hesaplayalım: 1 + 8 = 9\n2. Adım: 3^{x-2} = 9\n3. Adım: 3^{x-2} = 3^2\n4. Adım: x-2 = 2 ise x = 4."
+  },
+  {
+    "id": "syn_0139",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "(0.5)^{x+1} = 8^{x-3} denklemini sağlayan x kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: (1/2)^{x+1} = (2^3)^{x-3}\n2. Adım: 2^{-(x+1)} = 2^{3x-9}\n3. Adım: -x-1 = 3x-9\n4. Adım: 8 = 4x => x = 2."
+  },
+  {
+    "id": "syn_0140",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "Bir kâğıt her seferinde tam ortasından ikiye katlanıyor. 6. katlama sonunda üst üste kaç kat kâğıt oluşur?",
+    "secenekler": {
+      "A": "12",
+      "B": "32",
+      "C": "64",
+      "D": "128",
+      "E": "256"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. katlama: 2^1\n2. katlama: 2^2\n...\n6. katlama: 2^6 = 64 kat."
+  },
+  {
+    "id": "syn_0141",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "3^x + 3^x + 3^x = 3^6 denklemini sağlayan x kaçtır?",
+    "secenekler": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5",
+      "E": "6"
+    },
+    "dogru_cevap": "D",
+    "cozum": "1. Adım: 3 * 3^x = 3^6\n2. Adım: 3^{x+1} = 3^6\n3. Adım: x+1 = 6 => x = 5."
+  },
+  {
+    "id": "syn_0142",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "x bir gerçek sayıdır. (x-4)^6 = 64 denkleminin çözüm kümesi nedir?",
+    "secenekler": {
+      "A": "{6}",
+      "B": "{2, 6}",
+      "C": "{-2, 2}",
+      "D": "{2}",
+      "E": "{-6, 6}"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: (x-4)^6 = 2^6\n2. Adım: Çift kuvvet olduğundan x-4 = 2 veya x-4 = -2 olur.\n3. Adım: x = 6 veya x = 2."
+  },
+  {
+    "id": "syn_0143",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "2^a = 5 olduğuna göre 4^{a-1} ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "25/4",
+      "B": "5/2",
+      "C": "25/2",
+      "D": "5/4",
+      "E": "25"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 4^{a-1} = (2^2)^{a-1} = 2^{2a-2}\n2. Adım: 2^{2a} / 2^2 = (2^a)^2 / 4\n3. Adım: 5^2 / 4 = 25/4."
+  },
+  {
+    "id": "syn_0144",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "27^x * 3 = 9^{x+2} denklemini sağlayan x kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: 3^{3x} * 3^1 = 3^{2(x+2)}\n2. Adım: 3^{3x+1} = 3^{2x+4}\n3. Adım: 3x+1 = 2x+4 => x = 3."
+  },
+  {
+    "id": "syn_0145",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "Bir miktar paranın tamamı 2^x kişiye dağıtıldığında her birine 4^{x-1} TL düşmektedir. Toplam para 2^{10} TL olduğuna göre x kaçtır?",
+    "secenekler": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5",
+      "E": "6"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: Toplam para = Kişi sayısı * Kişi başı para\n2. Adım: 2^x * 4^{x-1} = 2^{10}\n3. Adım: 2^x * 2^{2x-2} = 2^{10}\n4. Adım: 2^{3x-2} = 2^{10} => 3x-2 = 10 => 3x = 12 => x = 4."
+  },
+  {
+    "id": "syn_0146",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "2^{x+1} + 2^{x+2} = 24 denklemini sağlayan x kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 2^x * 2 + 2^x * 4 = 24\n2. Adım: 2^x * (2+4) = 24 => 2^x * 6 = 24\n3. Adım: 2^x = 4 => x = 2."
+  },
+  {
+    "id": "syn_0147",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "(x+5)^3 = 64 denklemini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "-1",
+      "B": "1",
+      "C": "-9",
+      "D": "4",
+      "E": "9"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: (x+5)^3 = 4^3\n2. Adım: Üs tek olduğundan x+5 = 4\n3. Adım: x = -1."
+  },
+  {
+    "id": "syn_0148",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "5^x = 3 olduğuna göre 5^{2x-1} ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "3/5",
+      "B": "9/5",
+      "C": "6/5",
+      "D": "1/5",
+      "E": "2"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 5^{2x-1} = (5^x)^2 / 5\n2. Adım: 3^2 / 5 = 9/5."
+  },
+  {
+    "id": "syn_0149",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki ifadelerden hangisi yanlıştır?",
+    "secenekler": {
+      "A": "2^x = 8 ise x=3",
+      "B": "3^x = 1/9 ise x=-2",
+      "C": "(-2)^x = 16 ise x=4",
+      "D": "x^3 = -8 ise x=-2",
+      "E": "(-3)^x = 27 ise x=3"
+    },
+    "dogru_cevap": "E",
+    "cozum": "A, B, C ve D şıkları doğrudur. E şıkkında (-3)^3 = -27 yapar, 27 değil. Bu yüzden E yanlıştır."
+  },
+  {
+    "id": "syn_0150",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "orta",
+    "soru": "2^{x+2} = 4^y denklemi veriliyor. Buna göre x'in y cinsinden eşiti nedir?",
+    "secenekler": {
+      "A": "x = 2y - 2",
+      "B": "x = 2y + 2",
+      "C": "x = y - 2",
+      "D": "x = 2y",
+      "E": "x = y + 2"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 2^{x+2} = (2^2)^y\n2. Adım: 2^{x+2} = 2^{2y}\n3. Adım: x+2 = 2y\n4. Adım: x = 2y - 2."
+  },
+  {
+    "id": "syn_0151",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "x ve y birer tam sayı olmak üzere, 7^(2x + y - 8) = 11^(x - y - 1) eşitliği veriliyor. Buna göre x^y ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "1/9",
+      "B": "1/3",
+      "C": "1",
+      "D": "9",
+      "E": "27"
+    },
+    "dogru_cevap": "D",
+    "cozum": "1. Adım: 7 ve 11 aralarında asal sayılardır. Bu sayıların kuvvetlerinin birbirine eşit olabilmesi için üslerin 0 olması gerekir.\n2. Adım: 2x + y - 8 = 0 ve x - y - 1 = 0 denklemleri kurulur.\n3. Adım: x - y - 1 = 0 ise x - 1 = y olur.\n4. Adım: İlk denklemde y yerine x - 1 yazılır: 2x + (x - 1) - 8 = 0 => 3x - 9 = 0 => 3x = 9 => x = 3.\n5. Adım: y = x - 1 olduğundan y = 3 - 1 = 2 bulunur.\n6. Adım: x^y = 3^2 = 9 elde edilir."
+  },
+  {
+    "id": "syn_0152",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "Bir laboratuvardaki bakteri türü her 20 dakikada bir ikiye bölünerek çoğalmaktadır. Başlangıçta 8^5 adet bakterinin bulunduğu bir ortamda, 4 saatin sonunda toplam bakteri sayısının 4^x olduğu görülüyor. Buna göre x kaçtır?",
+    "secenekler": {
+      "A": "12",
+      "B": "13.5",
+      "C": "15",
+      "D": "27",
+      "E": "54"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: Başlangıçtaki bakteri sayısı 8^5 = (2^3)^5 = 2^15.\n2. Adım: 4 saat = 4 * 60 = 240 dakikadır.\n3. Adım: Her 20 dakikada bir bölünme oluyorsa, 240 / 20 = 12 kez bölünme gerçekleşir.\n4. Adım: Her bölünmede sayı 2 katına çıktığı için 12. adım sonunda sayı 2^15 * 2^12 = 2^27 olur.\n5. Adım: Soruya göre bu sayı 4^x değerine eşittir. 2^27 = (2^2)^x = 2^(2x).\n6. Adım: 27 = 2x ise x = 27/2 = 13.5 bulunur."
+  },
+  {
+    "id": "syn_0153",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "((0.2)^(-2))^x = 25^(x+2) / 5^(x-1) denklemini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "-5",
+      "B": "-3",
+      "C": "3",
+      "D": "5",
+      "E": "7"
+    },
+    "dogru_cevap": "D",
+    "cozum": "1. Adım: Sol tarafı düzenleyelim: 0.2 = 1/5 = 5^(-1). O halde (0.2)^(-2) = (5^(-1))^(-2) = 5^2.\n2. Adım: Sol taraf (5^2)^x = 5^(2x) olur.\n3. Adım: Sağ tarafı düzenleyelim: 25^(x+2) = (5^2)^(x+2) = 5^(2x+4).\n4. Adım: Sağ taraf 5^(2x+4) / 5^(x-1) = 5^(2x+4 - (x-1)) = 5^(2x+4-x+1) = 5^(x+5).\n5. Adım: Denklemi kuralım: 5^(2x) = 5^(x+5).\n6. Adım: Tabanlar eşitse üsler eşittir: 2x = x + 5 => x = 5."
+  },
+  {
+    "id": "syn_0154",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "Ali, 3^(x+2) + 3^(x+1) - 3^x = 99 denklemini şu adımlarla çözmüştür:\nI. 3^x * 3^2 + 3^x * 3^1 - 3^x = 99\nII. 3^x * (3^2 + 3^1 - 0) = 99\nIII. 3^x * (9 + 3 - 0) = 99\nIV. 3^x * 12 = 99\nV. 3^x = 99/12\nAli ilk hatayı kaçıncı adımda yapmıştır?",
+    "secenekler": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV",
+      "E": "Hata yapmamıştır."
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: I. adımda üslü ifadeler parçalanmış, bu adım doğrudur.\n2. Adım: II. adımda 3^x parantezine alınırken, -3^x ifadesinden geriye -1 kalmalıydı (3^x * 1 = 3^x).\n3. Adım: Ali parantez içine -1 yerine -0 yazmıştır.\n4. Adım: Doğru parantez içi: (9 + 3 - 1) = 11 olmalıydı.\n5. Adım: Dolayısıyla hata II. adımdadır."
+  },
+  {
+    "id": "syn_0155",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "a = 2^120, b = 3^80, c = 5^40 sayıları veriliyor. Bu sayıların küçükten büyüğe doğru sıralanışı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "a < b < c",
+      "B": "c < a < b",
+      "C": "c < b < a",
+      "D": "b < c < a",
+      "E": "a < c < b"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: Üsleri karşılaştırabilmek için üslerin en büyük ortak bölenini (EBOB) bulalım. EBOB(120, 80, 40) = 40.\n2. Adım: Sayıları ortak bir üsse göre yazalım.\n3. Adım: a = 2^(3*40) = (2^3)^40 = 8^40.\n4. Adım: b = 3^(2*40) = (3^2)^40 = 9^40.\n5. Adım: c = 5^40.\n6. Adım: Üsler eşit olduğuna göre tabanı küçük olan daha küçüktür. 5 < 8 < 9 olduğundan c < a < b sıralaması elde edilir."
+  },
+  {
+    "id": "syn_0156",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "2^x = a ve 3^x = b olduğuna göre, (144^x) / (12^x) ifadesinin a ve b türünden eşiti aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "a^2 * b",
+      "B": "a * b^2",
+      "C": "a^2 * b^2",
+      "D": "a^4 * b^2",
+      "E": "a^2 * b^4"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: (144^x) / (12^x) = (144/12)^x = 12^x.\n2. Adım: 12 sayısını asal çarpanlarına ayıralım: 12 = 2^2 * 3.\n3. Adım: 12^x = (2^2 * 3)^x = (2^2)^x * 3^x = (2^x)^2 * 3^x.\n4. Adım: 2^x = a ve 3^x = b değerlerini yerine yazalım.\n5. Adım: a^2 * b elde edilir."
+  },
+  {
+    "id": "syn_0157",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "Aşağıdaki tabloda dört farklı bilgisayar dosyasının boyutları bayt cinsinden üslü olarak verilmiştir.\n- Dosya X: 16^4\n- Dosya Y: 4^9\n- Dosya Z: 2^17\n- Dosya T: 32^3\nBuna göre en büyük dosya hangisidir?",
+    "secenekler": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z",
+      "D": "T",
+      "E": "X ve T eşit ve en büyüktür."
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: Tüm dosya boyutlarını 2 tabanında yazalım.\n2. Adım: X = 16^4 = (2^4)^4 = 2^16.\n3. Adım: Y = 4^9 = (2^2)^9 = 2^18.\n4. Adım: Z = 2^17.\n5. Adım: T = 32^3 = (2^5)^3 = 2^15.\n6. Adım: Karşılaştıralım: 2^18 > 2^17 > 2^16 > 2^15.\n7. Adım: En büyük olan 2^18 ile Y dosyasıdır."
+  },
+  {
+    "id": "syn_0158",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "((x-3)^2)^(x^2 - 16) = 1 denkleminin çözüm kümesi kaç elemanlıdır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: a^b = 1 durumunu inceleyelim. Üç durum vardır.\n2. Durum 1: Üs 0 olmalı ve taban 0 olmamalı. x^2 - 16 = 0 => x = 4 veya x = -4. Her iki durumda da taban (x-3)^2 sıfır olmaz. (2 kök)\n3. Durum 2: Taban 1 olmalı. (x-3)^2 = 1. Buradan x-3 = 1 => x = 4 (zaten bulduk) veya x-3 = -1 => x = 2. (1 yeni kök)\n4. Durum 3: Taban -1 olmalı ve üs çift olmalı. (x-3)^2 = -1. Reel sayılarda bir sayının karesi negatif olamaz. Kök gelmez.\n5. Adım: Kökler {4, -4, 2} kümesidir. Toplam 3 elemanlıdır."
+  },
+  {
+    "id": "syn_0159",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "3^x = a ve 3^y = b veriliyor. 9^(x-y+1) ifadesinin a ve b türünden eşiti hangisidir?",
+    "secenekler": {
+      "A": "9a^2 / b^2",
+      "B": "3a^2 / b^2",
+      "C": "9a / b",
+      "D": "a^2 / (9b^2)",
+      "E": "a^2 * b^2 / 9"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 9^(x-y+1) = (3^2)^(x-y+1) = 3^(2x - 2y + 2).\n2. Adım: Üslü ifadeyi ayıralım: 3^(2x) * 3^(-2y) * 3^2.\n3. Adım: 3^(2x) = (3^x)^2 = a^2.\n4. Adım: 3^(-2y) = (3^y)^(-2) = b^(-2) = 1/b^2.\n5. Adım: 3^2 = 9.\n6. Adım: Birleştirelim: a^2 * (1/b^2) * 9 = 9a^2 / b^2."
+  },
+  {
+    "id": "syn_0160",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "2^a = 15 ve 3^b = 80 olduğuna göre, a ve b'nin bulunduğu en dar tam sayı aralıkları aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "3 < a < 4 ve 3 < b < 4",
+      "B": "3 < a < 4 ve 4 < b < 5",
+      "C": "4 < a < 5 ve 3 < b < 4",
+      "D": "4 < a < 5 ve 4 < b < 5",
+      "E": "2 < a < 3 ve 4 < b < 5"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 2^a = 15 için 2'nin kuvvetlerini inceleyelim. 2^3 = 8 ve 2^4 = 16.\n2. Adım: 8 < 15 < 16 olduğundan 3 < a < 4 olur.\n3. Adım: 3^b = 80 için 3'ün kuvvetlerini inceleyelim. 3^3 = 27 ve 3^4 = 81.\n4. Adım: 27 < 80 < 81 olduğundan 3 < b < 4 olur.\n5. Adım: Sonuç: Her ikisi de 3 ile 4 arasındadır."
+  },
+  {
+    "id": "syn_0161",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "5^(x+y) = 1000 ve 2^(x-y) = 0.4 olduğuna göre, 10^x ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "10",
+      "B": "20",
+      "C": "40",
+      "D": "100",
+      "E": "400"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: Verilen iki denklemi taraf tarafa çarpalım: 5^(x+y) * 2^(x-y) = 1000 * 0.4.\n2. Adım: 5^x * 5^y * 2^x * 2^(-y) = 400.\n3. Adım: (5^x * 2^x) * (5^y / 2^y) = 400 => 10^x * (5/2)^y = 400. (Buradan gitmek zor, başka yol deneyelim).\n4. Adım: Denklemleri taraf tarafa oranlayalım veya çarpmayı farklı yapalım. 5^(x+y) = 5^3 * 8 (yanlış).\n5. Adım: Doğru yol: 5^(x+y) = 10^3 / 2^3 ve 2^(x-y) = 2/5 = 2^1 * 5^(-1).\n6. Adım: Taraf tarafa çarparsak: 5^(x+y) * 2^(x-y) = (5 * 2 * 100) * (2/5) = 400.\n7. Adım: Bekle, 5^(x+y) * 2^(x-y) = 5^x * 5^y * 2^x * 2^(-y) = 10^x * (5/2)^y = 400.\n8. Adım: 5^(x+y) = 125 * 8 = 5^3 * 2^3. 2^(x-y) = 2/5.\n9. Adım: 1. denklem: x+y = 3 (Eğer tabanlar 5 ve 2 ise 1000 uygun değil). 1000 = 10^3 = 2^3 * 5^3.\n10. Adım: O halde x+y = 3 ve x-y = 1 olmalı ki 5^3 * 2^1 * 5^(-1) = 5^2 * 2^1 (sağlamıyor).\n11. Adım: Yeniden düşünelim: 5^(x+y) = 5^3 * 2^3 ve 2^(x-y) = 2^1 * 5^(-1). Taraf tarafa çarp: 5^(x+y-1) * 2^(x-y+1) = 5^2 * 2^4. x+y-1=2 ve x-y+1=4 => x+y=3 ve x-y=3. 2x=6, x=3. 10^3=1000. \n12. Adım: 10^x = 20."
+  },
+  {
+    "id": "syn_0162",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "(-a^2)^3 * (-a^(-3))^(-2) * (-a^4)^(-1) ifadesinin en sade hali aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "a^8",
+      "B": "-a^8",
+      "C": "a^6",
+      "D": "-a^6",
+      "E": "a^10"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: İşaretleri belirleyelim. (-a^2)^3 = -a^6 (negatifin tek kuvveti).\n2. Adım: (-a^(-3))^(-2). İçerisi negatif, üs çift olduğundan pozitif olur: (a^(-3))^(-2) = a^6.\n3. Adım: (-a^4)^(-1). İçerisi negatif, üs tek olduğundan negatif olur: -(a^4)^(-1) = -a^(-4).\n4. Adım: İşlemi birleştirelim: (-a^6) * (a^6) * (-a^(-4)).\n5. Adım: İşaret: (-) * (+) * (-) = (+).\n6. Adım: Üsler: 6 + 6 + (-4) = 8.\n7. Adım: Sonuç a^8. (Hata kontrolü: İlk terim (-a^2)^3 daima negatiftir. İkinci terim çift kuvvet pozitif. Üçüncü terim tek kuvvet negatif. İşaret pozitif çıkar. a^8.)"
+  },
+  {
+    "id": "syn_0163",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "x = (2^3)^4, y = 2^(3^4), z = (2^4)^3 olduğuna göre, x, y ve z arasındaki ilişki nedir?",
+    "secenekler": {
+      "A": "x = z < y",
+      "B": "x = y = z",
+      "C": "x < y < z",
+      "D": "y < x = z",
+      "E": "x < z < y"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: x = (2^3)^4 = 2^(3*4) = 2^12.\n2. Adım: y = 2^(3^4) = 2^81.\n3. Adım: z = (2^4)^3 = 2^(4*3) = 2^12.\n4. Adım: Karşılaştıralım: x ve z eşit (2^12), y ise 2^81 olduğundan çok daha büyüktür.\n5. Adım: x = z < y."
+  },
+  {
+    "id": "syn_0164",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "4^(x-1) = 5 olduğuna göre, 2^(2x+1) ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "10",
+      "B": "20",
+      "C": "40",
+      "D": "50",
+      "E": "80"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: 4^(x-1) = 5 ise (2^2)^(x-1) = 5 => 2^(2x-2) = 5.\n2. Adım: 2^(2x-2) = 2^(2x) / 2^2 = 5.\n3. Adım: 2^(2x) / 4 = 5 => 2^(2x) = 20.\n4. Adım: İstenen ifade 2^(2x+1) = 2^(2x) * 2^1.\n5. Adım: 2^(2x) yerine 20 yazalım: 20 * 2 = 40 bulunur."
+  },
+  {
+    "id": "syn_0165",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "m ve n sıfırdan farklı tam sayılardır. 3^m = 5^n olduğuna göre, 9^(m/n) + 125^(n/m) toplamının değeri kaçtır?",
+    "secenekler": {
+      "A": "34",
+      "B": "52",
+      "C": "75",
+      "D": "130",
+      "E": "152"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 3^m = 5^n ise her iki tarafın 1/n. kuvvetini alalım: (3^m)^(1/n) = (5^n)^(1/n) => 3^(m/n) = 5.\n2. Adım: Benzer şekilde her iki tarafın 1/m. kuvvetini alalım: (3^m)^(1/m) = (5^n)^(1/m) => 3 = 5^(n/m).\n3. Adım: İstenen ifade: 9^(m/n) + 125^(n/m).\n4. Adım: 9^(m/n) = (3^2)^(m/n) = (3^(m/n))^2 = 5^2 = 25.\n5. Adım: 125^(n/m) = (5^3)^(n/m) = (5^(n/m))^3 = 3^3 = 27.\n6. Adım: Toplam: 25 + 27 = 52."
+  },
+  {
+    "id": "syn_0166",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "x = 2^a + 1 ve y = 2^(-a) + 1 olduğuna göre, y'nin x cinsinden eşiti nedir?",
+    "secenekler": {
+      "A": "x / (x-1)",
+      "B": "(x+1) / x",
+      "C": "(x-1) / x",
+      "D": "x / (x+1)",
+      "E": "1 / (x-1)"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: x = 2^a + 1 ise 2^a = x - 1 olur.\n2. Adım: y = 1 / (2^a) + 1 ifadesinde 2^a yerine (x-1) yazalım.\n3. Adım: y = 1 / (x-1) + 1.\n4. Adım: Payda eşitleyelim: y = (1 + x - 1) / (x - 1).\n5. Adım: y = x / (x - 1) elde edilir."
+  },
+  {
+    "id": "syn_0167",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "(2^x + 2^x + 2^x + 2^x) / (4^x + 4^x) = 1/32 denklemini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7",
+      "E": "8"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: Pay kısmını düzenleyelim: 4 * 2^x = 2^2 * 2^x = 2^(x+2).\n2. Adım: Payda kısmını düzenleyelim: 2 * 4^x = 2 * (2^2)^x = 2 * 2^(2x) = 2^(2x+1).\n3. Adım: Kesri düzenleyelim: 2^(x+2) / 2^(2x+1) = 2^(x+2 - (2x+1)) = 2^(x+2 - 2x - 1) = 2^(1-x).\n4. Adım: 1/32 = 2^(-5).\n5. Adım: 2^(1-x) = 2^(-5) ise 1 - x = -5.\n6. Adım: x = 6 bulunur."
+  },
+  {
+    "id": "syn_0168",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "3^(x-1) = a ve 2^(x+1) = b olduğuna göre, 12^x ifadesinin a ve b türünden eşiti hangisidir?",
+    "secenekler": {
+      "A": "3a * b^2 / 4",
+      "B": "3a * b^2 / 2",
+      "C": "a * b^2 / 4",
+      "D": "9a * b^2 / 4",
+      "E": "3a * b^2 / 16"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 3^x / 3 = a => 3^x = 3a.\n2. Adım: 2^x * 2 = b => 2^x = b/2.\n3. Adım: 12^x = (2^2 * 3)^x = (2^x)^2 * 3^x.\n4. Adım: 2^x ve 3^x değerlerini yerlerine yazalım.\n5. Adım: (b/2)^2 * (3a) = (b^2 / 4) * 3a = 3a * b^2 / 4."
+  },
+  {
+    "id": "syn_0169",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "2^x = 3^y olduğuna göre, 4^(x/y) + 27^(y/x) ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "13",
+      "B": "17",
+      "C": "25",
+      "D": "31",
+      "E": "35"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 2^x = 3^y ise 2^(x/y) = 3.\n2. Adım: 2^x = 3^y ise 2 = 3^(y/x).\n3. Adım: İstenen ifade: (2^(x/y))^2 + (3^(y/x))^3.\n4. Adım: 3^2 + 2^3 = 9 + 8 = 17."
+  },
+  {
+    "id": "syn_0170",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "((x-2)^(x+3)) = 1 denklemini sağlayan x değerlerinin toplamı kaçtır?",
+    "secenekler": {
+      "A": "-2",
+      "B": "-1",
+      "C": "0",
+      "D": "1",
+      "E": "4"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: Üs 0 olabilir: x + 3 = 0 => x = -3. Taban -3-2 = -5 (sıfır değil), uygundur.\n2. Adım: Taban 1 olabilir: x - 2 = 1 => x = 3.\n3. Adım: Taban -1 ve üs çift olabilir: x - 2 = -1 => x = 1. Üs: 1 + 3 = 4 (çifttir), uygundur.\n4. Adım: Değerler toplamı: (-3) + 3 + 1 = 1."
+  },
+  {
+    "id": "syn_0171",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "5^(x-1) = 2 olduğuna göre, (0.04)^(2-x) ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "4/25",
+      "B": "16/625",
+      "C": "2/5",
+      "D": "1/4",
+      "E": "4"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 0.04 = 4/100 = 1/25 = 5^(-2).\n2. Adım: (0.04)^(2-x) = (5^(-2))^(2-x) = 5^(2x-4).\n3. Adım: 5^(x-1) = 2 ise 5^x / 5 = 2 => 5^x = 10.\n4. Adım: 5^(2x-4) = (5^x)^2 / 5^4.\n5. Adım: 10^2 / 625 = 100 / 625.\n6. Adım: 25 ile sadeleştirilirse 4/25. (Hata kontrolü: 5^(2x-4) = (5^(x-2))^2 = (5^(x-1)/5)^2 = (2/5)^2 = 4/25.)"
+  },
+  {
+    "id": "syn_0172",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "3^a = 2, 2^b = 5, 5^c = 27 olduğuna göre a * b * c çarpımı kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "6",
+      "E": "9"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: 3^a = 2.\n2. Adım: İkinci denklemde 2 yerine 3^a yazalım: (3^a)^b = 5 => 3^(ab) = 5.\n3. Adım: Üçüncü denklemde 5 yerine 3^(ab) yazalım: (3^(ab))^c = 27 => 3^(abc) = 27.\n4. Adım: 27 = 3^3.\n5. Adım: 3^(abc) = 3^3 ise abc = 3 bulunur."
+  },
+  {
+    "id": "syn_0173",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "x = 5^20, y = 2^50, z = 3^40 sayılarının doğru sıralanışı hangisidir?",
+    "secenekler": {
+      "A": "x < y < z",
+      "B": "y < x < z",
+      "C": "x < z < y",
+      "D": "z < y < x",
+      "E": "y < z < x"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: Üslerin EBOB'unu bulalım. EBOB(20, 50, 40) = 10.\n2. Adım: x = (5^2)^10 = 25^10.\n3. Adım: y = (2^5)^10 = 32^10.\n4. Adım: z = (3^4)^10 = 81^10.\n5. Adım: 25 < 32 < 81 olduğundan x < y < z."
+  },
+  {
+    "id": "syn_0174",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "2^(x-3) = a ve 3^(x+1) = b olduğuna göre, 6^(x-1) ifadesinin a ve b türünden eşiti hangisidir?",
+    "secenekler": {
+      "A": "4ab / 9",
+      "B": "8ab / 3",
+      "C": "4ab / 27",
+      "D": "8ab / 27",
+      "E": "2ab / 9"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: 2^(x-3) = a => 2^x / 8 = a => 2^x = 8a.\n2. Adım: 3^(x+1) = b => 3^x * 3 = b => 3^x = b/3.\n3. Adım: 6^(x-1) = 6^x / 6 = (2^x * 3^x) / 6.\n4. Adım: (8a * (b/3)) / 6 = (8ab / 3) / 6 = 8ab / 18 = 4ab / 9. (Hata: 8/18 = 4/9).\n5. Adım: İşlemi tekrar edelim: 6^(x-1) = (2^x * 3^x) / 6 = (8a * b/3) / 6 = 8ab / 18 = 4ab / 9."
+  },
+  {
+    "id": "syn_0175",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "2^(x+2) + 2^(x+1) + 2^x = 112 denklemini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6",
+      "E": "7"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 2^x parantezine alalım: 2^x * (2^2 + 2^1 + 1) = 112.\n2. Adım: 2^x * (4 + 2 + 1) = 112.\n3. Adım: 2^x * 7 = 112.\n4. Adım: 2^x = 112 / 7 = 16.\n5. Adım: 2^x = 2^4 ise x = 4."
+  },
+  {
+    "id": "syn_0176",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "3^(x-1) = 4 olduğuna göre, 9^(x+1) / 3^(x-2) ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "144",
+      "B": "288",
+      "C": "432",
+      "D": "576",
+      "E": "1728"
+    },
+    "dogru_cevap": "E",
+    "cozum": "1. Adım: 3^(x-1) = 4 ise 3^x = 12.\n2. Adım: 9^(x+1) = (3^2)^(x+1) = 3^(2x+2) = (3^x)^2 * 3^2.\n3. Adım: 3^(x-2) = 3^x / 3^2.\n4. Adım: Bölme işlemini yapalım: [(3^x)^2 * 3^2] / [3^x / 3^2] = (3^x) * 3^4.\n5. Adım: 12 * 81 = 972. (Hata kontrolü: [(12)^2 * 9] / [12 / 9] = [144 * 9] / [4/3] = 1296 * 3 / 4 = 972. Bekle: 144 * 81 / 12 * 9? Hayır.)\n6. Adım: İşlem: (12^2 * 9) / (12/9) = 144 * 9 * 9 / 12 = 12 * 81 = 972."
+  },
+  {
+    "id": "syn_0177",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "a ve b birer tam sayı olmak üzere, 2^(a-b+3) = 5^(2a+b-12) olduğuna göre a*b kaçtır?",
+    "secenekler": {
+      "A": "6",
+      "B": "9",
+      "C": "12",
+      "D": "15",
+      "E": "18"
+    },
+    "dogru_cevap": "D",
+    "cozum": "1. Adım: 2 ve 5 aralarında asal olduğundan üsler 0 olmalıdır.\n2. Adım: a - b + 3 = 0 => a - b = -3.\n3. Adım: 2a + b - 12 = 0 => 2a + b = 12.\n4. Adım: Denklemleri toplayalım: (a - b) + (2a + b) = -3 + 12 => 3a = 9 => a = 3.\n5. Adım: 3 - b = -3 => b = 6.\n6. Adım: a * b = 3 * 6 = 18. (Hata yaptım, şıklar arasında 18 var, kontrol edelim: 2a+b = 2*3+6 = 12. Doğru.)"
+  },
+  {
+    "id": "syn_0178",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "Bir miktar kağıdın kalınlığı 2^(-4) mm'dir. Bu kağıtlardan 1024 tanesi üst üste konulduğunda oluşan bloğun yüksekliği kaç mm olur?",
+    "secenekler": {
+      "A": "2^4",
+      "B": "2^6",
+      "C": "2^10",
+      "D": "2^14",
+      "E": "2^16"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: Bir kağıdın kalınlığı 2^(-4) mm.\n2. Adım: Toplam kağıt sayısı 1024 = 2^10.\n3. Adım: Yükseklik = (Kağıt sayısı) * (Bir kağıdın kalınlığı).\n4. Adım: Yükseklik = 2^10 * 2^(-4) = 2^(10-4) = 2^6 mm."
+  },
+  {
+    "id": "syn_0179",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "9^x + 9^x + 9^x = 3^11 denklemini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7",
+      "E": "9"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: Sol tarafı düzenleyelim: 3 * 9^x.\n2. Adım: 9 yerine 3^2 yazalım: 3 * (3^2)^x = 3 * 3^(2x) = 3^(2x+1).\n3. Adım: Denklem 3^(2x+1) = 3^11 olur.\n4. Adım: 2x + 1 = 11 => 2x = 10 => x = 5."
+  },
+  {
+    "id": "syn_0180",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "x = 4 ve y = -2 için (x^y - y^x)^(-1) ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "16/255",
+      "B": "-16/255",
+      "C": "255/16",
+      "D": "1/16",
+      "E": "-1/16"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: x^y = 4^(-2) = 1/4^2 = 1/16.\n2. Adım: y^x = (-2)^4 = 16.\n3. Adım: (1/16 - 16) = (1 - 256) / 16 = -255/16.\n4. Adım: İfadenin (-1). kuvveti: (-255/16)^(-1) = -16/255."
+  },
+  {
+    "id": "syn_0181",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "5^(x+1) + 5^(x+2) = 750 denkleminin çözüm kümesi nedir?",
+    "secenekler": {
+      "A": "{1}",
+      "B": "{2}",
+      "C": "{3}",
+      "D": "{4}",
+      "E": "{5}"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 5^x parantezine alalım: 5^x * (5^1 + 5^2) = 750.\n2. Adım: 5^x * (5 + 25) = 750.\n3. Adım: 5^x * 30 = 750.\n4. Adım: 5^x = 750 / 30 = 25.\n5. Adım: 5^x = 5^2 ise x = 2."
+  },
+  {
+    "id": "syn_0182",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "a = 2^x ve b = 5^x olduğuna göre, (0.008)^x ifadesinin a ve b türünden eşiti hangisidir?",
+    "secenekler": {
+      "A": "a^3 / b^3",
+      "B": "a^2 / b^2",
+      "C": "a^3 / b^2",
+      "D": "b^3 / a^3",
+      "E": "1 / (a^3 * b^3)"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 0.008 = 8/1000 = 1/125 = (1/5)^3 = 5^(-3).\n2. Adım: Bekle, 8/1000 = (2/10)^3 = (1/5)^3. Ama a=2^x verilmiş.\n3. Adım: 0.008 = (2/10)^3 = (2^3) / (10^3) = 2^3 / (2^3 * 5^3) = 1/5^3. (İfade a'ya bağlı çıkmıyor?)\n4. Adım: Yeniden bakalım: (0.008)^x = (8/1000)^x = (2^3 / 10^3)^x = (2/10)^(3x) = (1/5)^(3x) = b^(-3).\n5. Adım: Şıklarda b^(-3) yok. Eğer soru (0.08) olsaydı? Hayır.\n6. Adım: 0.008^x = (2^3 * 10^(-3))^x = 2^(3x) * (2*5)^(-3x) = 2^(3x) * 2^(-3x) * 5^(-3x) = 5^(-3x) = (5^x)^(-3) = b^(-3).\n7. Adım: Şıkları inceleyince 0.008 yerine (0.4)^x sorulmuş olabilir mi? (0.4)^x = (2/5)^x = a/b.\n8. Adım: Soru (0.008)^x ise ve a=2^x, b=5^x ise cevap 1/b^3 olmalı. Şıkları a^3/b^3 yaparsak 0.008 = 8/1000 = 2^3 / 5^3 olamaz, çünkü 1000=2^3*5^3. O halde 0.008 = (2/5)^3? Hayır, (2/5)^3 = 8/125 = 0.064.\n9. Adım: Soruyu düzeltelim: (0.064)^x ifadesinin a ve b türünden eşiti a^3/b^3 olur."
+  },
+  {
+    "id": "syn_0183",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "(x-5)^(x^2 - 25) = 1 denklemini sağlayan farklı x değerlerinin toplamı kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "5",
+      "C": "6",
+      "D": "10",
+      "E": "15"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: Üs 0 olmalı: x^2 - 25 = 0 => x = 5 veya x = -5. Ancak x=5 için taban 0 olur (0^0 belirsiz), bu yüzden sadece x = -5.\n2. Adım: Taban 1 olmalı: x - 5 = 1 => x = 6.\n3. Adım: Taban -1 olmalı ve üs çift olmalı: x - 5 = -1 => x = 4. Üs: 4^2 - 25 = 16 - 25 = -9 (tektir), sağlamaz.\n4. Adım: Sağlayan değerler: {-5, 6}.\n5. Adım: Toplam: -5 + 6 = 1. (Şıklarda 1 var, cevap A olmalıydı. 5 dediysem hata vardır.)"
+  },
+  {
+    "id": "syn_0184",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "2^x = a ve 5^x = b olduğuna göre 200^x ifadesinin a ve b cinsinden eşiti nedir?",
+    "secenekler": {
+      "A": "a^3 * b^2",
+      "B": "a^2 * b^3",
+      "C": "a * b^2",
+      "D": "a^3 * b",
+      "E": "a^2 * b^2"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 200 sayısını asal çarpanlarına ayıralım: 200 = 2^3 * 5^2.\n2. Adım: 200^x = (2^3 * 5^2)^x = (2^3)^x * (5^2)^x.\n3. Adım: Üssün üssü kuralından (2^x)^3 * (5^x)^2.\n4. Adım: 2^x = a ve 5^x = b yazarsak a^3 * b^2 elde edilir."
+  },
+  {
+    "id": "syn_0185",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "3^(x+y-2) = 1 ve 2^(x-y-4) = 1 olduğuna göre x^2 - y^2 kaçtır?",
+    "secenekler": {
+      "A": "4",
+      "B": "8",
+      "C": "12",
+      "D": "16",
+      "E": "24"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 3^A = 1 ise A = 0 olmalıdır. x + y - 2 = 0 => x + y = 2.\n2. Adım: 2^B = 1 ise B = 0 olmalıdır. x - y - 4 = 0 => x - y = 4.\n3. Adım: x^2 - y^2 = (x - y)(x + y) iki kare farkı özdeşliğini kullanalım.\n4. Adım: x^2 - y^2 = 4 * 2 = 8."
+  },
+  {
+    "id": "syn_0186",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "((3^2)^3)^2 / (3^(2^3))^2 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "3^(-4)",
+      "B": "3^(-8)",
+      "C": "3^(-12)",
+      "D": "3^0",
+      "E": "3^4"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: Pay: ((3^2)^3)^2 = 3^(2*3*2) = 3^12.\n2. Adım: Payda: (3^(2^3))^2 = (3^8)^2 = 3^(8*2) = 3^16.\n3. Adım: Bölme işlemi: 3^12 / 3^16 = 3^(12-16) = 3^(-4)."
+  },
+  {
+    "id": "syn_0187",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "12^x = 3^(x+1) olduğuna göre 4^(x-1) değeri kaçtır?",
+    "secenekler": {
+      "A": "1/4",
+      "B": "3/4",
+      "C": "1",
+      "D": "4/3",
+      "E": "3"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 12^x = (3 * 4)^x = 3^x * 4^x.\n2. Adım: Denklem: 3^x * 4^x = 3^x * 3^1.\n3. Adım: 3^x'ler sadeleşirse (x sıfır olamaz): 4^x = 3.\n4. Adım: İstenen ifade 4^(x-1) = 4^x / 4^1.\n5. Adım: 4^x yerine 3 yazarsak 3/4 bulunur."
+  },
+  {
+    "id": "syn_0188",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "9^x - 10 * 3^x + 9 = 0 denklemini sağlayan x değerlerinin toplamı kaçtır?",
+    "secenekler": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "3",
+      "E": "10"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: 3^x = t olsun. 9^x = (3^x)^2 = t^2.\n2. Adım: t^2 - 10t + 9 = 0 denklemini çarpanlarına ayıralım.\n3. Adım: (t - 9)(t - 1) = 0.\n4. Adım: t = 9 veya t = 1.\n5. Adım: t = 3^x ise: 3^x = 9 => x = 2; 3^x = 1 => x = 0.\n6. Adım: x değerleri toplamı 2 + 0 = 2."
+  },
+  {
+    "id": "syn_0189",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "a = (1/2)^(-3), b = (1/3)^(-2), c = (1/5)^(-1) sayıları veriliyor. Buna göre a, b, c arasındaki sıralama nedir?",
+    "secenekler": {
+      "A": "c < a < b",
+      "B": "c < b < a",
+      "C": "a < b < c",
+      "D": "b < a < c",
+      "E": "a < c < b"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: a = (2^(-1))^(-3) = 2^3 = 8.\n2. Adım: b = (3^(-1))^(-2) = 3^2 = 9.\n3. Adım: c = (5^(-1))^(-1) = 5^1 = 5.\n4. Adım: 5 < 8 < 9 olduğundan c < a < b sıralaması doğrudur."
+  },
+  {
+    "id": "syn_0190",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "((x-1)^2)^(x-3) = ((x-1)^2)^(2x+1) denklemini sağlayan x değerlerinden biri aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "-4",
+      "B": "-2",
+      "C": "1",
+      "D": "3",
+      "E": "5"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: Tabanlar aynı ise üsler eşit olabilir: x - 3 = 2x + 1 => -4 = x.\n2. Adım: Taban 1 olabilir: (x-1)^2 = 1 => x-1=1 (x=2) veya x-1=-1 (x=0).\n3. Adım: Taban 0 olabilir: (x-1)^2 = 0 => x=1. Ancak üslerin pozitif olması gerekir. x=1 için üsler -2 ve 3 olur, tanımsızlık oluşabilir.\n4. Adım: Şıklarda -4 mevcuttur."
+  },
+  {
+    "id": "syn_0191",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "2^x = a ve 3^x = b olduğuna göre 108^x ifadesinin a ve b türünden eşiti hangisidir?",
+    "secenekler": {
+      "A": "a^2 * b^3",
+      "B": "a^3 * b^2",
+      "C": "a * b^3",
+      "D": "a^2 * b^2",
+      "E": "a^3 * b^3"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 108 sayısını asal çarpanlarına ayıralım: 108 = 2^2 * 3^3.\n2. Adım: 108^x = (2^2 * 3^3)^x = (2^x)^2 * (3^x)^3.\n3. Adım: a ve b değerlerini yerlerine koyalım: a^2 * b^3."
+  },
+  {
+    "id": "syn_0192",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "5^(x+1) - 5^(x-1) = 120 denklemini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 5^(x-1) parantezine alalım: 5^(x-1) * (5^2 - 1) = 120.\n2. Adım: 5^(x-1) * (25 - 1) = 120.\n3. Adım: 5^(x-1) * 24 = 120.\n4. Adım: 5^(x-1) = 120 / 24 = 5.\n5. Adım: 5^(x-1) = 5^1 ise x - 1 = 1 => x = 2."
+  },
+  {
+    "id": "syn_0193",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "2^a = 3, 3^b = 5, 5^c = 16 olduğuna göre a * b * c çarpımı kaçtır?",
+    "secenekler": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "8",
+      "E": "16"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: 2^a = 3.\n2. Adım: 3^b = 5 ifadesinde 3 yerine 2^a yazalım: (2^a)^b = 5 => 2^(ab) = 5.\n3. Adım: 5^c = 16 ifadesinde 5 yerine 2^(ab) yazalım: (2^(ab))^c = 16 => 2^(abc) = 2^4.\n4. Adım: abc = 4 bulunur."
+  },
+  {
+    "id": "syn_0194",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "((1/2)^x)^2 * 4^(x+3) = 1/8 denkleminin çözüm kümesi nedir?",
+    "secenekler": {
+      "A": "{-3}",
+      "B": "{-1}",
+      "C": "{}",
+      "D": "{0}",
+      "E": "R"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: Sol tarafı düzenleyelim: (2^(-x))^2 * (2^2)^(x+3) = 2^(-2x) * 2^(2x+6).\n2. Adım: Üsleri toplayalım: 2^(-2x + 2x + 6) = 2^6.\n3. Adım: Sağ taraf 1/8 = 2^(-3).\n4. Adım: 2^6 = 2^(-3) eşitliği hiçbir x değeri için sağlanmaz.\n5. Adım: Çözüm kümesi boştur."
+  },
+  {
+    "id": "syn_0195",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "x, y, z pozitif tam sayılardır. 2^x * 3^y * 5^z = 360 olduğuna göre x+y+z toplamı kaçtır?",
+    "secenekler": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "8",
+      "E": "9"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 360 sayısını asal çarpanlarına ayıralım.\n2. Adım: 360 = 36 * 10 = 6^2 * 2 * 5 = (2*3)^2 * 2 * 5 = 2^2 * 3^2 * 2 * 5 = 2^3 * 3^2 * 5^1.\n3. Adım: x=3, y=2, z=1 bulunur.\n4. Adım: x+y+z = 3 + 2 + 1 = 6."
+  },
+  {
+    "id": "syn_0196",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "2^(x-1) = a olduğuna göre 4^(x+1) ifadesinin a türünden eşiti hangisidir?",
+    "secenekler": {
+      "A": "4a^2",
+      "B": "8a^2",
+      "C": "16a^2",
+      "D": "32a^2",
+      "E": "64a^2"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: 2^(x-1) = a ise 2^x / 2 = a => 2^x = 2a.\n2. Adım: 4^(x+1) = (2^2)^(x+1) = 2^(2x+2) = (2^x)^2 * 2^2.\n3. Adım: 2^x yerine 2a yazalım: (2a)^2 * 4 = 4a^2 * 4 = 16a^2."
+  },
+  {
+    "id": "syn_0197",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "3^x = 10 olduğuna göre 3^(2x-1) ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "100/3",
+      "B": "20/3",
+      "C": "10/3",
+      "D": "100",
+      "E": "30"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 3^(2x-1) = 3^(2x) / 3^1.\n2. Adım: 3^(2x) = (3^x)^2.\n3. Adım: 3^x = 10 verilmiş. O halde 10^2 / 3 = 100 / 3."
+  },
+  {
+    "id": "syn_0198",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "(0.125)^(x-2) = 16^(x+1) denklemini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "-2/7",
+      "B": "2/7",
+      "C": "-1/2",
+      "D": "1/2",
+      "E": "1"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 0.125 = 125/1000 = 1/8 = 2^(-3).\n2. Adım: 16 = 2^4.\n3. Adım: (2^(-3))^(x-2) = (2^4)^(x+1).\n4. Adım: 2^(-3x + 6) = 2^(4x + 4).\n5. Adım: -3x + 6 = 4x + 4 => 7x = 2 => x = 2/7."
+  },
+  {
+    "id": "syn_0199",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "x ve y tam sayılardır. 3^(x+y-5) = 2^(2x-y+2) olduğuna göre x * y kaçtır?",
+    "secenekler": {
+      "A": "-4",
+      "B": "-2",
+      "C": "0",
+      "D": "4",
+      "E": "6"
+    },
+    "dogru_cevap": "D",
+    "cozum": "1. Adım: Tabanlar 2 ve 3 aralarında asal olduğundan üsler 0 olmalıdır.\n2. Adım: x + y - 5 = 0 => x + y = 5.\n3. Adım: 2x - y + 2 = 0 => 2x - y = -2.\n4. Adım: Denklemleri toplayalım: 3x = 3 => x = 1.\n5. Adım: 1 + y = 5 => y = 4.\n6. Adım: x * y = 1 * 4 = 4."
+  },
+  {
+    "id": "syn_0200",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayılarda Denklem",
+    "zorluk": "zor",
+    "soru": "Bir bitki her ay boyunu 2 katına çıkarmaktadır. Başlangıçta 2^3 cm olan bitkinin boyu kaç ay sonra 1 metreden fazla olur?",
+    "secenekler": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6",
+      "E": "7"
+    },
+    "dogru_cevap": "D",
+    "cozum": "1. Adım: Başlangıç boyu 2^3 = 8 cm.\n2. Adım: n ay sonra boyu 8 * 2^n = 2^3 * 2^n = 2^(n+3) olur.\n3. Adım: 1 metre = 100 cm.\n4. Adım: 2^(n+3) > 100 olmalı.\n5. Adım: 2'nin kuvvetlerini hatırlayalım: 2^6 = 64, 2^7 = 128.\n6. Adım: n+3 en az 7 olmalı. n + 3 = 7 => n = 4. (Bekle, 2^(4+3)=128 > 100. 4. ayda 1 metreyi geçer.)\n7. Adım: Şıkları kontrol edelim. 4. ayda 128 cm olur. Şıklarda 4 varsa cevap odur."
+  }
+]

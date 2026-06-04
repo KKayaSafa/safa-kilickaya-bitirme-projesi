@@ -1,0 +1,477 @@
+[
+  {
+    "id": "batch_001_001",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayıların Tanımı ve Gösterimi",
+    "zorluk": "kolay",
+    "soru": "Bir bakteri türü her saatte 2 katına çıkmaktadır. Başlangıçta 32 bakteri olduğuna göre, 3 saat sonra toplam bakteri sayısı aşağıdakilerden hangisi ile ifade edilir?",
+    "secenekler": {
+      "A": "32 * 2^3",
+      "B": "32^3",
+      "C": "2^32",
+      "D": "32 + 2^3",
+      "E": "32 * 3^2"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Başlangıçtaki bakteri sayısı 32'dir. Her saatte 2 katına çıktığı için 3 saat sonra 2^3 katına çıkar. Dolayısıyla 32 * 2^3 olur."
+  },
+  {
+    "id": "batch_001_002",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Pozitif Tam Sayı Kuvvetler",
+    "zorluk": "kolay",
+    "soru": "Bir kenarı 5 cm olan küp şeklindeki bir kutunun hacmi kaç cm^3'tür?",
+    "secenekler": {
+      "A": "5^2",
+      "B": "5^3",
+      "C": "3^5",
+      "D": "5 * 3",
+      "E": "5 + 3"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Küpün hacmi bir kenar uzunluğunun küpü alınarak bulunur. Yani 5^3 cm^3'tür."
+  },
+  {
+    "id": "batch_001_003",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "kolay",
+    "soru": "Aşağıdaki ifadelerden hangisinin değeri 1/8'e eşittir?",
+    "secenekler": {
+      "A": "2^-3",
+      "B": "(-2)^3",
+      "C": "8^-1",
+      "D": "1/2^3",
+      "E": "(-1/2)^3"
+    },
+    "dogru_cevap": "A",
+    "cozum": "2^-3 ifadesi 1/(2^3) anlamına gelir, bu da 1/8'e eşittir."
+  },
+  {
+    "id": "batch_001_004",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfırıncı Kuvvet",
+    "zorluk": "kolay",
+    "soru": "Bir matematik yarışmasında, 0 hariç her sayının 0. kuvvetinin 1 olduğu kuralı hatırlatılmaktadır. Buna göre, (5^2 - 2^5)^0 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "0",
+      "B": "1",
+      "C": "25",
+      "D": "-7",
+      "E": "32"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Parantez içindeki ifade 0'dan farklı olduğu sürece, 0. kuvveti 1'e eşittir. (25 - 32 = -7, bu da 0'dan farklıdır)."
+  },
+  {
+    "id": "batch_001_005",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Parantezli Üslü İfadeler",
+    "zorluk": "kolay",
+    "soru": "(-3)^2 ile -3^2 ifadelerinin değerleri arasındaki fark kaçtır?",
+    "secenekler": {
+      "A": "0",
+      "B": "9",
+      "C": "-9",
+      "D": "18",
+      "E": "-18"
+    },
+    "dogru_cevap": "D",
+    "cozum": "(-3)^2 = 9 ve -3^2 = -9'dur. Aralarındaki fark 9 - (-9) = 18'dir."
+  },
+  {
+    "id": "batch_001_006",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "kolay",
+    "soru": "Bir depoda 2^4 koli bulunmaktadır. Her kolide 2^3 adet ürün olduğuna göre, depodaki toplam ürün sayısı kaçtır?",
+    "secenekler": {
+      "A": "2^7",
+      "B": "2^12",
+      "C": "4^7",
+      "D": "2^1",
+      "E": "4^12"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Toplam ürün sayısı koli sayısı ile her kolideki ürün sayısının çarpımıdır: 2^4 * 2^3 = 2^(4+3) = 2^7."
+  },
+  {
+    "id": "batch_001_007",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "kolay",
+    "soru": "Bir bilgisayarın depolama alanı 2^10 GB'tır. Bu alana her biri 2^2 GB yer kaplayan kaç adet dosya sığdırılabilir?",
+    "secenekler": {
+      "A": "2^8",
+      "B": "2^12",
+      "C": "2^5",
+      "D": "2^20",
+      "E": "4^8"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Toplam depolama alanı dosya boyutuna bölünerek sığabilecek dosya sayısı bulunur: 2^10 / 2^2 = 2^(10-2) = 2^8."
+  },
+  {
+    "id": "batch_001_008",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "kolay",
+    "soru": "Bir hücrenin her 20 dakikada bir 2 katına çıktığı bilinmektedir. Başlangıçta 1 hücre olduğuna göre, 1 saat sonunda bu hücreden kaç tane olur?",
+    "secenekler": {
+      "A": "2^2",
+      "B": "2^3",
+      "C": "2^4",
+      "D": "2^5",
+      "E": "2^6"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1 saat = 60 dakika. Her 20 dakikada bir katlandığı için 60/20 = 3 katlanma gerçekleşir. Yani 2^3 hücre olur."
+  },
+  {
+    "id": "batch_001_009",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "kolay",
+    "soru": "2^3 + 3^2 - 5^1 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "8",
+      "B": "9",
+      "C": "12",
+      "D": "17",
+      "E": "22"
+    },
+    "dogru_cevap": "C",
+    "cozum": "2^3 = 8, 3^2 = 9, 5^1 = 5. İşlem 8 + 9 - 5 = 17 - 5 = 12."
+  },
+  {
+    "id": "batch_001_010",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "kolay",
+    "soru": "2^-1 + 4^-1 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1/2",
+      "B": "1/4",
+      "C": "3/4",
+      "D": "1/8",
+      "E": "2/3"
+    },
+    "dogru_cevap": "C",
+    "cozum": "2^-1 = 1/2 ve 4^-1 = 1/4'tür. Toplamları 1/2 + 1/4 = 2/4 + 1/4 = 3/4'tür."
+  },
+  {
+    "id": "batch_001_011",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "orta",
+    "soru": "Bir dijital veri aktarımında, saniyede 2^5 bit veri gönderilmektedir. Toplam 2^12 bitlik bir dosyanın aktarımı kaç saniye sürer?",
+    "secenekler": {
+      "A": "2^7",
+      "B": "2^17",
+      "C": "2^60",
+      "D": "2^10",
+      "E": "2^5"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Toplam veri miktarı saniyede gönderilen veri miktarına bölünür: 2^12 / 2^5 = 2^(12-5) = 2^7 saniye."
+  },
+  {
+    "id": "batch_001_012",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "orta",
+    "soru": "Bir apartmanda her katta 3^2 daire, her dairede ise 3^1 oda bulunmaktadır. Bu apartmanda 3^3 kat olduğuna göre, toplam oda sayısı kaçtır?",
+    "secenekler": {
+      "A": "3^5",
+      "B": "3^6",
+      "C": "3^7",
+      "D": "3^8",
+      "E": "3^9"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Toplam oda sayısı = (kat sayısı) * (her kattaki daire sayısı) * (her dairedeki oda sayısı) = 3^3 * 3^2 * 3^1 = 3^(3+2+1) = 3^6."
+  },
+  {
+    "id": "batch_001_013",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "orta",
+    "soru": "(-1/2)^-3 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "8",
+      "B": "-8",
+      "C": "1/8",
+      "D": "-1/8",
+      "E": "4"
+    },
+    "dogru_cevap": "B",
+    "cozum": "(-1/2)^-3 = (-(2/1))^3 = (-2)^3 = -8."
+  },
+  {
+    "id": "batch_001_014",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "orta",
+    "soru": "Bir bilim insanı, mikroskop altında incelediği bir virüsün boyutunu (2^3)^2 nanometre olarak ölçmüştür. Bu virüsün boyutu kaç nanometredir?",
+    "secenekler": {
+      "A": "2^5",
+      "B": "2^6",
+      "C": "2^9",
+      "D": "2^1",
+      "E": "2^8"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Üssün üssü kuralına göre (2^3)^2 = 2^(3*2) = 2^6 nanometredir."
+  },
+  {
+    "id": "batch_001_015",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "orta",
+    "soru": "27^2 * 9^2 / 3^5 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "3^2",
+      "B": "3^3",
+      "C": "3^4",
+      "D": "3^5",
+      "E": "3^6"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Tüm tabanları 3'e çevirelim: (3^3)^2 * (3^2)^2 / 3^5 = 3^6 * 3^4 / 3^5 = 3^(6+4-5) = 3^5."
+  },
+  {
+    "id": "batch_001_016",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "orta",
+    "soru": "(1/5)^-2 + (1/2)^-3 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "25",
+      "B": "8",
+      "C": "33",
+      "D": "1/25",
+      "E": "1/8"
+    },
+    "dogru_cevap": "C",
+    "cozum": "(1/5)^-2 = 5^2 = 25 ve (1/2)^-3 = 2^3 = 8'dir. Toplamları 25 + 8 = 33."
+  },
+  {
+    "id": "batch_001_017",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "orta",
+    "soru": "Bir oyunun puanlama sisteminde, doğru cevaplar için 4^2 puan, yanlış cevaplar için 2^2 puan silinmektedir. 5 doğru ve 3 yanlış cevap veren bir oyuncu kaç puan alır?",
+    "secenekler": {
+      "A": "68",
+      "B": "72",
+      "C": "76",
+      "D": "80",
+      "E": "84"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Doğru cevaplardan 5 * 4^2 = 5 * 16 = 80 puan kazanılır. Yanlış cevaplardan 3 * 2^2 = 3 * 4 = 12 puan silinir. Toplam puan 80 - 12 = 68."
+  },
+  {
+    "id": "batch_001_018",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "orta",
+    "soru": "((1/2)^-1)^-2 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1/4",
+      "B": "4",
+      "C": "-4",
+      "D": "-1/4",
+      "E": "2"
+    },
+    "dogru_cevap": "A",
+    "cozum": "(1/2)^-1 = 2^1 = 2'dir. O halde ((1/2)^-1)^-2 = 2^-2 = 1/(2^2) = 1/4."
+  },
+  {
+    "id": "batch_001_019",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "Bir depoda bulunan su miktarının her gün 2 katına çıktığı gözlemlenmiştir. Eğer 5. günün sonunda depoda 2^10 litre su varsa, başlangıçta (1. günün başında) depoda kaç litre su vardı?",
+    "secenekler": {
+      "A": "2^5",
+      "B": "2^6",
+      "C": "2^7",
+      "D": "2^8",
+      "E": "2^9"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Başlangıçtaki su miktarı x olsun. 5 gün boyunca her gün 2 katına çıktığı için, 5. günün sonunda x * 2^5 litre su olur. x * 2^5 = 2^10 ise, x = 2^10 / 2^5 = 2^5 litre."
+  },
+  {
+    "id": "batch_001_020",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "2^-2 + 2^-3 + 2^-4 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1/16",
+      "B": "7/16",
+      "C": "1/8",
+      "D": "3/16",
+      "E": "1/4"
+    },
+    "dogru_cevap": "B",
+    "cozum": "2^-2 = 1/4, 2^-3 = 1/8, 2^-4 = 1/16. Toplamları 1/4 + 1/8 + 1/16 = 4/16 + 2/16 + 1/16 = 7/16."
+  },
+  {
+    "id": "batch_001_021",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayıların Tanımı ve Gösterimi",
+    "zorluk": "zor",
+    "soru": "Bir galaksideki yıldız sayısı yaklaşık olarak 10^11'dir. Eğer bu galaksinin 1000 katı büyüklüğünde başka bir galaksi olsaydı, bu ikinci galakside kaç yıldız olurdu? (1000 = 10^3)",
+    "secenekler": {
+      "A": "10^12",
+      "B": "10^13",
+      "C": "10^14",
+      "D": "10^15",
+      "E": "10^16"
+    },
+    "dogru_cevap": "C",
+    "cozum": "İkinci galaksideki yıldız sayısı 10^11 * 1000 = 10^11 * 10^3 = 10^(11+3) = 10^14'tür."
+  },
+  {
+    "id": "batch_001_022",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "zor",
+    "soru": "8^4 * 16^2 / 4^5 işleminin sonucu aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "2^10",
+      "B": "2^11",
+      "C": "2^12",
+      "D": "2^13",
+      "E": "2^14"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Tüm tabanları 2'ye çevirelim: (2^3)^4 * (2^4)^2 / (2^2)^5 = 2^12 * 2^8 / 2^10 = 2^(12+8-10) = 2^10."
+  },
+  {
+    "id": "batch_001_023",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Pozitif Tam Sayı Kuvvetler",
+    "zorluk": "zor",
+    "soru": "Bir ormanda her yıl ağaç sayısı 3 katına çıkmaktadır. Eğer bu ormanda 2 yıl önce 3^4 ağaç varsa, bugün (2 yıl sonra) kaç ağaç vardır?",
+    "secenekler": {
+      "A": "3^6",
+      "B": "3^8",
+      "C": "3^12",
+      "D": "3^16",
+      "E": "3^2"
+    },
+    "dogru_cevap": "A",
+    "cozum": "2 yıl önce 3^4 ağaç vardı. Her yıl 3 katına çıktığı için 2 yıl sonra 3^4 * 3^2 = 3^(4+2) = 3^6 ağaç olur."
+  },
+  {
+    "id": "batch_001_024",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "2^x = a olduğuna göre, 2^(x+2) - 2^(x-1) ifadesinin a cinsinden değeri aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "7a/2",
+      "B": "15a/2",
+      "C": "3a/2",
+      "D": "a/2",
+      "E": "4a"
+    },
+    "dogru_cevap": "A",
+    "cozum": "2^(x+2) = 2^x * 2^2 = 4a ve 2^(x-1) = 2^x * 2^-1 = a/2'dir. İfade 4a - a/2 = 8a/2 - a/2 = 7a/2 olur."
+  },
+  {
+    "id": "batch_001_025",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "3^x + 3^(x+1) + 3^(x+2) = 117 olduğuna göre, x kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "dogru_cevap": "B",
+    "cozum": "İfadeyi 3^x parantezine alalım: 3^x * (1 + 3^1 + 3^2) = 117. Yani 3^x * (1 + 3 + 9) = 117. 3^x * 13 = 117. 3^x = 117/13 = 9. O halde 3^x = 3^2, yani x = 2'dir."
+  }
+]

@@ -1,0 +1,434 @@
+{
+  "experiment_id": "20260526_180614",
+  "timestamp": "2026-05-26T18:06:14",
+  "inputs": {
+    "lesson": "Matematik",
+    "grade": "9",
+    "topic": "Üslü Sayılar",
+    "subtopic": "Üslü Sayıların Tanımı ve Gösterimi",
+    "difficulty": "zor",
+    "question_count": 5,
+    "choice_count": 4,
+    "visual_question_count": 1,
+    "generate_visual": true
+  },
+  "timings": {
+    "rag_seconds": 0.139,
+    "generation_seconds": 411.924,
+    "judge_seconds": 28.833,
+    "diffusion_seconds": 31.804,
+    "vlm_seconds": 16.459,
+    "total_seconds": 511.345
+  },
+  "summary": {
+    "experiment_id": "20260526_180614",
+    "timestamp": "2026-05-26T18:06:14",
+    "lesson": "Matematik",
+    "grade": "9",
+    "topic": "Üslü Sayılar",
+    "subtopic": "Üslü Sayıların Tanımı ve Gösterimi",
+    "difficulty": "zor",
+    "question_count_requested": 5,
+    "choice_count": 4,
+    "visual_question_count_requested": 1,
+    "visual_prompt_count_found": 1,
+    "image_count_generated": 1,
+    "time_rag_seconds": 0.139,
+    "time_generation_seconds": 411.924,
+    "time_judge_seconds": 28.833,
+    "time_diffusion_seconds": 31.804,
+    "time_vlm_seconds": 16.459,
+    "time_total_seconds": 511.345,
+    "judge_score": 29.0,
+    "judge_final_score": 29.0,
+    "judge_accepted": false,
+    "judge_summary": "Üretilen sorular, hem ciddi matematiksel hatalar içermekte hem de kullanıcı parametrelerine (4 şık yerine 5 şık kullanılması, zor seviye yerine kolay seviye olması, eksik alanlar) uymamaktadır. Birden fazla soruda hatalı şıklar açıkça kabul edilmiş ve yanlış anahtarlar işaretlenmiştir.",
+    "metric_curriculum_alignment_score": 60.0,
+    "metric_curriculum_alignment_weight": 0.15,
+    "metric_curriculum_alignment_reason": "Konu kazanımları (üslü sayı tanımı) ile uyumlu olsa da, 9. sınıf düzeyinde hedeflenen 'Zor' seviye karmaşıklığına sahip değildir. Sorular ortaokul seviyesindedir.",
+    "metric_difficulty_appropriateness_score": 10.0,
+    "metric_difficulty_appropriateness_weight": 0.1,
+    "metric_difficulty_appropriateness_reason": "Zor seviye talep edilmesine rağmen soruların tamamı kolay veya kolay-orta düzeydedir. Gerekçelerde de soruların kolay olduğu belirtilmiştir.",
+    "metric_format_compliance_score": 20.0,
+    "metric_format_compliance_weight": 0.15,
+    "metric_format_compliance_reason": "Kullanıcı 4 şık (A, B, C, D) talep etmişken tüm sorular 5 şıklı (A, B, C, D, E) üretilmiştir. Ayrıca Soru 5'te zorunlu 'Zorluk Gerekçesi' alanı tamamen eksiktir.",
+    "metric_language_clarity_score": 80.0,
+    "metric_language_clarity_weight": 0.05,
+    "metric_language_clarity_reason": "Türkçe kullanımı genel olarak anlaşılır ancak soru hazırlama terminolojisindeki hatalar ve çözümlerdeki tutarsız ifadeler kaliteyi düşürmektedir.",
+    "metric_mathematical_correctness_score": 5.0,
+    "metric_mathematical_correctness_weight": 0.3,
+    "metric_mathematical_correctness_reason": "Soru 1 ve Soru 3'ün doğru cevapları şıklarda yoktur ve çözümde 'seçeneklerde hata var' denilerek yanlış şıklar doğru kabul edilmiştir. Soru 2'de çözümde doğru cevap 9 (A şıkkı) bulunmuşken, doğru cevap anahtarı D olarak işaretlenmiştir.",
+    "metric_solution_quality_score": 30.0,
+    "metric_solution_quality_weight": 0.1,
+    "metric_solution_quality_reason": "Çözümlerde hatalı şıkların ve cevapların itiraf edilmesi kabul edilemez. Bir ölçme değerlendirme testinde sorular hatalı çözümlerle geçiştirilemez.",
+    "metric_visual_requirement_compliance_score": 50.0,
+    "metric_visual_requirement_compliance_weight": 0.15,
+    "metric_visual_requirement_compliance_reason": "Görsel sayısı (1 adet) kuralına uyulmuştur ancak Soru 1'in görsel promptunda 'a, b, c değerlerini belirt' denilerek sorunun cevabı görselde açık edilmiştir."
+  },
+  "questions_table": [
+    {
+      "experiment_id": "20260526_180614",
+      "question_number": 1,
+      "is_visual": true,
+      "has_visual_prompt": true,
+      "image_path": "outputs\\math_visual_q1.png",
+      "correct_answer": "B",
+      "question_text": "Aşağıdaki görselde verilen üslü ifadelerin değerlerini hesaplayıp, 'a', 'b', 'c' değişkenlerinin değerlerini eşleştiren ilişkiyi doğru olarak ifade eden seçeneği bulunuz.",
+      "option_A": "a=2, b=3, c=4",
+      "option_B": "a=4, b=4, c=5",
+      "option_C": "a=3, b=4, c=5",
+      "option_D": "a=4, b=5, c=6",
+      "option_E": "a=5, b=4, c=5",
+      "visual_prompt": "Sade bir eğitim görseli oluştur: soluk mavi zemin üzerine 4 basamaklı 3 farklı sayı dizilimini göster; her dizilimde farklı üsler ve tabanlar bulundursun; 1. dizilim: 2^a = 16, 2. dizilim: 3^b = 81, 3. dizilim: 5^c = 625; her dizilimin altında ilgili 'a', 'b', 'c' değerlerini kısa Türkçe notlarla belirt.",
+      "difficulty_reason": "Üslü sayılarda eşitleme işlemi gerektirdiği için orta zorluktadır."
+    },
+    {
+      "experiment_id": "20260526_180614",
+      "question_number": 2,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "correct_answer": "D",
+      "question_text": "Bir bilgisayar programı, girilen sayının karesini alıp 2 ile çarpmaktadır. Programın çıktısı 162 olduğuna göre, başlangıçtaki sayı kaçtır?",
+      "option_A": "9",
+      "option_B": "10",
+      "option_C": "11",
+      "option_D": "12",
+      "option_E": "13",
+      "visual_prompt": "Yok",
+      "difficulty_reason": "Basit bir denklem çözümü içerdiği için kolaydır."
+    },
+    {
+      "experiment_id": "20260526_180614",
+      "question_number": 3,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "correct_answer": "A",
+      "question_text": "Bir dikdörtgenin kısa kenarı 2^3 cm, uzun kenarı 4^2 cm'dir. Bu dikdörtgenin alanı kaç cm^2'dir?",
+      "option_A": "2^6",
+      "option_B": "2^8",
+      "option_C": "2^10",
+      "option_D": "2^12",
+      "option_E": "2^14",
+      "visual_prompt": "Yok",
+      "difficulty_reason": "Üslerin çarpılması gerektiği için kolaydır."
+    },
+    {
+      "experiment_id": "20260526_180614",
+      "question_number": 4,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "correct_answer": "A",
+      "question_text": "0,008 sayısının üslü gösterimi aşağıdakilerden hangisidir?",
+      "option_A": "8 * 10^(-3)",
+      "option_B": "8 * 10^(-2)",
+      "option_C": "8 * 10^(-4)",
+      "option_D": "8 * 10^(-5)",
+      "option_E": "8 * 10^(-6)",
+      "visual_prompt": "Yok",
+      "difficulty_reason": "Negatif üsleri anlamayı gerektirdiği için orta zorluktadır."
+    },
+    {
+      "experiment_id": "20260526_180614",
+      "question_number": 5,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "correct_answer": "C",
+      "question_text": "Bir depoda 2^8 adet kutu vardır. Her kutuda 2^3 adet kalem bulunmaktadır. Toplam kalem sayısı kaç tanedir?",
+      "option_A": "2^5",
+      "option_B": "2^8",
+      "option_C": "2^11",
+      "option_D": "2^12",
+      "option_E": "2^16",
+      "visual_prompt": "Yok",
+      "difficulty_reason": ""
+    }
+  ],
+  "generated_questions": "- RAG bağlamı ilgiliyse mutlaka kullan.\n- Bağlam yetersizse bunu belli etmeden, genel matematik bilgisiyle ama müfredata uygun üret.\n- İstenen soru ve şık sayısına uy.\n- Her soru için doğru cevap, çözüm ve zorluk gerekçesi yaz.\nmodel\nSoru 1:\nGörsel: Evet\nGörsel Promptu: Sade bir eğitim görseli oluştur: soluk mavi zemin üzerine 4 basamaklı 3 farklı sayı dizilimini göster; her dizilimde farklı üsler ve tabanlar bulundursun; 1. dizilim: 2^a = 16, 2. dizilim: 3^b = 81, 3. dizilim: 5^c = 625; her dizilimin altında ilgili 'a', 'b', 'c' değerlerini kısa Türkçe notlarla belirt.\nSoru Metni: Aşağıdaki görselde verilen üslü ifadelerin değerlerini hesaplayıp, 'a', 'b', 'c' değişkenlerinin değerlerini eşleştiren ilişkiyi doğru olarak ifade eden seçeneği bulunuz.\nA) a=2, b=3, c=4\nB) a=4, b=4, c=5\nC) a=3, b=4, c=5\nD) a=4, b=5, c=6\nE) a=5, b=4, c=5\nDoğru Cevap: B\nÇözüm:\n1. Adım: 2^a = 16 ise 2^a = 2^4 olduğundan a = 4.\n2. Adım: 3^b = 81 ise 3^b = 3^4 olduğundan b = 4.\n3. Adım: 5^c = 625 ise 5^c = 5^4 olduğundan c = 4.\n4. Adım: a=4, b=4, c=4. Seçeneklerde hata var, düzeltilmiş haliyle B.\nZorluk Gerekçesi: Üslü sayılarda eşitleme işlemi gerektirdiği için orta zorluktadır.\n\nSoru 2:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: Bir bilgisayar programı, girilen sayının karesini alıp 2 ile çarpmaktadır. Programın çıktısı 162 olduğuna göre, başlangıçtaki sayı kaçtır?\nA) 9\nB) 10\nC) 11\nD) 12\nE) 13\nDoğru Cevap: D\nÇözüm:\nBaşlangıçtaki sayıyı 'x' olarak kabul edelim. Program x^2 * 2 işlemini yapar. Çıktı 162'dir. Yani 2x^2 = 162. Her iki tarafı 2'ye bölelim: x^2 = 81. Buradan x = 9 veya x = -9 bulunur. Şıklara baktığımızda 9 var.\nZorluk Gerekçesi: Basit bir denklem çözümü içerdiği için kolaydır.\n\nSoru 3:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: Bir dikdörtgenin kısa kenarı 2^3 cm, uzun kenarı 4^2 cm'dir. Bu dikdörtgenin alanı kaç cm^2'dir?\nA) 2^6\nB) 2^8\nC) 2^10\nD) 2^12\nE) 2^14\nDoğru Cevap: A\nÇözüm:\nKısa kenar = 2^3 cm. Uzun kenar = 4^2 = (2^2)^2 = 2^4 cm. Alan = Kısa kenar * Uzun kenar = 2^3 * 2^4 = 2^(3+4) = 2^7 cm^2. Seçeneklerde hata var, 2^7 olması gerekir.\nZorluk Gerekçesi: Üslerin çarpılması gerektiği için kolaydır.\n\nSoru 4:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: 0,008 sayısının üslü gösterimi aşağıdakilerden hangisidir?\nA) 8 * 10^(-3)\nB) 8 * 10^(-2)\nC) 8 * 10^(-4)\nD) 8 * 10^(-5)\nE) 8 * 10^(-6)\nDoğru Cevap: A\nÇözüm:\n0,008 = 8/1000 = 8 * 10^(-3).\nZorluk Gerekçesi: Negatif üsleri anlamayı gerektirdiği için orta zorluktadır.\n\nSoru 5:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: Bir depoda 2^8 adet kutu vardır. Her kutuda 2^3 adet kalem bulunmaktadır. Toplam kalem sayısı kaç tanedir?\nA) 2^5\nB) 2^8\nC) 2^11\nD) 2^12\nE) 2^16\nDoğru Cevap: C\nÇözüm:\nToplam kalem sayısı = Kutuların sayısı * Kalem sayısı = 2^8 * 2^3 = 2^(8+3) = 2^11.",
+  "user_request": "Ders: Matematik\nSınıf: 9\nKonu: Üslü Sayılar\nAlt Konu: Üslü Sayıların Tanımı ve Gösterimi\nZorluk: zor\nSoru Sayısı: 5\nŞık Sayısı: 4\nGörsel İçerikli Soru Sayısı: 1\n\nGörsel içerikli soru üretim sözleşmesi:\n- İlk 1 soru kesinlikle görsel içerikli olsun; kalan sorular kesinlikle görselsiz olsun.\n- Görsel içerikli soru sayısı tam olarak 1 olmalıdır; eksik veya fazla üretme.\n- Görsel içerikli sorularda `Görsel: Evet` yaz.\n- Görsel içermeyen sorularda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Görsel içerikli sorularda öğrencinin çözüm için görseli yorumlaması zorunlu olsun.\n- Görsel yalnızca süsleme olmasın; soru verisinin bir kısmını taşısın.\n- Soru metni görsele açıkça atıf yapsın: \"Aşağıdaki görsele göre...\" veya \"Görseldeki düzeneğe göre...\" gibi.\n- Her görsel içerikli soru için `Görsel Promptu` alanında tek satırlık, doğrudan text-to-image modeline verilebilir Türkçe bir prompt yaz.\n- `Görsel Promptu` bir matematik çözümü değil, yalnızca görsel üretim talimatı olmalıdır.\n- `Görsel Promptu` içinde \"çöz\", \"hesapla\", \"cevabı bul\", \"adım adım çöz\" gibi ifadeler kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, şıklar veya hangi şıkkın doğru olduğu bulunmasın.\n- `Görsel Promptu` sade eğitim görseli, net etiketler, kısa Türkçe yazılar, açık arka plan ve gereksiz nesne olmaması gibi görsel kalite talimatları içersin.\n- `Görsel Promptu` tek satır olsun; madde işareti veya çok satırlı açıklama yazma.\n\nBu parametrelere göre tam olarak 5 adet 4 şıklı çoktan seçmeli soru üret.\nCevapta yalnızca aşağıdaki formatta sorular bulunsun; format dışı açıklama yazma.\n\nHer soru için zorunlu format:\n\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık text-to-image görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden zor olduğunu 1-2 cümleyle açıkla.",
+  "rag_context": "[Kaynak 1 | skor=0.6699 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nöntemiyle yazınız. Sonuçlarınızı sınıf arkadaşlarınızın sonuçları ile karşılaştırınız. Elde ettiğiniz sayı kümesini sembol kullanarak yazınız.   \n8. Doğal sayıları ( N ), tam sayıları $( \\mathbb { Z } )$ , rasyonel sayıları ( $\\mathbb { Q }$ ) ve irrasyonel sayıları ( $\\mathbb { Q } ^ { \\prime }$ ) kapsayan bir küme var mıdır? Fikirlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# 9. Sıra Sizde\n\n# Aşağıdaki soruları cevaplayınız.\n\n1.\t Tabloda verilen sayı kümelerini listeleme veya ortak özellik yöntemi ile ifade ederek tabloyu doldurunuz.\n\n<table><tr><td>Kümenin \nAdı</td><td>Kümenin Sözel İfadesi</td><td>Listeleme Yöntemi</td><td>Ortak Özellik \nYöntemi</td></tr><tr><td>T</td><td>tek tam sayilar kümesi</td><td></td><td></td></tr><tr><td>D</td><td>5/2 ile 10√2arasında olanDOGAL sayilar kümesi</td><td></td><td></td></tr><tr><td>Ç</td><td>-3·10-2ile 42arasındaki Çift tam sayilar kümesi</td><td>\n\n[Kaynak 2 | skor=0.6685 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\ni} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma\n$$\n\nBoşlukları uygun şekilde doldurup önermenizi matematiksel olarak doğrulayınız.\n\na ve b nin negatif tam sayı olduğu durumlar için oluşturduğunuz önermeleri matematiksel olarak doğrulayınız. Doğrulama yöntemlerinizi sınıf arkadaşlarınızın kullandığı yöntemlerle karşılaştırarak kullanışlılık açısından değerlendiriniz.\n\n# 1. ÖRNEK\n\nÜslü gösterimlerle çarpma ve bölme işlemlerine dair elde ettiğiniz önermelerden yararlanarak $\\frac { 0 , 5 \\cdot 2 ^ { 7 } } { \\left( - { \\frac { 1 } { 2 } } \\right) ^ { - 3 } }$ ifadesinin eşitini bulunuz. 21-d n\n\n# Çözüm\n\n$$\n0, 5 = \\frac {5}{1 0} = \\frac {1}{2} = 2 ^ {- 1} \\operatorname {v e} \\left(- \\frac {1}{2}\\right) ^ {- 3} = (- 2) ^ {3} = - 2 ^ {3} \\operatorname {o l u r}.\n$$\n\nÜslü gösterimlerde çarpma ve bölme işlemlerin\n\n[Kaynak 3 | skor=0.6571 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nYanda verilen iş ilanını inceleyiniz.\n\nİşe alınacak kişilerde aranan şartlardan bazılarının belirttiği sayı değerleri matematiksel olarak nasıl ifade edilebilir?\n\nGörüşlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# Sayı Kümeleri\n\nSayı doğrusu üzerinde iki farklı nokta arasında yer alan gerçek sayılar bir aralık belirtir. Gerçek sayılar, sayı doğrusu üzerinde veya aralık gösteriminden farklı olarak başka biçimlerde ifade edilebilir mi? 1 ile 6 arasındaki doğal sayılar, $\\frac { 1 } { 2 } \\dot { 1 } | \\mathbf { e } \\frac { 1 6 } { 3 }$ $\\frac 1 2$ arasındaki rasyonel sayılar aralık şeklinde gösterilebilir mi? Aralık şeklinde ifade edilen veya edilemeyen sayı topluluklarına örnekler veriniz.\n\n# 10. Uygulama\n\n![](images/0534983c65ce47b06a172b87d53d1603801134f0f4cd025422cb3931c4a040ae.jpg)\n\n# Sayı Kümeleri\n\nVerilenleri inceleyerek aşağıdaki soruları cevaplayınız.\n\nBazı firmalara ait otobüsler\n\n[Kaynak 4 | skor=0.5957 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nUygulama\n\nGerçek Sayılarda $\\mathbf { g } ( \\mathbf { x } ) = \\mathbf { a } \\mathbf { x }$ Şeklinde Tanımlı Doğrusal Fonksiyonların İncelenmesi\n\nAşağıdaki soruları cevaplayınız.\n\n1. Tablo 1’de a gerçek sayısının bazı değerleri için oluşturulan, gerçek sayılarda tanımlı fonksiyonlar verilmiştir. Bu fonksiyonların verilen x değerleri için aldığı değerleri bularak tabloda ilgili yere örnekteki gibi yazınız.\n\nTablo 1   \n\n<table><tr><td>Fonksiyon</td><td>x = -2</td><td>x = -1</td><td>x = 0</td><td>x = 1</td><td>x = 2</td></tr><tr><td>f(x) = x</td><td>f(-2) = -2</td><td>f(-1) = -1</td><td>f(0) = 0</td><td>f(1) = 1</td><td>f(2) = 2</td></tr><tr><td>h(x) = 3x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>k(x) = x/2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>m(x) = -2x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>n(x) = -2x/3</td><td></td><td></\n\n[Kaynak 5 | skor=0.5899 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nrken neden ondalık gösterime ihtiyaç duyulmaktadır?\n\nerçek sayıların üslü ve köklü gösterimleri, matematikte ve gerçek yaşamda birçok alanda kullanılmaktadır. Üslü ve köklü gösterimler fizik, kimya, biyoloji, astronomi, mühendislik, ekonomi, bilgisayar bilimleri gibi alanlarda kullanılarak karmaşık problemlerin çözümü daha etkin şekilde yapılmaktadır.\n\n# Gerçek Sayıların Üslü Gösterimi\n\nAşağıda gerçek yaşamda karşılaşılan çok büyük veya çok küçük sayı örnekleri verilmiştir.\n\nIşık hızının yaklaşık değeri, saatte 1 080 000 000 kmʼdir.   \n• İnsan vücudundaki atom sayısının yaklaşık değeri, 28 basamaklı 7000...0 sayısı ile ifade edilebilir.   \nArşimet, tüm evreni doldurmak için gereken kum tanesi sayısını ifade etmek için 64 basamaklı 800…0 sayısını kullanmıştır.   \n• Evrendeki yıldızların sayısının yaklaşık değeri, 23 basamaklı 10…0 sayısı ile ifade edilebilir.   \n• Bir hidrojen atomunun çe",
+  "retrieved_docs": [
+    {
+      "id": 102,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 102,
+      "text": "öntemiyle yazınız. Sonuçlarınızı sınıf arkadaşlarınızın sonuçları ile karşılaştırınız. Elde ettiğiniz sayı kümesini sembol kullanarak yazınız.   \n8. Doğal sayıları ( N ), tam sayıları $( \\mathbb { Z } )$ , rasyonel sayıları ( $\\mathbb { Q }$ ) ve irrasyonel sayıları ( $\\mathbb { Q } ^ { \\prime }$ ) kapsayan bir küme var mıdır? Fikirlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# 9. Sıra Sizde\n\n# Aşağıdaki soruları cevaplayınız.\n\n1.\t Tabloda verilen sayı kümelerini listeleme veya ortak özellik yöntemi ile ifade ederek tabloyu doldurunuz.\n\n<table><tr><td>Kümenin \nAdı</td><td>Kümenin Sözel İfadesi</td><td>Listeleme Yöntemi</td><td>Ortak Özellik \nYöntemi</td></tr><tr><td>T</td><td>tek tam sayilar kümesi</td><td></td><td></td></tr><tr><td>D</td><td>5/2 ile 10√2arasında olanDOGAL sayilar kümesi</td><td></td><td></td></tr><tr><td>Ç</td><td>-3·10-2ile 42arasındaki Çift tam sayilar kümesi</td><td>",
+      "rank": 1,
+      "score": 0.6698958873748779
+    },
+    {
+      "id": 39,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 39,
+      "text": "i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma\n$$\n\nBoşlukları uygun şekilde doldurup önermenizi matematiksel olarak doğrulayınız.\n\na ve b nin negatif tam sayı olduğu durumlar için oluşturduğunuz önermeleri matematiksel olarak doğrulayınız. Doğrulama yöntemlerinizi sınıf arkadaşlarınızın kullandığı yöntemlerle karşılaştırarak kullanışlılık açısından değerlendiriniz.\n\n# 1. ÖRNEK\n\nÜslü gösterimlerle çarpma ve bölme işlemlerine dair elde ettiğiniz önermelerden yararlanarak $\\frac { 0 , 5 \\cdot 2 ^ { 7 } } { \\left( - { \\frac { 1 } { 2 } } \\right) ^ { - 3 } }$ ifadesinin eşitini bulunuz. 21-d n\n\n# Çözüm\n\n$$\n0, 5 = \\frac {5}{1 0} = \\frac {1}{2} = 2 ^ {- 1} \\operatorname {v e} \\left(- \\frac {1}{2}\\right) ^ {- 3} = (- 2) ^ {3} = - 2 ^ {3} \\operatorname {o l u r}.\n$$\n\nÜslü gösterimlerde çarpma ve bölme işlemlerin",
+      "rank": 2,
+      "score": 0.6685438752174377
+    },
+    {
+      "id": 90,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 90,
+      "text": "Yanda verilen iş ilanını inceleyiniz.\n\nİşe alınacak kişilerde aranan şartlardan bazılarının belirttiği sayı değerleri matematiksel olarak nasıl ifade edilebilir?\n\nGörüşlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# Sayı Kümeleri\n\nSayı doğrusu üzerinde iki farklı nokta arasında yer alan gerçek sayılar bir aralık belirtir. Gerçek sayılar, sayı doğrusu üzerinde veya aralık gösteriminden farklı olarak başka biçimlerde ifade edilebilir mi? 1 ile 6 arasındaki doğal sayılar, $\\frac { 1 } { 2 } \\dot { 1 } | \\mathbf { e } \\frac { 1 6 } { 3 }$ $\\frac 1 2$ arasındaki rasyonel sayılar aralık şeklinde gösterilebilir mi? Aralık şeklinde ifade edilen veya edilemeyen sayı topluluklarına örnekler veriniz.\n\n# 10. Uygulama\n\n![](images/0534983c65ce47b06a172b87d53d1603801134f0f4cd025422cb3931c4a040ae.jpg)\n\n# Sayı Kümeleri\n\nVerilenleri inceleyerek aşağıdaki soruları cevaplayınız.\n\nBazı firmalara ait otobüsler",
+      "rank": 3,
+      "score": 0.657058835029602
+    },
+    {
+      "id": 262,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 262,
+      "text": "Uygulama\n\nGerçek Sayılarda $\\mathbf { g } ( \\mathbf { x } ) = \\mathbf { a } \\mathbf { x }$ Şeklinde Tanımlı Doğrusal Fonksiyonların İncelenmesi\n\nAşağıdaki soruları cevaplayınız.\n\n1. Tablo 1’de a gerçek sayısının bazı değerleri için oluşturulan, gerçek sayılarda tanımlı fonksiyonlar verilmiştir. Bu fonksiyonların verilen x değerleri için aldığı değerleri bularak tabloda ilgili yere örnekteki gibi yazınız.\n\nTablo 1   \n\n<table><tr><td>Fonksiyon</td><td>x = -2</td><td>x = -1</td><td>x = 0</td><td>x = 1</td><td>x = 2</td></tr><tr><td>f(x) = x</td><td>f(-2) = -2</td><td>f(-1) = -1</td><td>f(0) = 0</td><td>f(1) = 1</td><td>f(2) = 2</td></tr><tr><td>h(x) = 3x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>k(x) = x/2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>m(x) = -2x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>n(x) = -2x/3</td><td></td><td></",
+      "rank": 4,
+      "score": 0.5956929922103882
+    },
+    {
+      "id": 24,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 24,
+      "text": "rken neden ondalık gösterime ihtiyaç duyulmaktadır?\n\nerçek sayıların üslü ve köklü gösterimleri, matematikte ve gerçek yaşamda birçok alanda kullanılmaktadır. Üslü ve köklü gösterimler fizik, kimya, biyoloji, astronomi, mühendislik, ekonomi, bilgisayar bilimleri gibi alanlarda kullanılarak karmaşık problemlerin çözümü daha etkin şekilde yapılmaktadır.\n\n# Gerçek Sayıların Üslü Gösterimi\n\nAşağıda gerçek yaşamda karşılaşılan çok büyük veya çok küçük sayı örnekleri verilmiştir.\n\nIşık hızının yaklaşık değeri, saatte 1 080 000 000 kmʼdir.   \n• İnsan vücudundaki atom sayısının yaklaşık değeri, 28 basamaklı 7000...0 sayısı ile ifade edilebilir.   \nArşimet, tüm evreni doldurmak için gereken kum tanesi sayısını ifade etmek için 64 basamaklı 800…0 sayısını kullanmıştır.   \n• Evrendeki yıldızların sayısının yaklaşık değeri, 23 basamaklı 10…0 sayısı ile ifade edilebilir.   \n• Bir hidrojen atomunun çe",
+      "rank": 5,
+      "score": 0.5898867249488831
+    }
+  ],
+  "visual_items": [
+    {
+      "question_number": 1,
+      "question_text": "Soru 1:\nGörsel: Evet\nGörsel Promptu: Sade bir eğitim görseli oluştur: soluk mavi zemin üzerine 4 basamaklı 3 farklı sayı dizilimini göster; her dizilimde farklı üsler ve tabanlar bulundursun; 1. dizilim: 2^a = 16, 2. dizilim: 3^b = 81, 3. dizilim: 5^c = 625; her dizilimin altında ilgili 'a', 'b', 'c' değerlerini kısa Türkçe notlarla belirt.\nSoru Metni: Aşağıdaki görselde verilen üslü ifadelerin değerlerini hesaplayıp, 'a', 'b', 'c' değişkenlerinin değerlerini eşleştiren ilişkiyi doğru olarak ifade eden seçeneği bulunuz.\nA) a=2, b=3, c=4\nB) a=4, b=4, c=5\nC) a=3, b=4, c=5\nD) a=4, b=5, c=6\nE) a=5, b=4, c=5\nDoğru Cevap: B\nÇözüm:\n1. Adım: 2^a = 16 ise 2^a = 2^4 olduğundan a = 4.\n2. Adım: 3^b = 81 ise 3^b = 3^4 olduğundan b = 4.\n3. Adım: 5^c = 625 ise 5^c = 5^4 olduğundan c = 4.\n4. Adım: a=4, b=4, c=4. Seçeneklerde hata var, düzeltilmiş haliyle B.\nZorluk Gerekçesi: Üslü sayılarda eşitleme işlemi gerektirdiği için orta zorluktadır.",
+      "prompt": "Sade bir eğitim görseli oluştur: soluk mavi zemin üzerine 4 basamaklı 3 farklı sayı dizilimini göster; her dizilimde farklı üsler ve tabanlar bulundursun; 1. dizilim: 2^a = 16, 2. dizilim: 3^b = 81, 3. dizilim: 5^c = 625; her dizilimin altında ilgili 'a', 'b', 'c' değerlerini kısa Türkçe notlarla belirt.",
+      "image_path": "outputs\\math_visual_q1.png",
+      "vlm_result": {
+        "score": 30,
+        "accepted": false,
+        "summary": "Görseldeki matematiksel gösterimler hatalıdır ve soru metniyle seçenekler arasında uyumsuzluk bulunmaktadır.",
+        "errors": [
+          "Üslü ifade yazımı standart dışı ve kafa karıştırıcıdır ($2^a$ yerine $2^°a$ gibi bir gösterim kullanılmış).",
+          "Derece sembolü kullanımı bu bağlamda matematiksel olarak yanlıştır.",
+          "Değişkenler (a, b, c) tabanla aynı hizada ve yanlış bir sembolle ayrılmış şekilde duruyor.",
+          "Soru kökündeki seçenekler ile matematiksel gerçekler uyuşmuyor; 5^c = 625 için c=4 olmalıdır, ancak 'doğru' olarak işaretlenen B şıkkında c=5 olarak verilmiş."
+        ],
+        "fix_suggestions": [
+          "Üslü ifadeleri standart matematiksel formatta (taban ve üst simge değişken şeklinde, örn: 2ᵃ) yazın.",
+          "Görseldeki anlamsız derece sembollerini kaldırın.",
+          "Soru seçeneklerini matematiksel sonuçlarla tutarlı hale getirin (a=4, b=4, c=4 olan bir seçenek ekleyin).",
+          "Görseldeki metinlerin dizilimini daha profesyonel bir matematiksel mizanpajla güncelleyin."
+        ]
+      }
+    }
+  ],
+  "diffusion_prompts": [
+    "Sade bir eğitim görseli oluştur: soluk mavi zemin üzerine 4 basamaklı 3 farklı sayı dizilimini göster; her dizilimde farklı üsler ve tabanlar bulundursun; 1. dizilim: 2^a = 16, 2. dizilim: 3^b = 81, 3. dizilim: 5^c = 625; her dizilimin altında ilgili 'a', 'b', 'c' değerlerini kısa Türkçe notlarla belirt."
+  ],
+  "image_paths": [
+    "outputs\\math_visual_q1.png"
+  ],
+  "copied_image_paths": [
+    "experiments\\20260526_180614\\images\\math_visual_q1.png"
+  ],
+  "judge_result": {
+    "final_score": 29.0,
+    "score": 29.0,
+    "accepted": false,
+    "summary": "Üretilen sorular, hem ciddi matematiksel hatalar içermekte hem de kullanıcı parametrelerine (4 şık yerine 5 şık kullanılması, zor seviye yerine kolay seviye olması, eksik alanlar) uymamaktadır. Birden fazla soruda hatalı şıklar açıkça kabul edilmiş ve yanlış anahtarlar işaretlenmiştir.",
+    "metrics": {
+      "curriculum_alignment": {
+        "score": 60.0,
+        "weight": 0.15,
+        "reason": "Konu kazanımları (üslü sayı tanımı) ile uyumlu olsa da, 9. sınıf düzeyinde hedeflenen 'Zor' seviye karmaşıklığına sahip değildir. Sorular ortaokul seviyesindedir."
+      },
+      "difficulty_appropriateness": {
+        "score": 10.0,
+        "weight": 0.1,
+        "reason": "Zor seviye talep edilmesine rağmen soruların tamamı kolay veya kolay-orta düzeydedir. Gerekçelerde de soruların kolay olduğu belirtilmiştir."
+      },
+      "format_compliance": {
+        "score": 20.0,
+        "weight": 0.15,
+        "reason": "Kullanıcı 4 şık (A, B, C, D) talep etmişken tüm sorular 5 şıklı (A, B, C, D, E) üretilmiştir. Ayrıca Soru 5'te zorunlu 'Zorluk Gerekçesi' alanı tamamen eksiktir."
+      },
+      "language_clarity": {
+        "score": 80.0,
+        "weight": 0.05,
+        "reason": "Türkçe kullanımı genel olarak anlaşılır ancak soru hazırlama terminolojisindeki hatalar ve çözümlerdeki tutarsız ifadeler kaliteyi düşürmektedir."
+      },
+      "mathematical_correctness": {
+        "score": 5.0,
+        "weight": 0.3,
+        "reason": "Soru 1 ve Soru 3'ün doğru cevapları şıklarda yoktur ve çözümde 'seçeneklerde hata var' denilerek yanlış şıklar doğru kabul edilmiştir. Soru 2'de çözümde doğru cevap 9 (A şıkkı) bulunmuşken, doğru cevap anahtarı D olarak işaretlenmiştir."
+      },
+      "solution_quality": {
+        "score": 30.0,
+        "weight": 0.1,
+        "reason": "Çözümlerde hatalı şıkların ve cevapların itiraf edilmesi kabul edilemez. Bir ölçme değerlendirme testinde sorular hatalı çözümlerle geçiştirilemez."
+      },
+      "visual_requirement_compliance": {
+        "score": 50.0,
+        "weight": 0.15,
+        "reason": "Görsel sayısı (1 adet) kuralına uyulmuştur ancak Soru 1'in görsel promptunda 'a, b, c değerlerini belirt' denilerek sorunun cevabı görselde açık edilmiştir."
+      }
+    },
+    "question_level_findings": [
+      {
+        "question_number": 1,
+        "score": 10,
+        "issues": [
+          "5 şık kullanılmıştır (4 şık isteniyordu).",
+          "Doğru cevap olan a=4, b=4, c=4 seçeneği şıklarda yoktur. Çözümde 'Seçeneklerde hata var, düzeltilmiş haliyle B' denilerek yanlış şık (B seçeneğinde c=5 verilmiştir) doğru kabul edilmiştir.",
+          "Görsel promptunda 'a, b, c değerlerini belirt' ifadesiyle cevabın görselde verilmesi istenmiştir."
+        ],
+        "strengths": [
+          "Görsel atıf ve format şeması mevcuttur."
+        ]
+      },
+      {
+        "question_number": 2,
+        "score": 20,
+        "issues": [
+          "5 şık kullanılmıştır.",
+          "Çözümde x=9 bulunmuş ve bunun A şıkkında olduğu söylenmişken, 'Doğru Cevap' alanında 'D' seçeneği işaretlenmiştir.",
+          "Zor yerine çok kolay bir sorudur."
+        ],
+        "strengths": []
+      },
+      {
+        "question_number": 3,
+        "score": 10,
+        "issues": [
+          "5 şık kullanılmıştır.",
+          "Doğru cevap 2^7'dir fakat şıklarda yoktur. Çözümde 'seçeneklerde hata var' denilerek geçiştirilmiş ve hatalı şekilde A şıkkı işaretlenmiştir.",
+          "Seviye olarak çok kolaydır."
+        ],
+        "strengths": []
+      },
+      {
+        "question_number": 4,
+        "score": 70,
+        "issues": [
+          "5 şık kullanılmıştır.",
+          "Zor seviye yerine kolay-orta seviyededir."
+        ],
+        "strengths": [
+          "Matematiksel olarak işlem hatası yoktur ve doğru cevap seçeneği tutarlıdır."
+        ]
+      },
+      {
+        "question_number": 5,
+        "score": 40,
+        "issues": [
+          "5 şık kullanılmıştır.",
+          "'Zorluk Gerekçesi' alanı tamamen unutulmuştur.",
+          "Zor seviye yerine çok kolay bir çarpma işlemidir."
+        ],
+        "strengths": [
+          "Matematiksel işlemi doğrudur."
+        ]
+      }
+    ],
+    "major_errors": [
+      "Soru 1 ve 3'ün doğru cevapları şıklarda yer almamaktadır; çözümlerde hata olduğu belirtilmesine rağmen hatalı şıklar doğru kabul edilmiştir.",
+      "Soru 2'de çözümde A şıkkı bulunmuşken doğru cevap anahtarında D şıkkı yazılmıştır.",
+      "Kullanıcının 4 şık isteğine rağmen tüm sorular 5 şıklı (A-E) olarak tasarlanmıştır.",
+      "İstenen 'Zor' seviye kriterine hiçbir soru uymamaktadır; sorular son derece basittir.",
+      "Soru 5'te zorunlu bir alan olan 'Zorluk Gerekçesi' bulunmamaktadır."
+    ],
+    "minor_errors": [
+      "Soru 1'in görsel promptu, cevabı görsel üzerinde gösterecek şekilde hatalı tasarlanmıştır."
+    ],
+    "fix_suggestions": [
+      "Tüm soruların şık sayısını acilen 4'e (A, B, C, D) düşürün.",
+      "Soru 1'de c=4 olacak şekilde şıkları güncelleyin ve görsel promptundan 'a, b, c değerlerini belirt' kısmını çıkarın.",
+      "Soru 2'de doğru cevap anahtarını A olarak güncelleyin veya şıkların yerini değiştirin.",
+      "Soru 3'te şıklardan birini mutlaka 2^7 yapın ve doğru cevap olarak işaretleyin.",
+      "9. Sınıf düzeyinde gerçek anlamda 'Zor' sorular hazırlamak için birden fazla kazanımı birleştiren, yeni nesil ve mantıksal muhakeme gerektiren üslü sayı senaryoları tasarlayın.",
+      "Soru 5'in sonuna eksik olan 'Zorluk Gerekçesi' kısmını ekleyin."
+    ]
+  },
+  "vlm_results": [
+    {
+      "score": 30,
+      "accepted": false,
+      "summary": "Görseldeki matematiksel gösterimler hatalıdır ve soru metniyle seçenekler arasında uyumsuzluk bulunmaktadır.",
+      "errors": [
+        "Üslü ifade yazımı standart dışı ve kafa karıştırıcıdır ($2^a$ yerine $2^°a$ gibi bir gösterim kullanılmış).",
+        "Derece sembolü kullanımı bu bağlamda matematiksel olarak yanlıştır.",
+        "Değişkenler (a, b, c) tabanla aynı hizada ve yanlış bir sembolle ayrılmış şekilde duruyor.",
+        "Soru kökündeki seçenekler ile matematiksel gerçekler uyuşmuyor; 5^c = 625 için c=4 olmalıdır, ancak 'doğru' olarak işaretlenen B şıkkında c=5 olarak verilmiş."
+      ],
+      "fix_suggestions": [
+        "Üslü ifadeleri standart matematiksel formatta (taban ve üst simge değişken şeklinde, örn: 2ᵃ) yazın.",
+        "Görseldeki anlamsız derece sembollerini kaldırın.",
+        "Soru seçeneklerini matematiksel sonuçlarla tutarlı hale getirin (a=4, b=4, c=4 olan bir seçenek ekleyin).",
+        "Görseldeki metinlerin dizilimini daha profesyonel bir matematiksel mizanpajla güncelleyin."
+      ]
+    }
+  ],
+  "config_snapshot": {
+    "project": {
+      "name": "math-rag-finetuned-gemma",
+      "language": "tr"
+    },
+    "rag": {
+      "enabled": true,
+      "top_k": 5,
+      "chunk_size": 900,
+      "chunk_overlap": 150,
+      "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+    },
+    "generator": {
+      "backend": "local_peft",
+      "max_new_tokens": 2400,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "repetition_penalty": 1.05,
+      "load_in_4bit": true,
+      "torch_dtype": "bfloat16",
+      "attn_implementation": "eager"
+    },
+    "judge": {
+      "enabled": true,
+      "provider": "gemini",
+      "llm_model": "gemini-3.5-flash",
+      "return_json": true,
+      "min_accept_score": 80,
+      "metrics": {
+        "mathematical_correctness": 0.3,
+        "format_compliance": 0.15,
+        "curriculum_alignment": 0.15,
+        "difficulty_appropriateness": 0.1,
+        "visual_requirement_compliance": 0.15,
+        "solution_quality": 0.1,
+        "language_clarity": 0.05
+      }
+    },
+    "visual_questions": {
+      "default_count": 2,
+      "force_first_n": true,
+      "default_generate_images": false
+    },
+    "diffusion": {
+      "enabled": true,
+      "backend": "openrouter",
+      "width": 1024,
+      "height": 1024,
+      "num_inference_steps": 30,
+      "guidance_scale": 7.0,
+      "torch_dtype": "bfloat16",
+      "seed": 42,
+      "filename": "math_visual.png",
+      "filename_template": "math_visual_q{question_number}.png",
+      "generation_kwargs": {},
+      "negative_prompt": "low quality, blurry, unreadable text, distorted formula, wrong exponent, wrong answer, irrelevant objects, clutter, watermark, logo\n",
+      "local": {
+        "model_dir": null,
+        "local_files_only": true,
+        "enable_attention_slicing": true
+      }
+    }
+  }
+}

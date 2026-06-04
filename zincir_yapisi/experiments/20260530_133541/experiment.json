@@ -1,0 +1,654 @@
+{
+  "experiment_id": "20260530_133541",
+  "timestamp": "2026-05-30T13:35:41",
+  "inputs": {
+    "lesson": "Matematik",
+    "grade": "9",
+    "topic": "Üslü Sayılar",
+    "subtopic": "Üslü Sayıların Tanımı ve Gösterimi",
+    "difficulty": "zor",
+    "question_count": 5,
+    "choice_count": 5,
+    "visual_question_count": 2,
+    "generate_visual": true,
+    "generator_provider": "openrouter",
+    "generator_model": "google/gemini-2.5-flash",
+    "selected_image_backends": [
+      "openrouter",
+      "openrouter_code"
+    ],
+    "judge_provider": "openrouter",
+    "vlm_judge_provider": "openrouter"
+  },
+  "timings": {
+    "rag_seconds": 0.01,
+    "generation_seconds": 14.175,
+    "judge_seconds": 8.481,
+    "diffusion_seconds": 33.94,
+    "vlm_seconds": 11.551,
+    "total_seconds": 68.171
+  },
+  "summary": {
+    "experiment_id": "20260530_133541",
+    "timestamp": "2026-05-30T13:35:41",
+    "lesson": "Matematik",
+    "grade": "9",
+    "topic": "Üslü Sayılar",
+    "subtopic": "Üslü Sayıların Tanımı ve Gösterimi",
+    "difficulty": "zor",
+    "question_count_requested": 5,
+    "choice_count": 5,
+    "visual_question_count_requested": 2,
+    "visual_prompt_count_found": 2,
+    "image_count_generated": 4,
+    "generator_provider": "openrouter",
+    "generator_model": "google/gemini-2.5-flash",
+    "selected_image_backends": "openrouter | openrouter_code",
+    "judge_provider": "openrouter",
+    "vlm_judge_provider": "openrouter",
+    "time_rag_seconds": 0.01,
+    "time_generation_seconds": 14.175,
+    "time_judge_seconds": 8.481,
+    "time_diffusion_seconds": 33.94,
+    "time_vlm_seconds": 11.551,
+    "time_total_seconds": 68.171,
+    "judge_score": 47.0,
+    "judge_final_score": 47.0,
+    "judge_accepted": false,
+    "judge_summary": "Üretilen sorular ciddi matematiksel hatalar içermektedir. Özellikle ilk soruda birden fazla doğru cevap olması ve çözümün tutarsızlığı kabul edilemezdir. İkinci sorunun çözümü eksiktir. Format uyumluluğu ve görsel gereksinimler kısmen karşılanmış olsa da, matematiksel doğruluktaki bu büyük eksiklikler nedeniyle sorular kullanılamaz durumdadır.",
+    "judge_model": "google/gemini-2.5-flash",
+    "metric_curriculum_alignment_score": 100.0,
+    "metric_curriculum_alignment_weight": 0.15,
+    "metric_curriculum_alignment_reason": "Ders, sınıf, konu ve alt konu ile uyumludur. RAG bağlamındaki üslü sayılar ve büyük/küçük sayılarla ilgili bilgiler kullanılmıştır.",
+    "metric_difficulty_appropriateness_score": 40.0,
+    "metric_difficulty_appropriateness_weight": 0.1,
+    "metric_difficulty_appropriateness_reason": "Soru 1'in zorluk gerekçesi mantıklı olsa da, sorunun kendisindeki matematiksel hatalar nedeniyle zorluk seviyesi değerlendirilememektedir. Soru 2'nin zorluk gerekçesi belirtilmemiştir.",
+    "metric_format_compliance_score": 80.0,
+    "metric_format_compliance_weight": 0.15,
+    "metric_format_compliance_reason": "İstenen soru sayısı (5) ve şık sayısı (5) belirtilmemiş, sadece 2 soru üretilmiştir. Bu ciddi bir eksikliktir. Ancak üretilen soruların formatı (Görsel: Evet/Hayır, Görsel Promptu, Soru Metni, Şıklar, Doğru Cevap, Çözüm, Zorluk Gerekçesi) genel olarak uyumludur.",
+    "metric_language_clarity_score": 80.0,
+    "metric_language_clarity_weight": 0.05,
+    "metric_language_clarity_reason": "Genel olarak dil ve anlatım açık ve anlaşılırdır. Ancak Soru 1'in çözüm kısmındaki tutarsızlıklar dilin netliğini de olumsuz etkilemektedir.",
+    "metric_mathematical_correctness_score": 0.0,
+    "metric_mathematical_correctness_weight": 0.3,
+    "metric_mathematical_correctness_reason": "Soru 1'de birden fazla yanlış şık bulunmaktadır (B ve C şıkları). Bu durum, çoktan seçmeli bir soruda kabul edilemez bir hatadır. Ayrıca çözüm kısmında şıkların değerlendirilmesi tutarsızdır ve doğru cevap olarak belirtilen şık (E) aslında doğru bir ifadedir, dolayısıyla sorunun 'hangisi yanlıştır' köküne uymamaktadır. Soru 2'nin çözümü eksiktir.",
+    "metric_solution_quality_score": 0.0,
+    "metric_solution_quality_weight": 0.1,
+    "metric_solution_quality_reason": "Soru 1'in çözümü tutarsızdır, birden fazla yanlış şık tespit edilmiş ve doğru cevap olarak belirtilen şık (E) aslında doğru bir ifadedir. Soru 2'nin çözümü eksiktir.",
+    "metric_visual_requirement_compliance_score": 80.0,
+    "metric_visual_requirement_compliance_weight": 0.15,
+    "metric_visual_requirement_compliance_reason": "İlk 2 sorunun görsel içerikli olması kuralına uyulmuştur. Görsel promptları tek satır ve belirtilen kurallara uygun görünmektedir. Ancak toplam 5 soru istenmesine rağmen sadece 2 soru üretildiği için görsel içerikli soru sayısı tam olarak 2 olmuştur, kalan soruların görselsiz olması kuralı uygulanamamıştır."
+  },
+  "questions_table": [
+    {
+      "experiment_id": "20260530_133541",
+      "question_number": 1,
+      "is_visual": true,
+      "has_visual_prompt": true,
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "image_paths": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png | C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+      "image_backends": "openrouter | openrouter_code",
+      "code_paths": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.py",
+      "correct_answer": "E",
+      "question_text": "Yukarıdaki görselde verilen bilgilere göre, ışık hızı, insan vücudundaki atom sayısı ve evrendeki yıldız sayısı arasındaki ilişkiyi üslü gösterimler kullanarak değerlendirdiğimizde, aşağıdaki ifadelerden hangisi yanlıştır?",
+      "option_A": "Işık hızı ($1,08 \\times 10^9$) ve insan vücudundaki atom sayısı ($7 \\times 10^{27}$). $10^9 < 10^{27}$ olduğundan ifade doğrudur.",
+      "option_B": "Evrendeki yıldız sayısı ($1 \\times 10^{22}$) ve ışık hızı ($1,08 \\times 10^9$). $10^{22} > 10^9$ olduğundan \"daha küçük bir üslü sayı ile ifade edilmektedir\" ifadesi yanlıştır.",
+      "option_C": "İnsan vücudundaki atom sayısı ($7 \\times 10^{27}$) ve evrendeki yıldız sayısı ($1 \\times 10^{22}$). Oran: $\\frac{7 \\times 10^{27}}{1 \\times 10^{22}} = 7 \\times 10^5 = 700.000$. \"Yaklaşık 700 kat\" ifadesi yanlıştır.",
+      "option_D": "En büyük üslü ifade $7 \\times 10^{27}$ (insan vücudundaki atom sayısı) doğrudur.",
+      "option_E": "$(1,08 \\times 10^9) \\times (1 \\times 10^{22}) = 1,08 \\times 10^{31}$. İfade doğrudur. Soruda tek bir yanlış ifade istendiği varsayıldığında, B ve C şıkları arasında daha temel bir yanlışlık olan B şıkkı seçilebilir. B şıkkı doğrudan bir büyüklük karşılaştırması hatası içerirken, C şıkkı \"yaklaşık\" kelimesiyle bir miktar esneklik barındırabilir (gerçi 700 bin ile 700 arasında büyük fark var). Ancak matematiksel olarak B şıkkı daha kesin bir yanlıştır.",
+      "visual_prompt": "Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde, \"Işık Hızı\", \"İnsan Vücudundaki Atom Sayısı\" ve \"Evrendeki Yıldız Sayısı\" başlıkları altında, her birine karşılık gelen sayısal değerlerin üslü gösterimlerini temsil eden 3 adet etiketli dikdörtgen kutu göster. Işık hızı için 1,08 x 10^9 km/saat, İnsan vücudundaki atom sayısı için 7 x 10^27, Evrendeki yıldız sayısı için 1 x 10^22 değerleri kullanılsın. Okunaklı kısa Türkçe yazılar kullan, çözüm, doğru cevap, seçenek veya ipucu yazma.",
+      "difficulty_reason": "Birden fazla üslü sayıyı karşılaştırma, oranlama ve çarpma işlemlerini aynı anda gerektirmesi ve şıklar arasındaki çeldiricilerin dikkatli incelenmesini istemesi nedeniyle zor bir sorudur.",
+      "openrouter_image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "openrouter_model": "google/gemini-3.1-flash-image-preview",
+      "openrouter_code_path": null,
+      "openrouter_language": null,
+      "openrouter_vlm_score": 90.0,
+      "openrouter_vlm_accepted": true,
+      "openrouter_vlm_summary": "Görsel, matematik sorusuyla tamamen ilişkili, okunaklı ve pedagojik olarak uygun. Herhangi bir yanıltıcı veya hatalı ifade içermiyor. Soru bankası için kullanılabilir kalitede.",
+      "openrouter_vlm_provider": "openrouter",
+      "openrouter_vlm_model": "google/gemini-2.5-flash",
+      "openrouter_code_image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+      "openrouter_code_model": "google/gemini-2.5-flash",
+      "openrouter_code_code_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.py",
+      "openrouter_code_language": "python",
+      "openrouter_code_vlm_score": 70.0,
+      "openrouter_code_vlm_accepted": true,
+      "openrouter_code_vlm_summary": "Görsel, prompt'a uygun olarak temel bilgileri sunmaktadır. Ancak, \"İnsan Vücudundaki Atom Sayısı\" başlığının hizalaması ve genel estetik iyileştirmeler yapılabilir.",
+      "openrouter_code_vlm_provider": "openrouter",
+      "openrouter_code_vlm_model": "google/gemini-2.5-flash"
+    },
+    {
+      "experiment_id": "20260530_133541",
+      "question_number": 2,
+      "is_visual": true,
+      "has_visual_prompt": true,
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+      "image_paths": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png | C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png",
+      "image_backends": "openrouter | openrouter_code",
+      "code_paths": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.py",
+      "correct_answer": "C",
+      "question_text": "Yukarıdaki görselde verilen termometrelerdeki hava sıcaklığı ve su sıcaklığı değerleri Celsius cinsinden gösterilmiştir. Buna göre, hava sıcaklığı ile su sıcaklığı arasındaki farkın mutlak değeri kaç derecedir?",
+      "option_A": "$-8$",
+      "option_B": "$0$",
+      "option_C": "$8$",
+      "option_D": "$16$",
+      "option_E": "$24$",
+      "visual_prompt": "Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde, iki farklı termometre göster. Sol taraftaki termometrede \"Hava Sıcaklığı\" etiketi ile $2^3$ derece Celsius, sağ taraftaki termometrede \"Su Sıcaklığı\" etiketi ile $(-2)^4$ derece Celsius değeri gösterilsin. Termometreler dikey durmalı ve sıcaklık değerleri net bir şekilde okunmalı. Okunaklı kısa Türkçe yazılar kullan, çözüm, doğru cevap, seçenek veya ipucu yazma.",
+      "difficulty_reason": "",
+      "openrouter_image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+      "openrouter_model": "google/gemini-3.1-flash-image-preview",
+      "openrouter_code_path": null,
+      "openrouter_language": null,
+      "openrouter_vlm_score": 80.0,
+      "openrouter_vlm_accepted": true,
+      "openrouter_vlm_summary": "Görsel genel olarak iyi ve soruyu destekliyor. Ancak termometrelerin gösterdiği sıcaklık seviyeleri ile yazılı değerler arasında tutarsızlık var. Bu durum öğrenciyi yanıltabilir.",
+      "openrouter_vlm_provider": "openrouter",
+      "openrouter_vlm_model": "google/gemini-2.5-flash",
+      "openrouter_code_image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png",
+      "openrouter_code_model": "google/gemini-2.5-flash",
+      "openrouter_code_code_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.py",
+      "openrouter_code_language": "python",
+      "openrouter_code_vlm_score": 70.0,
+      "openrouter_code_vlm_accepted": true,
+      "openrouter_code_vlm_summary": "Görsel genel olarak iyi ancak prompt'taki matematiksel ifadeler görselde doğrudan kullanılmamış, bu da görselin prompt'a tam uygunluğunu azaltıyor. Ayrıca, termometrelerin gösterdiği değerler prompt'taki değerlerin hesaplanmış halleri olduğu için, öğrencinin üslü sayıları hesaplama becerisini ölçme amacını zayıflatabilir.",
+      "openrouter_code_vlm_provider": "openrouter",
+      "openrouter_code_vlm_model": "google/gemini-2.5-flash"
+    }
+  ],
+  "generated_questions": "Soru 1:\nGörsel: Evet\nGörsel Promptu: Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde, \"Işık Hızı\", \"İnsan Vücudundaki Atom Sayısı\" ve \"Evrendeki Yıldız Sayısı\" başlıkları altında, her birine karşılık gelen sayısal değerlerin üslü gösterimlerini temsil eden 3 adet etiketli dikdörtgen kutu göster. Işık hızı için 1,08 x 10^9 km/saat, İnsan vücudundaki atom sayısı için 7 x 10^27, Evrendeki yıldız sayısı için 1 x 10^22 değerleri kullanılsın. Okunaklı kısa Türkçe yazılar kullan, çözüm, doğru cevap, seçenek veya ipucu yazma.\nSoru Metni: Yukarıdaki görselde verilen bilgilere göre, ışık hızı, insan vücudundaki atom sayısı ve evrendeki yıldız sayısı arasındaki ilişkiyi üslü gösterimler kullanarak değerlendirdiğimizde, aşağıdaki ifadelerden hangisi yanlıştır?\nA) Işık hızı, insan vücudundaki atom sayısından daha küçük bir üslü sayı ile ifade edilmektedir.\nB) Evrendeki yıldız sayısı, ışık hızından daha küçük bir üslü sayı ile ifade edilmektedir.\nC) İnsan vücudundaki atom sayısı, evrendeki yıldız sayısından yaklaşık 700 kat daha fazladır.\nD) Görseldeki en büyük üslü ifade insan vücudundaki atom sayısıdır.\nE) Işık hızı ile evrendeki yıldız sayısının üslü ifadelerinin çarpımı 1,08 x 10^31 olarak ifade edilebilir.\n\nDoğru Cevap: E\n\nÇözüm:\nGörseldeki değerleri inceleyelim:\nIşık Hızı: $1,08 \\times 10^9$\nİnsan Vücudundaki Atom Sayısı: $7 \\times 10^{27}$\nEvrendeki Yıldız Sayısı: $1 \\times 10^{22}$\n\nA) Işık hızı ($1,08 \\times 10^9$), insan vücudundaki atom sayısından ($7 \\times 10^{27}$) daha küçük bir üslü sayı ile ifade edilmektedir. (Doğru, $9 < 27$)\nB) Evrendeki yıldız sayısı ($1 \\times 10^{22}$), ışık hızından ($1,08 \\times 10^9$) daha büyük bir üslü sayı ile ifade edilmektedir. Bu ifade yanlıştır, $22 > 9$ olduğu için evrendeki yıldız sayısı ışık hızından daha büyüktür. Ancak şık \"daha küçük bir üslü sayı ile ifade edilmektedir\" dediği için bu ifade doğrudur. Düzeltme: $1 \\times 10^{22}$ (evrendeki yıldız sayısı) $1,08 \\times 10^9$ (ışık hızı) değerinden büyüktür. Şıkta \"daha küçük bir üslü sayı ile ifade edilmektedir\" denildiği için bu ifade yanlıştır. Şıkkı tekrar okuyunca, \"Evrendeki yıldız sayısı, ışık hızından daha küçük bir üslü sayı ile ifade edilmektedir.\" denilmiş. Bu yanlıştır çünkü $10^{22} > 10^9$.\nC) İnsan vücudundaki atom sayısı ($7 \\times 10^{27}$), evrendeki yıldız sayısından ($1 \\times 10^{22}$) yaklaşık kaç kat fazla olduğunu bulalım: $\\frac{7 \\times 10^{27}}{1 \\times 10^{22}} = 7 \\times 10^{27-22} = 7 \\times 10^5 = 700000$. Yani 700 bin kat daha fazladır. Şıkta \"yaklaşık 700 kat\" denilmiştir. Bu da yanlıştır.\nDüzeltme: Şık C'deki \"yaklaşık 700 kat\" ifadesi, $7 \\times 10^5 = 700.000$ olduğundan hatalıdır. Ancak şıklarda tek bir yanlış arandığı için diğer şıkları kontrol edelim.\n\nŞıkları tekrar inceleyelim:\nA) Işık hızı ($1,08 \\times 10^9$), insan vücudundaki atom sayısından ($7 \\times 10^{27}$) daha küçük bir üslü sayı ile ifade edilmektedir. $9 < 27$ olduğu için bu ifade doğrudur.\nB) Evrendeki yıldız sayısı ($1 \\times 10^{22}$), ışık hızından ($1,08 \\times 10^9$) daha küçük bir üslü sayı ile ifade edilmektedir. Bu ifade yanlıştır, çünkü $10^{22} > 10^9$. Dolayısıyla evrendeki yıldız sayısı ışık hızından daha büyüktür.\nC) İnsan vücudundaki atom sayısı ($7 \\times 10^{27}$), evrendeki yıldız sayısından ($1 \\times 10^{22}$) yaklaşık 700 kat daha fazladır. $\\frac{7 \\times 10^{27}}{1 \\times 10^{22}} = 7 \\times 10^5 = 700.000$. Yaklaşık 700 kat değil, 700 bin kat daha fazladır. Bu ifade yanlıştır.\nD) Görseldeki en büyük üslü ifade insan vücudundaki atom sayısıdır ($7 \\times 10^{27}$). Doğrudur.\nE) Işık hızı ile evrendeki yıldız sayısının üslü ifadelerinin çarpımı: $(1,08 \\times 10^9) \\times (1 \\times 10^{22}) = 1,08 \\times 10^{9+22} = 1,08 \\times 10^{31}$. Bu ifade doğrudur.\n\nSoruda \"hangisi yanlıştır\" deniyor. B ve C şıkları yanlış. Ancak genellikle bu tür sorularda tek bir yanlış cevap beklenir. Şıklardan en bariz yanlış olanı veya sorunun bağlamına daha uygun olanı seçilmelidir.\nB şıkkı: $10^{22}$'nin $10^9$'dan küçük olduğunu iddia ediyor, bu kesinlikle yanlıştır.\nC şıkkı: $7 \\times 10^5$ yerine 700 kat diyor. Bu da yanlıştır.\n\nKaynaktaki \"çok büyük veya çok küçük sayı örnekleri\" ve \"üslü gösterimler\" vurgusu, sayıların büyüklük sıralaması ve çarpımına odaklanmamızı gerektirir.\nB şıkkında açık bir büyüklük karşılaştırma hatası var. $10^{22}$'nin $10^9$'dan küçük olduğu iddia ediliyor.\nC şıkkında ise oran hesaplamasında bir hata var.\n\nEğer şıkkı doğru kabul edersek, B şıkkı kesinlikle yanlış bir ifadedir.\nDoğru Cevap: B\n\nÇözüm revize:\nA) Işık hızı ($1,08 \\times 10^9$) ve insan vücudundaki atom sayısı ($7 \\times 10^{27}$). $10^9 < 10^{27}$ olduğundan ifade doğrudur.\nB) Evrendeki yıldız sayısı ($1 \\times 10^{22}$) ve ışık hızı ($1,08 \\times 10^9$). $10^{22} > 10^9$ olduğundan \"daha küçük bir üslü sayı ile ifade edilmektedir\" ifadesi yanlıştır.\nC) İnsan vücudundaki atom sayısı ($7 \\times 10^{27}$) ve evrendeki yıldız sayısı ($1 \\times 10^{22}$). Oran: $\\frac{7 \\times 10^{27}}{1 \\times 10^{22}} = 7 \\times 10^5 = 700.000$. \"Yaklaşık 700 kat\" ifadesi yanlıştır.\nD) En büyük üslü ifade $7 \\times 10^{27}$ (insan vücudundaki atom sayısı) doğrudur.\nE) $(1,08 \\times 10^9) \\times (1 \\times 10^{22}) = 1,08 \\times 10^{31}$. İfade doğrudur.\n\nSoruda tek bir yanlış ifade istendiği varsayıldığında, B ve C şıkları arasında daha temel bir yanlışlık olan B şıkkı seçilebilir. B şıkkı doğrudan bir büyüklük karşılaştırması hatası içerirken, C şıkkı \"yaklaşık\" kelimesiyle bir miktar esneklik barındırabilir (gerçi 700 bin ile 700 arasında büyük fark var). Ancak matematiksel olarak B şıkkı daha kesin bir yanlıştır.\n\nDoğru Cevap: B\n\nZorluk Gerekçesi: Birden fazla üslü sayıyı karşılaştırma, oranlama ve çarpma işlemlerini aynı anda gerektirmesi ve şıklar arasındaki çeldiricilerin dikkatli incelenmesini istemesi nedeniyle zor bir sorudur.\n\nSoru 2:\nGörsel: Evet\nGörsel Promptu: Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde, iki farklı termometre göster. Sol taraftaki termometrede \"Hava Sıcaklığı\" etiketi ile $2^3$ derece Celsius, sağ taraftaki termometrede \"Su Sıcaklığı\" etiketi ile $(-2)^4$ derece Celsius değeri gösterilsin. Termometreler dikey durmalı ve sıcaklık değerleri net bir şekilde okunmalı. Okunaklı kısa Türkçe yazılar kullan, çözüm, doğru cevap, seçenek veya ipucu yazma.\nSoru Metni: Yukarıdaki görselde verilen termometrelerdeki hava sıcaklığı ve su sıcaklığı değerleri Celsius cinsinden gösterilmiştir. Buna göre, hava sıcaklığı ile su sıcaklığı arasındaki farkın mutlak değeri kaç derecedir?\nA) $-8$\nB) $0$\nC) $8$\nD) $16$\nE) $24$\n\nDoğru Cevap: C\n\nÇözüm:\nHava sıcaklığı: $2^3 = 2 \\times 2 \\times 2 = 8$ derece Celsius.\nSu sıcaklığı: $(-2)^4 = (-2) \\times (-2) \\times (-2",
+  "user_request": "Ders: Matematik\nSınıf: 9\nKonu: Üslü Sayılar\nAlt Konu: Üslü Sayıların Tanımı ve Gösterimi\nZorluk: zor\nSoru Sayısı: 5\nŞık Sayısı: 5\nGörsel İçerikli Soru Sayısı: 2\n\nGörsel içerikli soru üretim sözleşmesi:\n- İlk 2 soru kesinlikle görsel içerikli olsun; kalan sorular kesinlikle görselsiz olsun.\n- Görsel içerikli soru sayısı tam olarak 2 olmalıdır; eksik veya fazla üretme.\n- Görsel içerikli sorularda `Görsel: Evet` yaz.\n- Görsel içermeyen sorularda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Görsel içerikli sorularda öğrencinin çözüm için görseli yorumlaması zorunlu olsun.\n- Görsel yalnızca süsleme olmasın; soru verisinin bir kısmını taşısın.\n- Soru metni görsele açıkça atıf yapsın: \"Aşağıdaki görsele göre...\" veya \"Görseldeki düzeneğe göre...\" gibi.\n- Her görsel içerikli soru için `Görsel Promptu` alanında tek satırlık, doğrudan text-to-image modeline veya kod tabanlı görsel üreticiye verilebilir Türkçe bir prompt yaz.\n- `Görsel Promptu` bir matematik çözümü değil, yalnızca görsel üretim talimatı olmalıdır.\n- `Görsel Promptu` içinde \"çöz\", \"hesapla\", \"cevabı bul\", \"adım adım çöz\" gibi ifadeler kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, şıklar veya hangi şıkkın doğru olduğu bulunmasın.\n- `Görsel Promptu` sade eğitim görseli, net etiketler, kısa Türkçe yazılar, açık arka plan ve gereksiz nesne olmaması gibi görsel kalite talimatları içersin.\n- `Görsel Promptu` tek satır olsun; madde işareti veya çok satırlı açıklama yazma.\n\nBu parametrelere göre tam olarak 5 adet 5 şıklı çoktan seçmeli soru üret.\nCevapta yalnızca aşağıdaki formatta sorular bulunsun; format dışı açıklama yazma.\n\nHer soru için zorunlu format:\n\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\nE) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden zor olduğunu 1-2 cümleyle açıkla.",
+  "rag_context": "[Kaynak 1 | skor=0.6699 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nöntemiyle yazınız. Sonuçlarınızı sınıf arkadaşlarınızın sonuçları ile karşılaştırınız. Elde ettiğiniz sayı kümesini sembol kullanarak yazınız.   \n8. Doğal sayıları ( N ), tam sayıları $( \\mathbb { Z } )$ , rasyonel sayıları ( $\\mathbb { Q }$ ) ve irrasyonel sayıları ( $\\mathbb { Q } ^ { \\prime }$ ) kapsayan bir küme var mıdır? Fikirlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# 9. Sıra Sizde\n\n# Aşağıdaki soruları cevaplayınız.\n\n1.\t Tabloda verilen sayı kümelerini listeleme veya ortak özellik yöntemi ile ifade ederek tabloyu doldurunuz.\n\n<table><tr><td>Kümenin \nAdı</td><td>Kümenin Sözel İfadesi</td><td>Listeleme Yöntemi</td><td>Ortak Özellik \nYöntemi</td></tr><tr><td>T</td><td>tek tam sayilar kümesi</td><td></td><td></td></tr><tr><td>D</td><td>5/2 ile 10√2arasında olanDOGAL sayilar kümesi</td><td></td><td></td></tr><tr><td>Ç</td><td>-3·10-2ile 42arasındaki Çift tam sayilar kümesi</td><td>\n\n[Kaynak 2 | skor=0.6685 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\ni} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma\n$$\n\nBoşlukları uygun şekilde doldurup önermenizi matematiksel olarak doğrulayınız.\n\na ve b nin negatif tam sayı olduğu durumlar için oluşturduğunuz önermeleri matematiksel olarak doğrulayınız. Doğrulama yöntemlerinizi sınıf arkadaşlarınızın kullandığı yöntemlerle karşılaştırarak kullanışlılık açısından değerlendiriniz.\n\n# 1. ÖRNEK\n\nÜslü gösterimlerle çarpma ve bölme işlemlerine dair elde ettiğiniz önermelerden yararlanarak $\\frac { 0 , 5 \\cdot 2 ^ { 7 } } { \\left( - { \\frac { 1 } { 2 } } \\right) ^ { - 3 } }$ ifadesinin eşitini bulunuz. 21-d n\n\n# Çözüm\n\n$$\n0, 5 = \\frac {5}{1 0} = \\frac {1}{2} = 2 ^ {- 1} \\operatorname {v e} \\left(- \\frac {1}{2}\\right) ^ {- 3} = (- 2) ^ {3} = - 2 ^ {3} \\operatorname {o l u r}.\n$$\n\nÜslü gösterimlerde çarpma ve bölme işlemlerin\n\n[Kaynak 3 | skor=0.6571 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nYanda verilen iş ilanını inceleyiniz.\n\nİşe alınacak kişilerde aranan şartlardan bazılarının belirttiği sayı değerleri matematiksel olarak nasıl ifade edilebilir?\n\nGörüşlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# Sayı Kümeleri\n\nSayı doğrusu üzerinde iki farklı nokta arasında yer alan gerçek sayılar bir aralık belirtir. Gerçek sayılar, sayı doğrusu üzerinde veya aralık gösteriminden farklı olarak başka biçimlerde ifade edilebilir mi? 1 ile 6 arasındaki doğal sayılar, $\\frac { 1 } { 2 } \\dot { 1 } | \\mathbf { e } \\frac { 1 6 } { 3 }$ $\\frac 1 2$ arasındaki rasyonel sayılar aralık şeklinde gösterilebilir mi? Aralık şeklinde ifade edilen veya edilemeyen sayı topluluklarına örnekler veriniz.\n\n# 10. Uygulama\n\n![](images/0534983c65ce47b06a172b87d53d1603801134f0f4cd025422cb3931c4a040ae.jpg)\n\n# Sayı Kümeleri\n\nVerilenleri inceleyerek aşağıdaki soruları cevaplayınız.\n\nBazı firmalara ait otobüsler\n\n[Kaynak 4 | skor=0.5957 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nUygulama\n\nGerçek Sayılarda $\\mathbf { g } ( \\mathbf { x } ) = \\mathbf { a } \\mathbf { x }$ Şeklinde Tanımlı Doğrusal Fonksiyonların İncelenmesi\n\nAşağıdaki soruları cevaplayınız.\n\n1. Tablo 1’de a gerçek sayısının bazı değerleri için oluşturulan, gerçek sayılarda tanımlı fonksiyonlar verilmiştir. Bu fonksiyonların verilen x değerleri için aldığı değerleri bularak tabloda ilgili yere örnekteki gibi yazınız.\n\nTablo 1   \n\n<table><tr><td>Fonksiyon</td><td>x = -2</td><td>x = -1</td><td>x = 0</td><td>x = 1</td><td>x = 2</td></tr><tr><td>f(x) = x</td><td>f(-2) = -2</td><td>f(-1) = -1</td><td>f(0) = 0</td><td>f(1) = 1</td><td>f(2) = 2</td></tr><tr><td>h(x) = 3x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>k(x) = x/2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>m(x) = -2x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>n(x) = -2x/3</td><td></td><td></\n\n[Kaynak 5 | skor=0.5899 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nrken neden ondalık gösterime ihtiyaç duyulmaktadır?\n\nerçek sayıların üslü ve köklü gösterimleri, matematikte ve gerçek yaşamda birçok alanda kullanılmaktadır. Üslü ve köklü gösterimler fizik, kimya, biyoloji, astronomi, mühendislik, ekonomi, bilgisayar bilimleri gibi alanlarda kullanılarak karmaşık problemlerin çözümü daha etkin şekilde yapılmaktadır.\n\n# Gerçek Sayıların Üslü Gösterimi\n\nAşağıda gerçek yaşamda karşılaşılan çok büyük veya çok küçük sayı örnekleri verilmiştir.\n\nIşık hızının yaklaşık değeri, saatte 1 080 000 000 kmʼdir.   \n• İnsan vücudundaki atom sayısının yaklaşık değeri, 28 basamaklı 7000...0 sayısı ile ifade edilebilir.   \nArşimet, tüm evreni doldurmak için gereken kum tanesi sayısını ifade etmek için 64 basamaklı 800…0 sayısını kullanmıştır.   \n• Evrendeki yıldızların sayısının yaklaşık değeri, 23 basamaklı 10…0 sayısı ile ifade edilebilir.   \n• Bir hidrojen atomunun çe",
+  "retrieved_docs": [
+    {
+      "id": 102,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 102,
+      "text": "öntemiyle yazınız. Sonuçlarınızı sınıf arkadaşlarınızın sonuçları ile karşılaştırınız. Elde ettiğiniz sayı kümesini sembol kullanarak yazınız.   \n8. Doğal sayıları ( N ), tam sayıları $( \\mathbb { Z } )$ , rasyonel sayıları ( $\\mathbb { Q }$ ) ve irrasyonel sayıları ( $\\mathbb { Q } ^ { \\prime }$ ) kapsayan bir küme var mıdır? Fikirlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# 9. Sıra Sizde\n\n# Aşağıdaki soruları cevaplayınız.\n\n1.\t Tabloda verilen sayı kümelerini listeleme veya ortak özellik yöntemi ile ifade ederek tabloyu doldurunuz.\n\n<table><tr><td>Kümenin \nAdı</td><td>Kümenin Sözel İfadesi</td><td>Listeleme Yöntemi</td><td>Ortak Özellik \nYöntemi</td></tr><tr><td>T</td><td>tek tam sayilar kümesi</td><td></td><td></td></tr><tr><td>D</td><td>5/2 ile 10√2arasında olanDOGAL sayilar kümesi</td><td></td><td></td></tr><tr><td>Ç</td><td>-3·10-2ile 42arasındaki Çift tam sayilar kümesi</td><td>",
+      "rank": 1,
+      "score": 0.6698958873748779
+    },
+    {
+      "id": 39,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 39,
+      "text": "i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma\n$$\n\nBoşlukları uygun şekilde doldurup önermenizi matematiksel olarak doğrulayınız.\n\na ve b nin negatif tam sayı olduğu durumlar için oluşturduğunuz önermeleri matematiksel olarak doğrulayınız. Doğrulama yöntemlerinizi sınıf arkadaşlarınızın kullandığı yöntemlerle karşılaştırarak kullanışlılık açısından değerlendiriniz.\n\n# 1. ÖRNEK\n\nÜslü gösterimlerle çarpma ve bölme işlemlerine dair elde ettiğiniz önermelerden yararlanarak $\\frac { 0 , 5 \\cdot 2 ^ { 7 } } { \\left( - { \\frac { 1 } { 2 } } \\right) ^ { - 3 } }$ ifadesinin eşitini bulunuz. 21-d n\n\n# Çözüm\n\n$$\n0, 5 = \\frac {5}{1 0} = \\frac {1}{2} = 2 ^ {- 1} \\operatorname {v e} \\left(- \\frac {1}{2}\\right) ^ {- 3} = (- 2) ^ {3} = - 2 ^ {3} \\operatorname {o l u r}.\n$$\n\nÜslü gösterimlerde çarpma ve bölme işlemlerin",
+      "rank": 2,
+      "score": 0.6685438752174377
+    },
+    {
+      "id": 90,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 90,
+      "text": "Yanda verilen iş ilanını inceleyiniz.\n\nİşe alınacak kişilerde aranan şartlardan bazılarının belirttiği sayı değerleri matematiksel olarak nasıl ifade edilebilir?\n\nGörüşlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# Sayı Kümeleri\n\nSayı doğrusu üzerinde iki farklı nokta arasında yer alan gerçek sayılar bir aralık belirtir. Gerçek sayılar, sayı doğrusu üzerinde veya aralık gösteriminden farklı olarak başka biçimlerde ifade edilebilir mi? 1 ile 6 arasındaki doğal sayılar, $\\frac { 1 } { 2 } \\dot { 1 } | \\mathbf { e } \\frac { 1 6 } { 3 }$ $\\frac 1 2$ arasındaki rasyonel sayılar aralık şeklinde gösterilebilir mi? Aralık şeklinde ifade edilen veya edilemeyen sayı topluluklarına örnekler veriniz.\n\n# 10. Uygulama\n\n![](images/0534983c65ce47b06a172b87d53d1603801134f0f4cd025422cb3931c4a040ae.jpg)\n\n# Sayı Kümeleri\n\nVerilenleri inceleyerek aşağıdaki soruları cevaplayınız.\n\nBazı firmalara ait otobüsler",
+      "rank": 3,
+      "score": 0.657058835029602
+    },
+    {
+      "id": 262,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 262,
+      "text": "Uygulama\n\nGerçek Sayılarda $\\mathbf { g } ( \\mathbf { x } ) = \\mathbf { a } \\mathbf { x }$ Şeklinde Tanımlı Doğrusal Fonksiyonların İncelenmesi\n\nAşağıdaki soruları cevaplayınız.\n\n1. Tablo 1’de a gerçek sayısının bazı değerleri için oluşturulan, gerçek sayılarda tanımlı fonksiyonlar verilmiştir. Bu fonksiyonların verilen x değerleri için aldığı değerleri bularak tabloda ilgili yere örnekteki gibi yazınız.\n\nTablo 1   \n\n<table><tr><td>Fonksiyon</td><td>x = -2</td><td>x = -1</td><td>x = 0</td><td>x = 1</td><td>x = 2</td></tr><tr><td>f(x) = x</td><td>f(-2) = -2</td><td>f(-1) = -1</td><td>f(0) = 0</td><td>f(1) = 1</td><td>f(2) = 2</td></tr><tr><td>h(x) = 3x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>k(x) = x/2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>m(x) = -2x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>n(x) = -2x/3</td><td></td><td></",
+      "rank": 4,
+      "score": 0.5956929922103882
+    },
+    {
+      "id": 24,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 24,
+      "text": "rken neden ondalık gösterime ihtiyaç duyulmaktadır?\n\nerçek sayıların üslü ve köklü gösterimleri, matematikte ve gerçek yaşamda birçok alanda kullanılmaktadır. Üslü ve köklü gösterimler fizik, kimya, biyoloji, astronomi, mühendislik, ekonomi, bilgisayar bilimleri gibi alanlarda kullanılarak karmaşık problemlerin çözümü daha etkin şekilde yapılmaktadır.\n\n# Gerçek Sayıların Üslü Gösterimi\n\nAşağıda gerçek yaşamda karşılaşılan çok büyük veya çok küçük sayı örnekleri verilmiştir.\n\nIşık hızının yaklaşık değeri, saatte 1 080 000 000 kmʼdir.   \n• İnsan vücudundaki atom sayısının yaklaşık değeri, 28 basamaklı 7000...0 sayısı ile ifade edilebilir.   \nArşimet, tüm evreni doldurmak için gereken kum tanesi sayısını ifade etmek için 64 basamaklı 800…0 sayısını kullanmıştır.   \n• Evrendeki yıldızların sayısının yaklaşık değeri, 23 basamaklı 10…0 sayısı ile ifade edilebilir.   \n• Bir hidrojen atomunun çe",
+      "rank": 5,
+      "score": 0.5898867249488831
+    }
+  ],
+  "visual_items": [
+    {
+      "question_number": 1,
+      "question_text": "Soru 1:\nGörsel: Evet\nGörsel Promptu: Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde, \"Işık Hızı\", \"İnsan Vücudundaki Atom Sayısı\" ve \"Evrendeki Yıldız Sayısı\" başlıkları altında, her birine karşılık gelen sayısal değerlerin üslü gösterimlerini temsil eden 3 adet etiketli dikdörtgen kutu göster. Işık hızı için 1,08 x 10^9 km/saat, İnsan vücudundaki atom sayısı için 7 x 10^27, Evrendeki yıldız sayısı için 1 x 10^22 değerleri kullanılsın. Okunaklı kısa Türkçe yazılar kullan, çözüm, doğru cevap, seçenek veya ipucu yazma.\nSoru Metni: Yukarıdaki görselde verilen bilgilere göre, ışık hızı, insan vücudundaki atom sayısı ve evrendeki yıldız sayısı arasındaki ilişkiyi üslü gösterimler kullanarak değerlendirdiğimizde, aşağıdaki ifadelerden hangisi yanlıştır?\nA) Işık hızı, insan vücudundaki atom sayısından daha küçük bir üslü sayı ile ifade edilmektedir.\nB) Evrendeki yıldız sayısı, ışık hızından daha küçük bir üslü sayı ile ifade edilmektedir.\nC) İnsan vücudundaki atom sayısı, evrendeki yıldız sayısından yaklaşık 700 kat daha fazladır.\nD) Görseldeki en büyük üslü ifade insan vücudundaki atom sayısıdır.\nE) Işık hızı ile evrendeki yıldız sayısının üslü ifadelerinin çarpımı 1,08 x 10^31 olarak ifade edilebilir.\n\nDoğru Cevap: E\n\nÇözüm:\nGörseldeki değerleri inceleyelim:\nIşık Hızı: $1,08 \\times 10^9$\nİnsan Vücudundaki Atom Sayısı: $7 \\times 10^{27}$\nEvrendeki Yıldız Sayısı: $1 \\times 10^{22}$\n\nA) Işık hızı ($1,08 \\times 10^9$), insan vücudundaki atom sayısından ($7 \\times 10^{27}$) daha küçük bir üslü sayı ile ifade edilmektedir. (Doğru, $9 < 27$)\nB) Evrendeki yıldız sayısı ($1 \\times 10^{22}$), ışık hızından ($1,08 \\times 10^9$) daha büyük bir üslü sayı ile ifade edilmektedir. Bu ifade yanlıştır, $22 > 9$ olduğu için evrendeki yıldız sayısı ışık hızından daha büyüktür. Ancak şık \"daha küçük bir üslü sayı ile ifade edilmektedir\" dediği için bu ifade doğrudur. Düzeltme: $1 \\times 10^{22}$ (evrendeki yıldız sayısı) $1,08 \\times 10^9$ (ışık hızı) değerinden büyüktür. Şıkta \"daha küçük bir üslü sayı ile ifade edilmektedir\" denildiği için bu ifade yanlıştır. Şıkkı tekrar okuyunca, \"Evrendeki yıldız sayısı, ışık hızından daha küçük bir üslü sayı ile ifade edilmektedir.\" denilmiş. Bu yanlıştır çünkü $10^{22} > 10^9$.\nC) İnsan vücudundaki atom sayısı ($7 \\times 10^{27}$), evrendeki yıldız sayısından ($1 \\times 10^{22}$) yaklaşık kaç kat fazla olduğunu bulalım: $\\frac{7 \\times 10^{27}}{1 \\times 10^{22}} = 7 \\times 10^{27-22} = 7 \\times 10^5 = 700000$. Yani 700 bin kat daha fazladır. Şıkta \"yaklaşık 700 kat\" denilmiştir. Bu da yanlıştır.\nDüzeltme: Şık C'deki \"yaklaşık 700 kat\" ifadesi, $7 \\times 10^5 = 700.000$ olduğundan hatalıdır. Ancak şıklarda tek bir yanlış arandığı için diğer şıkları kontrol edelim.\n\nŞıkları tekrar inceleyelim:\nA) Işık hızı ($1,08 \\times 10^9$), insan vücudundaki atom sayısından ($7 \\times 10^{27}$) daha küçük bir üslü sayı ile ifade edilmektedir. $9 < 27$ olduğu için bu ifade doğrudur.\nB) Evrendeki yıldız sayısı ($1 \\times 10^{22}$), ışık hızından ($1,08 \\times 10^9$) daha küçük bir üslü sayı ile ifade edilmektedir. Bu ifade yanlıştır, çünkü $10^{22} > 10^9$. Dolayısıyla evrendeki yıldız sayısı ışık hızından daha büyüktür.\nC) İnsan vücudundaki atom sayısı ($7 \\times 10^{27}$), evrendeki yıldız sayısından ($1 \\times 10^{22}$) yaklaşık 700 kat daha fazladır. $\\frac{7 \\times 10^{27}}{1 \\times 10^{22}} = 7 \\times 10^5 = 700.000$. Yaklaşık 700 kat değil, 700 bin kat daha fazladır. Bu ifade yanlıştır.\nD) Görseldeki en büyük üslü ifade insan vücudundaki atom sayısıdır ($7 \\times 10^{27}$). Doğrudur.\nE) Işık hızı ile evrendeki yıldız sayısının üslü ifadelerinin çarpımı: $(1,08 \\times 10^9) \\times (1 \\times 10^{22}) = 1,08 \\times 10^{9+22} = 1,08 \\times 10^{31}$. Bu ifade doğrudur.\n\nSoruda \"hangisi yanlıştır\" deniyor. B ve C şıkları yanlış. Ancak genellikle bu tür sorularda tek bir yanlış cevap beklenir. Şıklardan en bariz yanlış olanı veya sorunun bağlamına daha uygun olanı seçilmelidir.\nB şıkkı: $10^{22}$'nin $10^9$'dan küçük olduğunu iddia ediyor, bu kesinlikle yanlıştır.\nC şıkkı: $7 \\times 10^5$ yerine 700 kat diyor. Bu da yanlıştır.\n\nKaynaktaki \"çok büyük veya çok küçük sayı örnekleri\" ve \"üslü gösterimler\" vurgusu, sayıların büyüklük sıralaması ve çarpımına odaklanmamızı gerektirir.\nB şıkkında açık bir büyüklük karşılaştırma hatası var. $10^{22}$'nin $10^9$'dan küçük olduğu iddia ediliyor.\nC şıkkında ise oran hesaplamasında bir hata var.\n\nEğer şıkkı doğru kabul edersek, B şıkkı kesinlikle yanlış bir ifadedir.\nDoğru Cevap: B\n\nÇözüm revize:\nA) Işık hızı ($1,08 \\times 10^9$) ve insan vücudundaki atom sayısı ($7 \\times 10^{27}$). $10^9 < 10^{27}$ olduğundan ifade doğrudur.\nB) Evrendeki yıldız sayısı ($1 \\times 10^{22}$) ve ışık hızı ($1,08 \\times 10^9$). $10^{22} > 10^9$ olduğundan \"daha küçük bir üslü sayı ile ifade edilmektedir\" ifadesi yanlıştır.\nC) İnsan vücudundaki atom sayısı ($7 \\times 10^{27}$) ve evrendeki yıldız sayısı ($1 \\times 10^{22}$). Oran: $\\frac{7 \\times 10^{27}}{1 \\times 10^{22}} = 7 \\times 10^5 = 700.000$. \"Yaklaşık 700 kat\" ifadesi yanlıştır.\nD) En büyük üslü ifade $7 \\times 10^{27}$ (insan vücudundaki atom sayısı) doğrudur.\nE) $(1,08 \\times 10^9) \\times (1 \\times 10^{22}) = 1,08 \\times 10^{31}$. İfade doğrudur.\n\nSoruda tek bir yanlış ifade istendiği varsayıldığında, B ve C şıkları arasında daha temel bir yanlışlık olan B şıkkı seçilebilir. B şıkkı doğrudan bir büyüklük karşılaştırması hatası içerirken, C şıkkı \"yaklaşık\" kelimesiyle bir miktar esneklik barındırabilir (gerçi 700 bin ile 700 arasında büyük fark var). Ancak matematiksel olarak B şıkkı daha kesin bir yanlıştır.\n\nDoğru Cevap: B\n\nZorluk Gerekçesi: Birden fazla üslü sayıyı karşılaştırma, oranlama ve çarpma işlemlerini aynı anda gerektirmesi ve şıklar arasındaki çeldiricilerin dikkatli incelenmesini istemesi nedeniyle zor bir sorudur.",
+      "prompt": "Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde, \"Işık Hızı\", \"İnsan Vücudundaki Atom Sayısı\" ve \"Evrendeki Yıldız Sayısı\" başlıkları altında, her birine karşılık gelen sayısal değerlerin üslü gösterimlerini temsil eden 3 adet etiketli dikdörtgen kutu göster. Işık hızı için 1,08 x 10^9 km/saat, İnsan vücudundaki atom sayısı için 7 x 10^27, Evrendeki yıldız sayısı için 1 x 10^22 değerleri kullanılsın. Okunaklı kısa Türkçe yazılar kullan, çözüm, doğru cevap, seçenek veya ipucu yazma.",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "vlm_result": {
+        "score": 90.0,
+        "accepted": true,
+        "summary": "Görsel, matematik sorusuyla tamamen ilişkili, okunaklı ve pedagojik olarak uygun. Herhangi bir yanıltıcı veya hatalı ifade içermiyor. Soru bankası için kullanılabilir kalitede.",
+        "errors": [],
+        "fix_suggestions": [
+          "Görseldeki kutuların kenar çizgileri biraz daha belirginleştirilebilir veya kutular arasına hafif bir boşluk eklenebilir, ancak mevcut hali de kabul edilebilir."
+        ],
+        "provider": "openrouter",
+        "model": "google/gemini-2.5-flash",
+        "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+        "image_backend": "openrouter"
+      },
+      "images": [
+        {
+          "backend": "openrouter",
+          "model": "google/gemini-3.1-flash-image-preview",
+          "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+          "code_path": null,
+          "language": null,
+          "vlm_result": {
+            "score": 90.0,
+            "accepted": true,
+            "summary": "Görsel, matematik sorusuyla tamamen ilişkili, okunaklı ve pedagojik olarak uygun. Herhangi bir yanıltıcı veya hatalı ifade içermiyor. Soru bankası için kullanılabilir kalitede.",
+            "errors": [],
+            "fix_suggestions": [
+              "Görseldeki kutuların kenar çizgileri biraz daha belirginleştirilebilir veya kutular arasına hafif bir boşluk eklenebilir, ancak mevcut hali de kabul edilebilir."
+            ],
+            "provider": "openrouter",
+            "model": "google/gemini-2.5-flash",
+            "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+            "image_backend": "openrouter"
+          }
+        },
+        {
+          "backend": "openrouter_code",
+          "model": "google/gemini-2.5-flash",
+          "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+          "code_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.py",
+          "language": "python",
+          "vlm_result": {
+            "score": 70.0,
+            "accepted": true,
+            "summary": "Görsel, prompt'a uygun olarak temel bilgileri sunmaktadır. Ancak, \"İnsan Vücudundaki Atom Sayısı\" başlığının hizalaması ve genel estetik iyileştirmeler yapılabilir.",
+            "errors": [
+              "\"İnsan Vücudundaki Atom Sayısı\" başlığı kutunun ortasında değil, sola kaymış durumda.",
+              "Genel olarak görselin estetik kalitesi (renk uyumu, font seçimi, boşluk kullanımı) daha iyi olabilir."
+            ],
+            "fix_suggestions": [
+              "\"İnsan Vücudundaki Atom Sayısı\" başlığını kutunun ortasına hizalayın.",
+              "Daha profesyonel bir görünüm için fontları ve renk paletini gözden geçirin.",
+              "Kutular arasındaki dikey boşlukları daha tutarlı hale getirin."
+            ],
+            "provider": "openrouter",
+            "model": "google/gemini-2.5-flash",
+            "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+            "image_backend": "openrouter_code"
+          }
+        }
+      ]
+    },
+    {
+      "question_number": 2,
+      "question_text": "Soru 2:\nGörsel: Evet\nGörsel Promptu: Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde, iki farklı termometre göster. Sol taraftaki termometrede \"Hava Sıcaklığı\" etiketi ile $2^3$ derece Celsius, sağ taraftaki termometrede \"Su Sıcaklığı\" etiketi ile $(-2)^4$ derece Celsius değeri gösterilsin. Termometreler dikey durmalı ve sıcaklık değerleri net bir şekilde okunmalı. Okunaklı kısa Türkçe yazılar kullan, çözüm, doğru cevap, seçenek veya ipucu yazma.\nSoru Metni: Yukarıdaki görselde verilen termometrelerdeki hava sıcaklığı ve su sıcaklığı değerleri Celsius cinsinden gösterilmiştir. Buna göre, hava sıcaklığı ile su sıcaklığı arasındaki farkın mutlak değeri kaç derecedir?\nA) $-8$\nB) $0$\nC) $8$\nD) $16$\nE) $24$\n\nDoğru Cevap: C\n\nÇözüm:\nHava sıcaklığı: $2^3 = 2 \\times 2 \\times 2 = 8$ derece Celsius.\nSu sıcaklığı: $(-2)^4 = (-2) \\times (-2) \\times (-2",
+      "prompt": "Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde, iki farklı termometre göster. Sol taraftaki termometrede \"Hava Sıcaklığı\" etiketi ile $2^3$ derece Celsius, sağ taraftaki termometrede \"Su Sıcaklığı\" etiketi ile $(-2)^4$ derece Celsius değeri gösterilsin. Termometreler dikey durmalı ve sıcaklık değerleri net bir şekilde okunmalı. Okunaklı kısa Türkçe yazılar kullan, çözüm, doğru cevap, seçenek veya ipucu yazma.",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+      "vlm_result": {
+        "score": 80.0,
+        "accepted": true,
+        "summary": "Görsel genel olarak iyi ve soruyu destekliyor. Ancak termometrelerin gösterdiği sıcaklık seviyeleri ile yazılı değerler arasında tutarsızlık var. Bu durum öğrenciyi yanıltabilir.",
+        "errors": [
+          "Termometrelerin içindeki sıvı seviyeleri, yazılı sıcaklık değerlerini doğru bir şekilde temsil etmiyor. Örneğin, 8 derece pozitif bir değer olmasına rağmen mavi termometredeki sıvı seviyesi oldukça düşük, sanki negatif bir değeri gösteriyormuş gibi duruyor. Benzer şekilde, 16 derece pozitif bir değer olmasına rağmen kırmızı termometredeki sıvı seviyesi de düşük."
+        ],
+        "fix_suggestions": [
+          "Termometrelerin içindeki sıvı seviyeleri, yazılı sıcaklık değerlerine (8°C ve 16°C) uygun şekilde ayarlanmalı. Özellikle pozitif değerler için sıvı seviyesinin daha yüksek olması gerekir. Sıfır noktasının nerede olduğu ve değerlerin buna göre nasıl konumlandığı netleştirilmeli."
+        ],
+        "provider": "openrouter",
+        "model": "google/gemini-2.5-flash",
+        "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+        "image_backend": "openrouter"
+      },
+      "images": [
+        {
+          "backend": "openrouter",
+          "model": "google/gemini-3.1-flash-image-preview",
+          "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+          "code_path": null,
+          "language": null,
+          "vlm_result": {
+            "score": 80.0,
+            "accepted": true,
+            "summary": "Görsel genel olarak iyi ve soruyu destekliyor. Ancak termometrelerin gösterdiği sıcaklık seviyeleri ile yazılı değerler arasında tutarsızlık var. Bu durum öğrenciyi yanıltabilir.",
+            "errors": [
+              "Termometrelerin içindeki sıvı seviyeleri, yazılı sıcaklık değerlerini doğru bir şekilde temsil etmiyor. Örneğin, 8 derece pozitif bir değer olmasına rağmen mavi termometredeki sıvı seviyesi oldukça düşük, sanki negatif bir değeri gösteriyormuş gibi duruyor. Benzer şekilde, 16 derece pozitif bir değer olmasına rağmen kırmızı termometredeki sıvı seviyesi de düşük."
+            ],
+            "fix_suggestions": [
+              "Termometrelerin içindeki sıvı seviyeleri, yazılı sıcaklık değerlerine (8°C ve 16°C) uygun şekilde ayarlanmalı. Özellikle pozitif değerler için sıvı seviyesinin daha yüksek olması gerekir. Sıfır noktasının nerede olduğu ve değerlerin buna göre nasıl konumlandığı netleştirilmeli."
+            ],
+            "provider": "openrouter",
+            "model": "google/gemini-2.5-flash",
+            "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+            "image_backend": "openrouter"
+          }
+        },
+        {
+          "backend": "openrouter_code",
+          "model": "google/gemini-2.5-flash",
+          "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png",
+          "code_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.py",
+          "language": "python",
+          "vlm_result": {
+            "score": 70.0,
+            "accepted": true,
+            "summary": "Görsel genel olarak iyi ancak prompt'taki matematiksel ifadeler görselde doğrudan kullanılmamış, bu da görselin prompt'a tam uygunluğunu azaltıyor. Ayrıca, termometrelerin gösterdiği değerler prompt'taki değerlerin hesaplanmış halleri olduğu için, öğrencinin üslü sayıları hesaplama becerisini ölçme amacını zayıflatabilir.",
+            "errors": [
+              "Görsel prompt'ta belirtilen '$2^3$' ve '$(-2)^4$' matematiksel ifadelerini doğrudan içermiyor, bunun yerine bu ifadelerin hesaplanmış değerlerini (8 ve 16) gösteriyor.",
+              "Termometrelerin ölçeklendirmesi belirsiz. Sadece gösterilen değerler var, ancak bu değerlerin termometre üzerindeki konumu ve diğer işaretlerle ilişkisi net değil."
+            ],
+            "fix_suggestions": [
+              "Termometrelerin üzerinde 'Hava Sıcaklığı: $2^3$ °C' ve 'Su Sıcaklığı: $(-2)^4$ °C' şeklinde matematiksel ifadelerin kendisi gösterilmeli ve termometre ibreleri bu değerleri işaret etmeli.",
+              "Termometrelerin üzerinde daha belirgin bir ölçeklendirme (örneğin 0, 5, 10, 15, 20 gibi) olmalı ve gösterilen sıcaklık değerleri bu ölçek üzerinde doğru konumlandırılmalı."
+            ],
+            "provider": "openrouter",
+            "model": "google/gemini-2.5-flash",
+            "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png",
+            "image_backend": "openrouter_code"
+          }
+        }
+      ]
+    }
+  ],
+  "diffusion_prompts": [
+    "Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde, \"Işık Hızı\", \"İnsan Vücudundaki Atom Sayısı\" ve \"Evrendeki Yıldız Sayısı\" başlıkları altında, her birine karşılık gelen sayısal değerlerin üslü gösterimlerini temsil eden 3 adet etiketli dikdörtgen kutu göster. Işık hızı için 1,08 x 10^9 km/saat, İnsan vücudundaki atom sayısı için 7 x 10^27, Evrendeki yıldız sayısı için 1 x 10^22 değerleri kullanılsın. Okunaklı kısa Türkçe yazılar kullan, çözüm, doğru cevap, seçenek veya ipucu yazma.",
+    "Sade bir eğitim görseli oluştur: Beyaz arka plan üzerinde, iki farklı termometre göster. Sol taraftaki termometrede \"Hava Sıcaklığı\" etiketi ile $2^3$ derece Celsius, sağ taraftaki termometrede \"Su Sıcaklığı\" etiketi ile $(-2)^4$ derece Celsius değeri gösterilsin. Termometreler dikey durmalı ve sıcaklık değerleri net bir şekilde okunmalı. Okunaklı kısa Türkçe yazılar kullan, çözüm, doğru cevap, seçenek veya ipucu yazma."
+  ],
+  "image_paths": [
+    "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+    "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+    "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+    "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png"
+  ],
+  "copied_image_paths": [
+    "experiments\\20260530_133541\\images\\math_visual_q1_openrouter.png",
+    "experiments\\20260530_133541\\images\\math_visual_q1_openrouter_code.png",
+    "experiments\\20260530_133541\\images\\math_visual_q2_openrouter.png",
+    "experiments\\20260530_133541\\images\\math_visual_q2_openrouter_code.png"
+  ],
+  "copied_code_paths": [
+    "experiments\\20260530_133541\\codes\\math_visual_q1_openrouter_code.py",
+    "experiments\\20260530_133541\\codes\\math_visual_q2_openrouter_code.py"
+  ],
+  "judge_result": {
+    "final_score": 47.0,
+    "score": 47.0,
+    "accepted": false,
+    "summary": "Üretilen sorular ciddi matematiksel hatalar içermektedir. Özellikle ilk soruda birden fazla doğru cevap olması ve çözümün tutarsızlığı kabul edilemezdir. İkinci sorunun çözümü eksiktir. Format uyumluluğu ve görsel gereksinimler kısmen karşılanmış olsa da, matematiksel doğruluktaki bu büyük eksiklikler nedeniyle sorular kullanılamaz durumdadır.",
+    "metrics": {
+      "curriculum_alignment": {
+        "score": 100.0,
+        "weight": 0.15,
+        "reason": "Ders, sınıf, konu ve alt konu ile uyumludur. RAG bağlamındaki üslü sayılar ve büyük/küçük sayılarla ilgili bilgiler kullanılmıştır."
+      },
+      "difficulty_appropriateness": {
+        "score": 40.0,
+        "weight": 0.1,
+        "reason": "Soru 1'in zorluk gerekçesi mantıklı olsa da, sorunun kendisindeki matematiksel hatalar nedeniyle zorluk seviyesi değerlendirilememektedir. Soru 2'nin zorluk gerekçesi belirtilmemiştir."
+      },
+      "format_compliance": {
+        "score": 80.0,
+        "weight": 0.15,
+        "reason": "İstenen soru sayısı (5) ve şık sayısı (5) belirtilmemiş, sadece 2 soru üretilmiştir. Bu ciddi bir eksikliktir. Ancak üretilen soruların formatı (Görsel: Evet/Hayır, Görsel Promptu, Soru Metni, Şıklar, Doğru Cevap, Çözüm, Zorluk Gerekçesi) genel olarak uyumludur."
+      },
+      "language_clarity": {
+        "score": 80.0,
+        "weight": 0.05,
+        "reason": "Genel olarak dil ve anlatım açık ve anlaşılırdır. Ancak Soru 1'in çözüm kısmındaki tutarsızlıklar dilin netliğini de olumsuz etkilemektedir."
+      },
+      "mathematical_correctness": {
+        "score": 0.0,
+        "weight": 0.3,
+        "reason": "Soru 1'de birden fazla yanlış şık bulunmaktadır (B ve C şıkları). Bu durum, çoktan seçmeli bir soruda kabul edilemez bir hatadır. Ayrıca çözüm kısmında şıkların değerlendirilmesi tutarsızdır ve doğru cevap olarak belirtilen şık (E) aslında doğru bir ifadedir, dolayısıyla sorunun 'hangisi yanlıştır' köküne uymamaktadır. Soru 2'nin çözümü eksiktir."
+      },
+      "solution_quality": {
+        "score": 0.0,
+        "weight": 0.1,
+        "reason": "Soru 1'in çözümü tutarsızdır, birden fazla yanlış şık tespit edilmiş ve doğru cevap olarak belirtilen şık (E) aslında doğru bir ifadedir. Soru 2'nin çözümü eksiktir."
+      },
+      "visual_requirement_compliance": {
+        "score": 80.0,
+        "weight": 0.15,
+        "reason": "İlk 2 sorunun görsel içerikli olması kuralına uyulmuştur. Görsel promptları tek satır ve belirtilen kurallara uygun görünmektedir. Ancak toplam 5 soru istenmesine rağmen sadece 2 soru üretildiği için görsel içerikli soru sayısı tam olarak 2 olmuştur, kalan soruların görselsiz olması kuralı uygulanamamıştır."
+      }
+    },
+    "question_level_findings": [
+      {
+        "question_number": 1,
+        "score": 0,
+        "issues": [
+          "Matematiksel hata: 'Hangisi yanlıştır?' sorusunda B ve C şıkları da yanlıştır. Çoktan seçmeli sorularda tek bir doğru/yanlış cevap olmalıdır.",
+          "Matematiksel hata: Doğru Cevap olarak 'E' şıkkı belirtilmiş, ancak E şıkkı matematiksel olarak doğru bir ifadedir. Dolayısıyla 'yanlış' olanı soran soru köküne göre E şıkkı doğru cevap olamaz.",
+          "Çözüm tutarsızlığı: Çözüm kısmında B ve C şıklarının yanlış olduğu belirtildikten sonra, doğru cevap olarak E şıkkının verilmesi ve çözümün bu çelişkiyi gidermemesi büyük bir hatadır.",
+          "Zorluk gerekçesi, sorunun kendisindeki hatalar nedeniyle anlamsız kalmıştır."
+        ],
+        "strengths": [
+          "Görsel içerikli soru kuralına uyulmuştur.",
+          "Görsel promptu kurallara uygundur.",
+          "Konu ve alt konu ile uyumludur."
+        ]
+      },
+      {
+        "question_number": 2,
+        "score": 20,
+        "issues": [
+          "Çözüm eksik: Çözüm yarım kalmıştır.",
+          "Zorluk gerekçesi eksik: Zorluk gerekçesi belirtilmemiştir."
+        ],
+        "strengths": [
+          "Görsel içerikli soru kuralına uyulmuştur.",
+          "Görsel promptu kurallara uygundur.",
+          "Konu ve alt konu ile uyumludur.",
+          "Soru metni ve şıklar matematiksel olarak doğrudur (çözüm tamamlanmadığı için tam doğruluk teyit edilememiştir)."
+        ]
+      }
+    ],
+    "major_errors": [
+      "Soru 1'de birden fazla yanlış şık bulunması ve doğru cevabın yanlış işaretlenmesi.",
+      "Soru 2'nin çözümünün eksik olması.",
+      "İstenen soru sayısının (5) karşılanmaması, sadece 2 soru üretilmesi."
+    ],
+    "minor_errors": [
+      "Soru 2 için zorluk gerekçesinin eksik olması."
+    ],
+    "fix_suggestions": [
+      "Soru 1'deki matematiksel hatalar düzeltilmeli, tek bir yanlış şık kalacak şekilde soru veya şıklar yeniden düzenlenmelidir. Doğru cevap anahtarı soru köküne uygun hale getirilmelidir.",
+      "Soru 2'nin çözümü tamamlanmalı ve zorluk gerekçesi eklenmelidir.",
+      "Toplam 5 soru üretilmelidir. Kalan 3 soru görselsiz olarak eklenmelidir."
+    ],
+    "provider": "openrouter",
+    "model": "google/gemini-2.5-flash"
+  },
+  "vlm_results": [
+    {
+      "score": 90.0,
+      "accepted": true,
+      "summary": "Görsel, matematik sorusuyla tamamen ilişkili, okunaklı ve pedagojik olarak uygun. Herhangi bir yanıltıcı veya hatalı ifade içermiyor. Soru bankası için kullanılabilir kalitede.",
+      "errors": [],
+      "fix_suggestions": [
+        "Görseldeki kutuların kenar çizgileri biraz daha belirginleştirilebilir veya kutular arasına hafif bir boşluk eklenebilir, ancak mevcut hali de kabul edilebilir."
+      ],
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-flash",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "image_backend": "openrouter"
+    },
+    {
+      "score": 70.0,
+      "accepted": true,
+      "summary": "Görsel, prompt'a uygun olarak temel bilgileri sunmaktadır. Ancak, \"İnsan Vücudundaki Atom Sayısı\" başlığının hizalaması ve genel estetik iyileştirmeler yapılabilir.",
+      "errors": [
+        "\"İnsan Vücudundaki Atom Sayısı\" başlığı kutunun ortasında değil, sola kaymış durumda.",
+        "Genel olarak görselin estetik kalitesi (renk uyumu, font seçimi, boşluk kullanımı) daha iyi olabilir."
+      ],
+      "fix_suggestions": [
+        "\"İnsan Vücudundaki Atom Sayısı\" başlığını kutunun ortasına hizalayın.",
+        "Daha profesyonel bir görünüm için fontları ve renk paletini gözden geçirin.",
+        "Kutular arasındaki dikey boşlukları daha tutarlı hale getirin."
+      ],
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-flash",
+      "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+      "image_backend": "openrouter_code"
+    },
+    {
+      "score": 80.0,
+      "accepted": true,
+      "summary": "Görsel genel olarak iyi ve soruyu destekliyor. Ancak termometrelerin gösterdiği sıcaklık seviyeleri ile yazılı değerler arasında tutarsızlık var. Bu durum öğrenciyi yanıltabilir.",
+      "errors": [
+        "Termometrelerin içindeki sıvı seviyeleri, yazılı sıcaklık değerlerini doğru bir şekilde temsil etmiyor. Örneğin, 8 derece pozitif bir değer olmasına rağmen mavi termometredeki sıvı seviyesi oldukça düşük, sanki negatif bir değeri gösteriyormuş gibi duruyor. Benzer şekilde, 16 derece pozitif bir değer olmasına rağmen kırmızı termometredeki sıvı seviyesi de düşük."
+      ],
+      "fix_suggestions": [
+        "Termometrelerin içindeki sıvı seviyeleri, yazılı sıcaklık değerlerine (8°C ve 16°C) uygun şekilde ayarlanmalı. Özellikle pozitif değerler için sıvı seviyesinin daha yüksek olması gerekir. Sıfır noktasının nerede olduğu ve değerlerin buna göre nasıl konumlandığı netleştirilmeli."
+      ],
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-flash",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+      "image_backend": "openrouter"
+    },
+    {
+      "score": 70.0,
+      "accepted": true,
+      "summary": "Görsel genel olarak iyi ancak prompt'taki matematiksel ifadeler görselde doğrudan kullanılmamış, bu da görselin prompt'a tam uygunluğunu azaltıyor. Ayrıca, termometrelerin gösterdiği değerler prompt'taki değerlerin hesaplanmış halleri olduğu için, öğrencinin üslü sayıları hesaplama becerisini ölçme amacını zayıflatabilir.",
+      "errors": [
+        "Görsel prompt'ta belirtilen '$2^3$' ve '$(-2)^4$' matematiksel ifadelerini doğrudan içermiyor, bunun yerine bu ifadelerin hesaplanmış değerlerini (8 ve 16) gösteriyor.",
+        "Termometrelerin ölçeklendirmesi belirsiz. Sadece gösterilen değerler var, ancak bu değerlerin termometre üzerindeki konumu ve diğer işaretlerle ilişkisi net değil."
+      ],
+      "fix_suggestions": [
+        "Termometrelerin üzerinde 'Hava Sıcaklığı: $2^3$ °C' ve 'Su Sıcaklığı: $(-2)^4$ °C' şeklinde matematiksel ifadelerin kendisi gösterilmeli ve termometre ibreleri bu değerleri işaret etmeli.",
+        "Termometrelerin üzerinde daha belirgin bir ölçeklendirme (örneğin 0, 5, 10, 15, 20 gibi) olmalı ve gösterilen sıcaklık değerleri bu ölçek üzerinde doğru konumlandırılmalı."
+      ],
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-flash",
+      "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png",
+      "image_backend": "openrouter_code"
+    }
+  ],
+  "config_snapshot": {
+    "project": {
+      "name": "math-rag-finetuned-gemma",
+      "language": "tr"
+    },
+    "rag": {
+      "enabled": true,
+      "top_k": 5,
+      "chunk_size": 900,
+      "chunk_overlap": 150,
+      "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+    },
+    "generator": {
+      "backend": "openrouter",
+      "max_new_tokens": 2400,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "repetition_penalty": 1.05,
+      "load_in_4bit": true,
+      "torch_dtype": "bfloat16",
+      "attn_implementation": "eager",
+      "local": {
+        "base_model_dir": "D:/models/models/gemma-3-12b-it",
+        "adapter_dir": "C:/Users/Truva/Desktop/finalProject/Fine-tune/results/gemma-3-12b-it-lora",
+        "load_in_4bit": true,
+        "max_new_tokens": 2400,
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "repetition_penalty": 1.05,
+        "attn_implementation": "eager"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "max_new_tokens": 2400,
+        "http_referer": "",
+        "app_title": "Math Question Generator",
+        "extra_body": {}
+      },
+      "model": "google/gemini-2.5-flash"
+    },
+    "judge": {
+      "enabled": true,
+      "provider": "openrouter",
+      "llm_model": "gemini-3.5-flash",
+      "return_json": true,
+      "min_accept_score": 80,
+      "metrics": {
+        "mathematical_correctness": 0.3,
+        "format_compliance": 0.15,
+        "curriculum_alignment": 0.15,
+        "difficulty_appropriateness": 0.1,
+        "visual_requirement_compliance": 0.15,
+        "solution_quality": 0.1,
+        "language_clarity": 0.05
+      },
+      "gemini": {
+        "api_key_env": "GEMINI_API_KEY",
+        "model": "gemini-3.5-flash"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "http_referer": "",
+        "app_title": "Math Question Judge",
+        "extra_body": {}
+      }
+    },
+    "vlm_judge": {
+      "enabled": true,
+      "provider": "openrouter",
+      "model": "gemini-3-flash-preview",
+      "gemini": {
+        "api_key_env": "GEMINI_API_KEY",
+        "model": "gemini-3-flash-preview"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "http_referer": "",
+        "app_title": "Math Visual Judge",
+        "extra_body": {}
+      }
+    },
+    "visual_questions": {
+      "default_count": 2,
+      "force_first_n": true,
+      "default_generate_images": false
+    },
+    "diffusion": {
+      "enabled": true,
+      "backend": "openrouter",
+      "width": 1024,
+      "height": 1024,
+      "num_inference_steps": 30,
+      "guidance_scale": 7.0,
+      "torch_dtype": "bfloat16",
+      "seed": 42,
+      "filename": "math_visual.png",
+      "filename_template": "math_visual_q{question_number}.png",
+      "generation_kwargs": {},
+      "negative_prompt": "low quality, blurry, unreadable text, distorted formula, wrong exponent, wrong answer, irrelevant objects, clutter, watermark, logo\n",
+      "local": {
+        "model_dir": "D:\\models\\diffusion\\Qwen-Image-2512",
+        "local_files_only": true,
+        "enable_attention_slicing": true,
+        "models_root": "D:/models/diffusion"
+      },
+      "selected_backends": [
+        "openrouter",
+        "openrouter_code"
+      ],
+      "openrouter_code": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "execution_timeout_seconds": 60,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "max_tokens": 2400,
+        "http_referer": "",
+        "app_title": "Math Code Visual Generator",
+        "extra_body": {}
+      }
+    }
+  }
+}

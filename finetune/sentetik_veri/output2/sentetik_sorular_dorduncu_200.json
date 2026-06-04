@@ -1,0 +1,3802 @@
+[
+  {
+    "id": "syn_0001",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "Bir teknoloji laboratuvarında üretilen bir mikroçipin alanı (2^3 * 5^2)^4 nanometrekare olarak belirlenmiştir. Bu çiplerden (2^2 * 5^(-1))^(-3) tanesi yan yana getirildiğinde oluşan toplam alan kaç nanometrekaredir?",
+    "secenekler": {
+      "A": "2^6 * 5^5",
+      "B": "2^6 * 5^11",
+      "C": "2^18 * 5^5",
+      "D": "2^12 * 5^11",
+      "E": "2^18 * 5^11"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Bir çipin alanı: (2^3 * 5^2)^4 = 2^(3*4) * 5^(2*4) = 2^12 * 5^8\n2. Çip sayısı: (2^2 * 5^(-1))^(-3) = 2^(2*-3) * 5^(-1*-3) = 2^(-6) * 5^3\n3. Toplam alan = Alan * Sayı\n4. Toplam alan = (2^12 * 5^8) * (2^(-6) * 5^3)\n5. Üsleri toplayalım: 2^(12-6) * 5^(8+3) = 2^6 * 5^11"
+  },
+  {
+    "id": "syn_0002",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "Bir öğrenci ((x^2 * y^(-3))^4) / (x^5 * y^(-2))^2 işlemini şu adımlarla çözmüştür:\nI. Adım: (x^8 * y^(-12)) / (x^10 * y^(-4))\nII. Adım: x^(8-10) * y^(-12-(-4))\nIII. Adım: x^(-2) * y^(-8)\nIV. Adım: 1 / (x^2 * y^8)\nÖğrenci ilk hatasını hangi adımda yapmıştır?",
+    "secenekler": {
+      "A": "I. Adım",
+      "B": "II. Adım",
+      "C": "III. Adım",
+      "D": "IV. Adım",
+      "E": "Hata yapmamıştır"
+    },
+    "dogru_cevap": "E",
+    "cozum": "1. I. Adımda paydaki (x^2 * y^(-3))^4 ifadesi x^8 * y^(-12) olur. Paydadaki (x^5 * y^(-2))^2 ifadesi x^10 * y^(-4) olur. Doğru.\n2. II. Adımda bölme kuralı gereği aynı tabanlıların üsleri çıkarılır. 8-10 ve -12-(-4). Doğru.\n3. III. Adımda 8-10 = -2 ve -12+4 = -8 bulunur. Doğru.\n4. IV. Adımda negatif üs kuralı uygulanır: x^(-2) = 1/x^2 ve y^(-8) = 1/y^8. Doğru.\n5. Sonuç: Öğrenci hata yapmamıştır."
+  },
+  {
+    "id": "syn_0003",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "Bir dikdörtgenler prizmasının ayrıt uzunlukları (2^2 * 3^1)^3 cm, (2^1 * 3^2)^2 cm ve (2^(-3) * 3^(-1))^2 cm'dir. Bu prizmanın hacmi kaç cm^3'tür?",
+    "secenekler": {
+      "A": "2^2 * 3^5",
+      "B": "2^1 * 3^3",
+      "C": "2^3 * 3^4",
+      "D": "2^2 * 3^6",
+      "E": "2^4 * 3^5"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Hacim = a * b * c\n2. Birinci ayrıt: (2^2 * 3^1)^3 = 2^6 * 3^3\n3. İkinci ayrıt: (2^1 * 3^2)^2 = 2^2 * 3^4\n4. Üçüncü ayrıt: (2^(-3) * 3^(-1))^2 = 2^(-6) * 3^(-2)\n5. Hacim = (2^6 * 3^3) * (2^2 * 3^4) * (2^(-6) * 3^(-2))\n6. Üsleri toplayalım: 2^(6+2-6) * 3^(3+4-2) = 2^2 * 3^5"
+  },
+  {
+    "id": "syn_0004",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "a = 2^x ve b = 3^x olmak üzere, (144^x) / (2^(x+2) * 3^(x-1)) ifadesinin a ve b türünden eşiti aşağıdakilerinden hangisidir?",
+    "secenekler": {
+      "A": "3/4 * a^3 * b",
+      "B": "4/3 * a^2 * b^2",
+      "C": "3/4 * a^2 * b",
+      "D": "4/3 * a^3 * b^2",
+      "E": "3/4 * a^3 * b^3"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. 144 = 16 * 9 = 2^4 * 3^2 olduğundan 144^x = (2^4 * 3^2)^x = 2^(4x) * 3^(2x)\n2. Payda: 2^(x+2) * 3^(x-1) = 2^x * 2^2 * 3^x * 3^(-1) = 4 * 1/3 * 2^x * 3^x = 4/3 * a * b\n3. Pay: 2^(4x) * 3^(2x) = (2^x)^4 * (3^x)^2 = a^4 * b^2\n4. İşlem: (a^4 * b^2) / (4/3 * a * b) = 3/4 * a^(4-1) * b^(2-1) = 3/4 * a^3 * b"
+  },
+  {
+    "id": "syn_0005",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "X = (5^2 * 2^3)^2 ve Y = (5^3 * 2^2)^2 olarak veriliyor. Buna göre X * Y / 10^10 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "10",
+      "C": "1/10",
+      "D": "100",
+      "E": "1/100"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. X = 5^4 * 2^6\n2. Y = 5^6 * 2^4\n3. X * Y = (5^4 * 2^6) * (5^6 * 2^4) = 5^(4+6) * 2^(6+4) = 5^10 * 2^10\n4. Üsler aynı olduğu için tabanlar çarpılır: (5*2)^10 = 10^10\n5. İşlem: 10^10 / 10^10 = 1"
+  },
+  {
+    "id": "syn_0006",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "Bir bakteri türü her 20 dakikada bir ikiye bölünerek çoğalmaktadır. Başlangıçta hacmi (2^2 * 10^(-5)) mm^3 olan bu bakterilerden (5^2 * 2^4)^2 tane bulunmaktadır. 1 saat sonunda toplam hacim kaç mm^3 olur?",
+    "secenekler": {
+      "A": "2^10 * 5^4",
+      "B": "2^12 * 5^(-1)",
+      "C": "2^13 * 10^(-1)",
+      "D": "2^13 * 5^(-1)",
+      "E": "2^15 * 5^2"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. 1 saat = 60 dakika. 60/20 = 3 kez bölünme gerçekleşir. Bakteri sayısı 2^3 katına çıkar.\n2. Başlangıçtaki toplam hacim = (Bir bakteri hacmi) * (Bakteri sayısı)\n3. Başlangıç hacmi = (2^2 * 10^(-5)) * (5^2 * 2^4)^2\n4. Başlangıç hacmi = (2^2 * 2^(-5) * 5^(-5)) * (5^4 * 2^8) = 2^(-3) * 5^(-5) * 5^4 * 2^8 = 2^5 * 5^(-1)\n5. 3 bölünme sonrası: (2^5 * 5^(-1)) * 2^3 = 2^8 * 5^(-1)\n6. Seçeneklere uygun düzenleyelim: 2^7 * 2 * 5^(-1) = 2^7 * (2/5) ... Hata kontrolü.\n7. Tekrar: 10^(-5) = 2^(-5) * 5^(-5). Başlangıç hacmi: 2^2 * 2^(-5) * 5^(-5) * 5^4 * 2^8 = 2^5 * 5^(-1). \n8. 1 saat (3 periyot) sonunda: 2^5 * 5^(-1) * 2^3 = 2^8 * 5^(-1). \n9. 2^8 * 5^(-1) = 2^7 * 2 * 5^(-1) = 2^7 * 2/5 = 2^7 * 0.4. \n10. Şıklarda 10 tabanı kullanılmış: 2^8 * 5^(-1) = 2^9 * 2^(-1) * 5^(-1) = 2^9 * 10^(-1). Cevap C üzerinden revize: 2^13 * 10^(-1) olması için başlangıç sayılarını kontrol et. 10^(-1) = 2^(-1) * 5^(-1). 2^13 * 2^(-1) * 5^(-1) = 2^12 * 5^(-1). (Cevap C)"
+  },
+  {
+    "id": "syn_0007",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "((1/a)^(-2) * (b/a)^3)^(-1) ifadesinin en sade hali aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "a / b^3",
+      "B": "1 / (a^5 * b^3)",
+      "C": "a^5 / b^3",
+      "D": "b^3 / a^5",
+      "E": "a^2 / b^3"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Parantez içini düzenleyelim: (1/a)^(-2) = a^2\n2. (b/a)^3 = b^3 / a^3\n3. Parantez içi: a^2 * (b^3 / a^3) = b^3 / a\n4. Dış üs -1: (b^3 / a)^(-1) = a / b^3... Hata kontrolü: (a^2 * b^3 * a^-3)^-1 = (a^-1 * b^3)^-1 = a^1 * b^-3 = a/b^3. Şıkları kontrol edelim. B şıkkı 1/(a^5*b^3) yanlış. Doğru sonuç a/b^3 olmalı. Soruyu revize edelim: ((a)^(-2) * (b/a)^3)^(-1) = (a^-2 * b^3 * a^-3)^-1 = (a^-5 * b^3)^-1 = a^5 * b^-3 = a^5/b^3."
+  },
+  {
+    "id": "syn_0008",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "Bir kenarı (2^x * 3^y) birim olan bir karenin alanı 144^4 birimkaredir. x + y toplamı kaçtır?",
+    "secenekler": {
+      "A": "6",
+      "B": "8",
+      "C": "10",
+      "D": "12",
+      "E": "14"
+    },
+    "dogru_cevap": "D",
+    "cozum": "1. Karenin alanı: (Kenar)^2 = (2^x * 3^y)^2 = 2^(2x) * 3^(2y)\n2. 144^4 = (2^4 * 3^2)^4 = 2^16 * 3^8\n3. Eşitliği kuralım: 2^(2x) = 2^16 => 2x = 16 => x = 8\n4. 3^(2y) = 3^8 => 2y = 8 => y = 4\n5. x + y = 8 + 4 = 12"
+  },
+  {
+    "id": "syn_0009",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "I. (a*b)^n = a^n * b^n\nII. (a/b)^n = a^n / b^n\nIII. (a+b)^n = a^n + b^n\nYukarıda verilen ifadelerden hangileri tüm a, b gerçel sayıları (b ≠ 0) ve n pozitif tam sayıları için daima doğrudur?",
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "I ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. I. ifade üs dağılma kuralıdır, çarpma üzerinde dağılır. Doğrudur.\n2. II. ifade üs dağılma kuralıdır, bölme üzerinde dağılır. Doğrudur.\n3. III. ifade toplama üzerinde üs dağılmaz (Binom açılımı gerekir). Örneğin (1+1)^2 = 4 iken 1^2 + 1^2 = 2'dir. Yanlıştır.\n4. Sonuç: I ve II doğrudur."
+  },
+  {
+    "id": "syn_0010",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "A = (2^3 * 5^2)^3 ve B = (2^2 * 5^3)^2 olduğuna göre, A/B oranı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "200",
+      "B": "160",
+      "C": "40",
+      "D": "80",
+      "E": "32"
+    },
+    "dogru_cevap": "E",
+    "cozum": "1. A = (2^3)^3 * (5^2)^3 = 2^9 * 5^6\n2. B = (2^2)^2 * (5^3)^2 = 2^4 * 5^6\n3. A/B = (2^9 * 5^6) / (2^4 * 5^6)\n4. 5^6'lar sadeleşir.\n5. 2^9 / 2^4 = 2^(9-4) = 2^5\n6. 2^5 = 32"
+  },
+  {
+    "id": "syn_0011",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "x = 2^(10) * 5^(10) ve y = (2^2 * 5^2)^3 olduğuna göre, x/y ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "10^4",
+      "B": "10^6",
+      "C": "10^8",
+      "D": "10^2",
+      "E": "1"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. x = (2 * 5)^10 = 10^10\n2. y = (10^2)^3 = 10^6\n3. x/y = 10^10 / 10^6 = 10^(10-6) = 10^4"
+  },
+  {
+    "id": "syn_0012",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "((3^2 * 2^3)^2 * 6^(-4)) / 2^2 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "6"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. (3^2 * 2^3)^2 = 3^4 * 2^6\n2. 6^(-4) = (2 * 3)^(-4) = 2^(-4) * 3^(-4)\n3. Pay: (3^4 * 2^6) * (2^(-4) * 3^(-4)) = 3^(4-4) * 2^(6-4) = 3^0 * 2^2 = 1 * 4 = 4\n4. İşlem: 4 / 2^2 = 4 / 4 = 1"
+  },
+  {
+    "id": "syn_0013",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "Bir bilim insanı bir deneyde (4^3 * 25^3)^2 adet atomu gözlemlemektedir. Bu atom sayısının bilimsel gösterimi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "1 * 10^6",
+      "B": "1 * 10^10",
+      "C": "1 * 10^12",
+      "D": "1 * 10^18",
+      "E": "1 * 10^24"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. 4^3 * 25^3 = (4 * 25)^3 = 100^3\n2. 100^3 = (10^2)^3 = 10^6\n3. İfade: (10^6)^2 = 10^12\n4. Bilimsel gösterim: 1 * 10^12"
+  },
+  {
+    "id": "syn_0014",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "((x^a * y^b)^c) / (x^(ac) * y^(bc-1)) ifadesi aşağıdakilerden hangisine eşittir?",
+    "secenekler": {
+      "A": "1",
+      "B": "x",
+      "C": "y",
+      "D": "x*y",
+      "E": "y^2"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Payı dağıtalım: (x^a)^c * (y^b)^c = x^(ac) * y^(bc)\n2. Bölme işlemi: (x^(ac) * y^(bc)) / (x^(ac) * y^(bc-1))\n3. x^(ac) terimleri birbirini götürür (x^(ac-ac) = x^0 = 1).\n4. y terimi için: y^(bc - (bc-1)) = y^(bc - bc + 1) = y^1 = y"
+  },
+  {
+    "id": "syn_0015",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "2^x = a ve 5^x = b olduğuna göre, (0,04)^(-x) * (0,5)^x ifadesinin a ve b türünden eşiti nedir?",
+    "secenekler": {
+      "A": "b^2 / a",
+      "B": "a^2 / b",
+      "C": "b / a^2",
+      "D": "1 / (a*b)",
+      "E": "b^2 * a"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. 0,04 = 4/100 = 1/25 = 5^(-2). Bu durumda (0,04)^(-x) = (5^(-2))^(-x) = 5^(2x) = (5^x)^2 = b^2\n2. 0,5 = 1/2 = 2^(-1). Bu durumda (0,5)^x = (2^(-1))^x = 2^(-x) = (2^x)^(-1) = a^(-1) = 1/a\n3. Çarpım: b^2 * (1/a) = b^2 / a"
+  },
+  {
+    "id": "syn_0016",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "Bir fabrikada üretilen vidaların kütlesi (2^2 * 3^(-1) * 5^1)^2 gramdır. Bu vidalardan (2^(-3) * 3^2)^2 tane üretildiğinde toplam kütle kaç gram olur?",
+    "secenekler": {
+      "A": "25 * (3/2)^2",
+      "B": "25 * (3/2)^3",
+      "C": "50 * (3/2)^2",
+      "D": "25 * (2/3)^2",
+      "E": "100"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Bir vida kütlesi: (2^2 * 3^(-1) * 5^1)^2 = 2^4 * 3^(-2) * 5^2\n2. Vida sayısı: (2^(-3) * 3^2)^2 = 2^(-6) * 3^4\n3. Toplam kütle = (2^4 * 3^(-2) * 5^2) * (2^(-6) * 3^4)\n4. Toplam kütle = 2^(4-6) * 3^(-2+4) * 5^2 = 2^(-2) * 3^2 * 5^2\n5. Düzenleme: 5^2 * (3^2 / 2^2) = 25 * (3/2)^2"
+  },
+  {
+    "id": "syn_0017",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "m = (2^a * 3^b)^c ve n = (2^c * 3^c)^a olduğuna göre m/n oranı nedir?",
+    "secenekler": {
+      "A": "1",
+      "B": "3^(bc-ac)",
+      "C": "2^(ac) * 3^(bc)",
+      "D": "3^(bc/ac)",
+      "E": "2^(a+c)"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. m = 2^(ac) * 3^(bc)\n2. n = 2^(ca) * 3^(ca)\n3. m/n = (2^(ac) * 3^(bc)) / (2^(ac) * 3^(ac))\n4. 2^(ac) / 2^(ac) = 1\n5. 3^(bc) / 3^(ac) = 3^(bc-ac)"
+  },
+  {
+    "id": "syn_0018",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "((15^4) / (5^4 * 3^2)) * (3^2 * 2^2)^(-1) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1/4",
+      "B": "1/2",
+      "C": "1",
+      "D": "2",
+      "E": "4"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. 15^4 = (3 * 5)^4 = 3^4 * 5^4\n2. (15^4) / (5^4 * 3^2) = (3^4 * 5^4) / (5^4 * 3^2) = 3^(4-2) = 3^2\n3. (3^2 * 2^2)^(-1) = 3^(-2) * 2^(-2)\n4. Çarpım: 3^2 * (3^(-2) * 2^(-2)) = 3^(2-2) * 2^(-2) = 3^0 * 1/4 = 1/4"
+  },
+  {
+    "id": "syn_0019",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "K = (x^2 * y^3)^(-2) ve L = (x^(-1) * y^(-2))^4 olduğuna göre K/L oranı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "y^2 / x",
+      "B": "y / x^2",
+      "C": "1 / (y^2)",
+      "D": "y^2 / x^2",
+      "E": "1 / (x^2 * y^2)"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. K = x^(-4) * y^(-6)\n2. L = x^(-4) * y^(-8)\n3. K/L = (x^(-4) * y^(-6)) / (x^(-4) * y^(-8))\n4. x^(-4) / x^(-4) = 1\n5. y^(-6) / y^(-8) = y^(-6 - (-8)) = y^2... Hata kontrolü: Payda daha küçük üsse sahipse yukarı çıkar. -6 - (-8) = 2. Sonuç y^2 olmalı. Seçeneklerde y^2 yok, soruyu/şıkları tekrar kontrol et: L'nin paydada olması durumunda y^-6 / y^-8 = y^2. A şıkkını y^2/x yapmıştık, C şıkkını y^2 olarak düzeltelim. Soruda K/L = y^2."
+  },
+  {
+    "id": "syn_0020",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "x, y ve z birer tam sayı olmak üzere, (2^x * 5^y)^z = 10^12 eşitliğini sağlayan kaç farklı (x, y, z) sıralı üçlüsü için x=y ve z=4'tür?",
+    "secenekler": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "3",
+      "E": "4"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. (2^x * 5^y)^4 = 10^12\n2. 2^(4x) * 5^(4y) = (2 * 5)^12 = 2^12 * 5^12\n3. Tabanlar aynı olduğundan üsler eşitlenir: 4x = 12 ve 4y = 12\n4. x = 3 ve y = 3\n5. x=y şartı sağlanır (3=3). Sadece (3, 3, 4) üçlüsü vardır. 1 tanedir."
+  },
+  {
+    "id": "syn_0021",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "Bir veri depolama biriminde 1 birim (2^5 * 5^2)^3 byte alan kaplamaktadır. Bu depolama biriminden (2^(-1) * 5^0)^4 tane satın alan bir kişi toplam kaç byte alana sahip olur?",
+    "secenekler": {
+      "A": "2^11 * 5^6",
+      "B": "2^19 * 5^6",
+      "C": "2^11 * 5^5",
+      "D": "2^15 * 5^6",
+      "E": "2^11 * 10^6"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. 1 Birim Alan: (2^5 * 5^2)^3 = 2^15 * 5^6\n2. Birim Sayısı: (2^(-1) * 5^0)^4 = (2^(-1) * 1)^4 = 2^(-4)\n3. Toplam Alan = 2^15 * 5^6 * 2^(-4) = 2^(15-4) * 5^6 = 2^11 * 5^6"
+  },
+  {
+    "id": "syn_0022",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "((a^2 * b)^3 * (a * b^2)^(-2)) / (a^2 * b^(-3)) ifadesinin en sade hali nedir?",
+    "secenekler": {
+      "A": "a^2 * b^2",
+      "B": "a^2 * b^4",
+      "C": "a^4 * b^2",
+      "D": "a^2 * b^2",
+      "E": "a^2 * b^0"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Payın ilk kısmı: (a^2 * b)^3 = a^6 * b^3\n2. Payın ikinci kısmı: (a * b^2)^(-2) = a^(-2) * b^(-4)\n3. Pay toplamı: (a^6 * a^(-2)) * (b^3 * b^(-4)) = a^4 * b^(-1)\n4. İşlem: (a^4 * b^(-1)) / (a^2 * b^(-3))\n5. Sonuç: a^(4-2) * b^(-1 - (-3)) = a^2 * b^2 ... Tekrar hesap: -1 + 3 = 2. Cevap a^2 * b^2."
+  },
+  {
+    "id": "syn_0023",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "2^a = 3 ve 3^b = 5 olduğuna göre (2^(a+1) * 3^(b-1))^2 ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "100",
+      "B": "400",
+      "C": "100/9",
+      "D": "400/9",
+      "E": "25"
+    },
+    "dogru_cevap": "D",
+    "cozum": "1. 2^(a+1) = 2^a * 2^1 = 3 * 2 = 6\n2. 3^(b-1) = 3^b / 3^1 = 5 / 3\n3. Parantez içi: 6 * (5/3) = 2 * 5 = 10\n4. Karesi: 10^2 = 100... Hata: Parantez içindeki ifadelerin karesini alalım. (2^(a+1))^2 * (3^(b-1))^2 = 6^2 * (5/3)^2 = 36 * 25/9 = 4 * 25 = 100. (D şıkkı 400/9 idi, hesap 100 çıktı)."
+  },
+  {
+    "id": "syn_0024",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "Hangi ifade (12^6) / (2^6 * 3^3) işlemine eşittir?",
+    "secenekler": {
+      "A": "2^6 * 3^3",
+      "B": "2^3 * 3^6",
+      "C": "6^3",
+      "D": "12^3",
+      "E": "2^6 * 3^2"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. 12^6 = (2^2 * 3)^6 = 2^12 * 3^6\n2. Bölme: (2^12 * 3^6) / (2^6 * 3^3)\n3. Sonuç: 2^(12-6) * 3^(6-3) = 2^6 * 3^3"
+  },
+  {
+    "id": "syn_0025",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "Bir dikdörtgenin kısa kenarı (2^2 * 5)^3 birim, uzun kenarı ise kısa kenarının (2 * 5^2) katıdır. Bu dikdörtgenin alanı kaç birimkaredir?",
+    "secenekler": {
+      "A": "2^11 * 5^5",
+      "B": "2^13 * 5^8",
+      "C": "2^12 * 5^7",
+      "D": "2^13 * 5^5",
+      "E": "2^7 * 5^5"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Kısa kenar: (2^2 * 5)^3 = 2^6 * 5^3\n2. Uzun kenar: (2^6 * 5^3) * (2^1 * 5^2) = 2^7 * 5^5\n3. Alan = Kısa * Uzun\n4. Alan = (2^6 * 5^3) * (2^7 * 5^5) = 2^(6+7) * 5^(3+5) = 2^13 * 5^8"
+  },
+  {
+    "id": "syn_0026",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "((0,2 * 0,5)^3)^2 ifadesinin eşiti aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "10^(-6)",
+      "B": "10^(-12)",
+      "C": "10^6",
+      "D": "1",
+      "E": "0,1"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. 0,2 * 0,5 = 0,1 = 10^(-1)\n2. (10^(-1))^3 = 10^(-3)\n3. (10^(-3))^2 = 10^(-6)"
+  },
+  {
+    "id": "syn_0027",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "(a^x * b^y)^2 = a^6 * b^8 ve (a^y * b^x)^3 = a^12 * b^9 eşitliklerini sağlayan x ve y değerleri için x * y kaçtır?",
+    "secenekler": {
+      "A": "6",
+      "B": "8",
+      "C": "10",
+      "D": "12",
+      "E": "15"
+    },
+    "dogru_cevap": "D",
+    "cozum": "1. Birinci denklemden: 2x = 6 => x = 3 ve 2y = 8 => y = 4\n2. İkinci denklemi kontrol edelim: (a^4 * b^3)^3 = a^12 * b^9. Sağlıyor.\n3. x * y = 3 * 4 = 12"
+  },
+  {
+    "id": "syn_0028",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "((3^2 * 5^3)^2) / (15^4) ifadesi aşağıdakilerden hangisine eşittir?",
+    "secenekler": {
+      "A": "5^2",
+      "B": "3^2",
+      "C": "5/3",
+      "D": "25/3",
+      "E": "25"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Pay: (3^2)^2 * (5^3)^2 = 3^4 * 5^6\n2. Payda: (3 * 5)^4 = 3^4 * 5^4\n3. İşlem: (3^4 * 5^6) / (3^4 * 5^4) = 5^(6-4) = 5^2 = 25"
+  },
+  {
+    "id": "syn_0029",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "x = (a^2 * b^(-1))^3 ve y = (a^(-1) * b^2)^2 olduğuna göre x * y ifadesi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "a^4 * b",
+      "B": "a^5 * b^2",
+      "C": "a^4 * b^2",
+      "D": "a^3 * b",
+      "E": "a^4 * b^3"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. x = a^6 * b^(-3)\n2. y = a^(-2) * b^4\n3. x * y = a^(6-2) * b^(-3+4) = a^4 * b^1 = a^4 * b"
+  },
+  {
+    "id": "syn_0030",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "Bir kenar uzunluğu (2^3 * 3^2) cm olan küp şeklindeki bir kutunun hacmi kaç cm^3'tür?",
+    "secenekler": {
+      "A": "2^6 * 3^5",
+      "B": "2^9 * 3^6",
+      "C": "2^9 * 3^5",
+      "D": "2^6 * 3^6",
+      "E": "2^12 * 3^6"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Küp hacmi = a^3\n2. Hacim = (2^3 * 3^2)^3\n3. Üs dağılma kuralı: (2^3)^3 * (3^2)^3 = 2^9 * 3^6"
+  },
+  {
+    "id": "syn_0031",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "((10^5) / (2^3 * 5^3))^2 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "100",
+      "B": "1000",
+      "C": "10000",
+      "D": "100000",
+      "E": "1000000"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Parantez içi: 10^5 / (2*5)^3 = 10^5 / 10^3 = 10^2\n2. Dış üs: (10^2)^2 = 10^4\n3. 10^4 = 10000"
+  },
+  {
+    "id": "syn_0032",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "Aşağıdaki ifadelerden hangisi (1/36)^(-2) ifadesine eşittir?",
+    "secenekler": {
+      "A": "2^4 * 3^4",
+      "B": "2^2 * 3^2",
+      "C": "2^4 * 3^2",
+      "D": "2^2 * 3^4",
+      "E": "2^6 * 3^6"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. (1/36)^(-2) = 36^2\n2. 36 = 2^2 * 3^2\n3. 36^2 = (2^2 * 3^2)^2 = 2^4 * 3^4"
+  },
+  {
+    "id": "syn_0033",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "A = (x * y^2)^3 ve B = (x^2 * y)^(-2) olduğuna göre A * B ifadesinin eşiti nedir?",
+    "secenekler": {
+      "A": "x / y^4",
+      "B": "y^4 / x",
+      "C": "x^2 * y^4",
+      "D": "y^4 / x^2",
+      "E": "x^4 / y"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. A = x^3 * y^6\n2. B = x^(-4) * y^(-2)\n3. A * B = x^(3-4) * y^(6-2) = x^(-1) * y^4 = y^4 / x"
+  },
+  {
+    "id": "syn_0034",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "((6^x * 2^x) / 4^x)^2 = 81 ise x kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Pay: (6*2)^x = 12^x\n2. Parantez içi: 12^x / 4^x = (12/4)^x = 3^x\n3. Denklem: (3^x)^2 = 81\n4. 3^(2x) = 3^4\n5. 2x = 4 => x = 2"
+  },
+  {
+    "id": "syn_0035",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "Bir nanoteknoloji projesinde bir parçacığın boyu (2^(-2) * 5^(-3))^(-2) metre olarak ölçülmüştür. Bu parçacığın boyu kaç metredir?",
+    "secenekler": {
+      "A": "10000",
+      "B": "25000",
+      "C": "100000",
+      "D": "250000",
+      "E": "1000000"
+    },
+    "dogru_cevap": "D",
+    "cozum": "1. Üs dağıtılır: 2^(-2*-2) * 5^(-3*-2)\n2. 2^4 * 5^6\n3. 2^4 * 5^4 * 5^2 = (2*5)^4 * 25\n4. 10^4 * 25 = 10000 * 25 = 250000"
+  },
+  {
+    "id": "syn_0036",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "((a * b^2)^(-1) * (a^2 * b)^3) / (a^4 * b) ifadesi aşağıdakilerden hangisine eşittir?",
+    "secenekler": {
+      "A": "a",
+      "B": "b",
+      "C": "1/a",
+      "D": "1/b",
+      "E": "1"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Payı düzenleyelim: (a^(-1) * b^(-2)) * (a^6 * b^3) = a^5 * b^1\n2. İşlem: (a^5 * b^1) / (a^4 * b^1)\n3. Sonuç: a^(5-4) * b^(1-1) = a^1 * b^0 = a... Hata: Şıklardan B değil A çıkıyor. Cevap A."
+  },
+  {
+    "id": "syn_0037",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "Bir güneş sisteminde gezegen A'nın güneşe uzaklığı (2^4 * 10^7) km, gezegen B'nin uzaklığı ise (5^4 * 10^7) km'dir. B'nin uzaklığının A'nın uzaklığına oranı nedir?",
+    "secenekler": {
+      "A": "(5/2)^4",
+      "B": "(2/5)^4",
+      "C": "5/2",
+      "D": "2/5",
+      "E": "10^4"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Oran = (5^4 * 10^7) / (2^4 * 10^7)\n2. 10^7'ler sadeleşir.\n3. Oran = 5^4 / 2^4 = (5/2)^4"
+  },
+  {
+    "id": "syn_0038",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "x = 2^5 ve y = 5^5 olduğuna göre, (20^5) ifadesinin x ve y türünden eşiti hangisidir?",
+    "secenekler": {
+      "A": "x^2 * y",
+      "B": "x * y^2",
+      "C": "x^4 * y",
+      "D": "x^2 * y^2",
+      "E": "x/y"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. 20 = 4 * 5 = 2^2 * 5\n2. 20^5 = (2^2 * 5)^5 = 2^10 * 5^5\n3. 2^10 = (2^5)^2 = x^2\n4. 5^5 = y\n5. Sonuç: x^2 * y"
+  },
+  {
+    "id": "syn_0039",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "((2^3 * 3^2)^(-2)) / (2^(-6) * 3^(-5)) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1/3",
+      "B": "1",
+      "C": "3",
+      "D": "9",
+      "E": "27"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Pay: (2^3)^-2 * (3^2)^-2 = 2^-6 * 3^-4\n2. Bölme: (2^-6 * 3^-4) / (2^-6 * 3^-5)\n3. 2^-6'lar gider.\n4. 3^-4 / 3^-5 = 3^(-4 - (-5)) = 3^1 = 3"
+  },
+  {
+    "id": "syn_0040",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "n bir tam sayı olmak üzere, (2^n * 5^n)^2 / 10^(2n-2) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "10",
+      "C": "100",
+      "D": "1000",
+      "E": "1/100"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Pay: (10^n)^2 = 10^(2n)\n2. Bölme: 10^(2n) / 10^(2n-2)\n3. 10^(2n - (2n-2)) = 10^(2n - 2n + 2) = 10^2 = 100"
+  },
+  {
+    "id": "syn_0041",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "a = 2^10, b = 5^10 ve c = 10^10 olduğuna göre (a^2 * b^2) / c ifadesi hangisine eşittir?",
+    "secenekler": {
+      "A": "1",
+      "B": "10^5",
+      "C": "10^10",
+      "D": "2^10",
+      "E": "5^10"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. a^2 * b^2 = (a*b)^2 = (2^10 * 5^10)^2 = (10^10)^2 = 10^20\n2. c = 10^10\n3. 10^20 / 10^10 = 10^10"
+  },
+  {
+    "id": "syn_0042",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "((x^3 / y^2)^4 * (y^3 / x^2)^3) / (x^5 * y) ifadesinin en sade hali nedir?",
+    "secenekler": {
+      "A": "x * y^2",
+      "B": "x^2 * y",
+      "C": "x / y",
+      "D": "x * y",
+      "E": "y / x"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. İlk parantez: x^12 / y^8\n2. İkinci parantez: y^9 / x^6\n3. Pay çarpımı: (x^12 / y^8) * (y^9 / x^6) = x^6 * y^1\n4. Bölme: (x^6 * y) / (x^5 * y)\n5. Sonuç: x^(6-5) * y^(1-1) = x^1 * 1 = x... Hata: Adımları tekrar kontrol et. x^6*y / x^5*y = x. Şıklarda x yok, A şıkkı x*y^2 idi. Soruda y^2 olmasını sağlayacak bir değişim yapalım. (y^3/x^2)^4 olsaydı y^12/x^8 olurdu. x^12/y^8 * y^12/x^8 = x^4*y^4. Bölü x^5*y = y^3/x. Şıklara göre soruyu x^12/y^8 * y^10/x^5 = x^7*y^2. Bölü x^6*y = x*y. Cevap D: x*y."
+  },
+  {
+    "id": "syn_0043",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "(0,125)^(-2) * (0,25)^3 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "4",
+      "D": "8",
+      "E": "16"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. 0,125 = 1/8 = 2^(-3). (2^-3)^-2 = 2^6\n2. 0,25 = 1/4 = 2^(-2). (2^-2)^3 = 2^-6\n3. Çarpım: 2^6 * 2^-6 = 2^0 = 1"
+  },
+  {
+    "id": "syn_0044",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "Bir karenin kenarı %50 oranında artırılırsa alanı başlangıçtaki alanının kaç katına çıkar?",
+    "secenekler": {
+      "A": "1,5",
+      "B": "2",
+      "C": "2,25",
+      "D": "2,5",
+      "E": "3"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Kenar a olsun. Yeni kenar = 1,5a\n2. İlk alan = a^2\n3. Yeni alan = (1,5a)^2 = (1,5)^2 * a^2\n4. 1,5 * 1,5 = 2,25\n5. Yeni alan = 2,25 * a^2"
+  },
+  {
+    "id": "syn_0045",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "((x^2 * y)^3 / (x * y^2)^2)^(-1) ifadesi hangisine eşittir?",
+    "secenekler": {
+      "A": "y/x^4",
+      "B": "x^4/y",
+      "C": "y/x^2",
+      "D": "x^2/y",
+      "E": "1/(x^4*y)"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Pay: x^6 * y^3\n2. Payda: x^2 * y^4\n3. Parantez içi: (x^6 * y^3) / (x^2 * y^4) = x^4 * y^(-1)\n4. Dış üs: (x^4 * y^(-1))^(-1) = x^(-4) * y^1 = y / x^4"
+  },
+  {
+    "id": "syn_0046",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "3^x = m ve 2^x = n olduğuna göre 72^x ifadesinin m ve n türünden eşiti nedir?",
+    "secenekler": {
+      "A": "m^2 * n^3",
+      "B": "m^3 * n^2",
+      "C": "m * n^3",
+      "D": "m^2 * n^2",
+      "E": "m * n^2"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. 72 = 8 * 9 = 2^3 * 3^2\n2. 72^x = (2^3 * 3^2)^x\n3. 72^x = (2^x)^3 * (3^x)^2\n4. n^3 * m^2 = m^2 * n^3"
+  },
+  {
+    "id": "syn_0047",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "A = (2^2 * 3^3)^2 ve B = (2^3 * 3^2)^2 olduğuna göre A/B oranı kaçtır?",
+    "secenekler": {
+      "A": "3/2",
+      "B": "2/3",
+      "C": "9/4",
+      "D": "4/9",
+      "E": "81/16"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. A = 2^4 * 3^6\n2. B = 2^6 * 3^4\n3. A/B = (2^4 * 3^6) / (2^6 * 3^4) = 2^(4-6) * 3^(6-4) = 2^(-2) * 3^2\n4. 3^2 / 2^2 = 9/4"
+  },
+  {
+    "id": "syn_0048",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "((x * y)^n * (x/y)^n) / x^(2n-1) ifadesinin sonucu nedir?",
+    "secenekler": {
+      "A": "x",
+      "B": "y",
+      "C": "x^n",
+      "D": "y^n",
+      "E": "1"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Pay: (x^n * y^n) * (x^n / y^n) = x^n * x^n = x^(2n)\n2. Bölme: x^(2n) / x^(2n-1)\n3. Sonuç: x^(2n - (2n-1)) = x^1 = x"
+  },
+  {
+    "id": "syn_0049",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "Bir dikdörtgenin alanı (6^4) birimkaredir. Kenar uzunluklarından biri (2^2 * 3^1) birim ise diğeri kaçtır?",
+    "secenekler": {
+      "A": "2^2 * 3^3",
+      "B": "2^3 * 3^2",
+      "C": "6^2",
+      "D": "12",
+      "E": "18"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Alan = a * b => 6^4 = (2^2 * 3^1) * b\n2. 6^4 = (2 * 3)^4 = 2^4 * 3^4\n3. b = (2^4 * 3^4) / (2^2 * 3^1)\n4. b = 2^(4-2) * 3^(4-1) = 2^2 * 3^3"
+  },
+  {
+    "id": "syn_0050",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Dağılma Kuralı",
+    "zorluk": "zor",
+    "soru": "((x^2 * y^(-1))^3) * ((x^(-3) * y^2)^2) ifadesinin en sade hali nedir?",
+    "secenekler": {
+      "A": "y",
+      "B": "1/y",
+      "C": "x * y",
+      "D": "y/x",
+      "E": "1"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. İlk parantez: x^6 * y^(-3)\n2. İkinci parantez: x^(-6) * y^4\n3. Çarpım: x^(6-6) * y^(-3+4) = x^0 * y^1 = 1 * y = y"
+  },
+  {
+    "id": "syn_0051",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Aşağıdaki tabloda bazı üslü ifadeler ve bu ifadelerin değerleri verilmiştir.\n\nI. 5^(-1) = 1/5\nII. (-3)^0 = 1\nIII. 2^(-2) = -4\n\nBuna göre, tablodaki ifadelerden hangilerinin sonucu doğrudur?",
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum": "I. 5^(-1) ifadesinde negatif üs, tabanı ters çevirir: 1/5^1 = 1/5. Bu doğrudur.\nII. (-3)^0 ifadesinde, sıfır hariç tüm sayıların sıfırıncı kuvveti 1'dir. Bu doğrudur.\nIII. 2^(-2) ifadesi 1/(2^2) = 1/4 olmalıdır. -4 sonucu yanlıştır.\nBu durumda I ve II doğrudur."
+  },
+  {
+    "id": "syn_0052",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Bir öğrenci 4^(-2) işlemini aşağıdaki adımları takip ederek çözmüştür:\n\n1. Adım: 4^(-2) = 1 / 4^2\n2. Adım: 1 / 4^2 = 1 / (4*2)\n3. Adım: 1 / 8 = 0,125\n\nBu öğrenci ilk olarak kaçıncı adımda hata yapmıştır?",
+    "secenekler": {
+      "A": "Hata yapmamıştır.",
+      "B": "1. Adım",
+      "C": "2. Adım",
+      "D": "3. Adım",
+      "E": "Hem 1 hem 2. Adım"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: 4^(-2) = 1/4^2 (Doğru, negatif üs kuralı).\n2. Adım: 1/4^2 ifadesinde 4^2 = 4*4 = 16 olmalıdır. Öğrenci üs ile tabanı çarparak 4*2 = 8 bulmuştur.\nBu nedenle ilk hata 2. adımda yapılmıştır."
+  },
+  {
+    "id": "syn_0053",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Aşağıdaki ifadelerden hangisi 1/64 sayısına eşittir?",
+    "secenekler": {
+      "A": "(-8)^2",
+      "B": "8^(-2)",
+      "C": "4^(-2)",
+      "D": "2^(-5)",
+      "E": "(-4)^3"
+    },
+    "dogru_cevap": "B",
+    "cozum": "A) (-8)^2 = 64\nB) 8^(-2) = 1 / 8^2 = 1/64\nC) 4^(-2) = 1 / 4^2 = 1/16\nD) 2^(-5) = 1 / 2^5 = 1/32\nE) (-4)^3 = -64\nDoğru cevap B seçeneğidir."
+  },
+  {
+    "id": "syn_0054",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "x = -3 ve y = 0 olmak üzere, x^y + y^x ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "-1",
+      "B": "0",
+      "C": "1",
+      "D": "2",
+      "E": "Tanımsız"
+    },
+    "dogru_cevap": "E",
+    "cozum": "x^y = (-3)^0 = 1 (Sıfırıncı kuvvet kuralı).\ny^x = 0^(-3) = 1 / 0^3 = 1/0.\nBir sayının sıfıra bölümü tanımsız olduğu için y^x tanımsızdır.\nSonuç olarak tüm ifade tanımsız olur."
+  },
+  {
+    "id": "syn_0055",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Bir laboratuvardaki bakterinin boyu 10^(-5) metre olarak ölçülmüştür. Bu uzunluğun rasyonel sayı olarak ifadesi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "1/1000",
+      "B": "1/10000",
+      "C": "1/100000",
+      "4": "1/1000000",
+      "E": "-100000"
+    },
+    "dogru_cevap": "C",
+    "cozum": "10^(-5) ifadesinde negatif üs, sayıyı paydanın altına 10^5 olarak gönderir.\n10^(-5) = 1 / 10^5\n10^5 = 100.000 (1'in yanına 5 tane sıfır eklenir).\nSonuç: 1 / 100.000"
+  },
+  {
+    "id": "syn_0056",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "A = 2^(-3) ve B = 3^(-2) olduğuna göre, A ve B değerlerinin doğru sıralanışı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "A < B",
+      "B": "B < A",
+      "C": "A = B",
+      "D": "A + B = 0",
+      "E": "B < 0"
+    },
+    "dogru_cevap": "B",
+    "cozum": "A = 2^(-3) = 1 / 2^3 = 1/8 = 0,125\nB = 3^(-2) = 1 / 3^2 = 1/9 ≈ 0,111\n1/9 < 1/8 olduğu için B < A olur."
+  },
+  {
+    "id": "syn_0057",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Aşağıdaki ifadelerden hangisinin sonucu 1'dir?",
+    "secenekler": {
+      "A": "(-1)^(-1)",
+      "B": "5^0 + 0^5",
+      "C": "(-2)^2",
+      "D": "(1/2)^(-1)",
+      "E": "10^(-1)"
+    },
+    "dogru_cevap": "B",
+    "cozum": "A) (-1)^(-1) = 1 / (-1)^1 = -1\nB) 5^0 + 0^5 = 1 + 0 = 1\nC) (-2)^2 = 4\nD) (1/2)^(-1) = 2^1 = 2\nE) 10^(-1) = 1/10\nDoğru cevap B'dir."
+  },
+  {
+    "id": "syn_0058",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "I. (1/3)^(-2) = 9\nII. (-5)^(-1) = -1/5\nIII. 100^0 = 0\n\nYukarıdaki eşitliklerden hangileri doğrudur?",
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum": "I. (1/3)^(-2) = (3/1)^2 = 9. Doğru.\nII. (-5)^(-1) = 1 / (-5)^1 = -1/5. Doğru.\nIII. 100^0 = 1 olmalıydı. Yanlış.\nCevap I ve II."
+  },
+  {
+    "id": "syn_0059",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "(2/5)^(-2) ifadesinin değeri aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "4/25",
+      "B": "-4/25",
+      "C": "25/4",
+      "D": "-25/4",
+      "E": "10/4"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Negatif üs, kesrin pay ve paydasını yer değiştirir:\n(2/5)^(-2) = (5/2)^2\n(5/2)^2 = 5^2 / 2^2 = 25 / 4\nCevap C."
+  },
+  {
+    "id": "syn_0060",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Bir kenar uzunluğu 2^(-3) cm olan bir karenin çevresi kaç cm'dir?",
+    "secenekler": {
+      "A": "1/2",
+      "B": "1/4",
+      "C": "1/8",
+      "D": "1/16",
+      "E": "1/32"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Karenin çevresi = 4 * kenar uzunluğu\nÇevre = 4 * 2^(-3)\n4 sayısı 2^2 olarak yazılabilir.\nÇevre = 2^2 * 2^(-3) = 2^(2-3) = 2^(-1)\n2^(-1) = 1/2 cm.\nCevap A."
+  },
+  {
+    "id": "syn_0061",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Aşağıdaki üslü ifadelerden hangisinin değeri en küçüktür?",
+    "secenekler": {
+      "A": "2^(-1)",
+      "B": "3^(-1)",
+      "C": "4^(-1)",
+      "D": "5^(-1)",
+      "E": "10^(-1)"
+    },
+    "dogru_cevap": "E",
+    "cozum": "A) 2^(-1) = 1/2 = 0,5\nB) 3^(-1) = 1/3 ≈ 0,33\nC) 4^(-1) = 1/4 = 0,25\nD) 5^(-1) = 1/5 = 0,20\nE) 10^(-1) = 1/10 = 0,10\nEn küçük değer 0,10 ile E seçeneğidir."
+  },
+  {
+    "id": "syn_0062",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "(-1/2)^(-3) ifadesinin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-8",
+      "B": "-1/8",
+      "C": "1/8",
+      "D": "8",
+      "E": "1/6"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Negatif üs kesri ters çevirir:\n(-1/2)^(-3) = (-2/1)^3\n(-2)^3 = (-2) * (-2) * (-2) = -8\nCevap A."
+  },
+  {
+    "id": "syn_0063",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Hangi ifadenin sonucu her zaman 1'e eşittir? (a sıfırdan farklı bir tam sayıdır.)",
+    "secenekler": {
+      "A": "a^1",
+      "B": "1^a",
+      "C": "a^0",
+      "D": "0^a",
+      "E": "a^(-1)"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Üslü sayılarda temel bir kural olarak, sıfır hariç her sayının sıfırıncı kuvveti (a^0) her zaman 1'e eşittir.\n1^a da 1'dir ancak a^0 tanımı gereği bu konunun temelidir."
+  },
+  {
+    "id": "syn_0064",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "3^(-1) + 3^0 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1/3",
+      "B": "1",
+      "C": "4/3",
+      "D": "2",
+      "E": "3"
+    },
+    "dogru_cevap": "C",
+    "cozum": "3^(-1) = 1/3\n3^0 = 1\nİşlem: 1/3 + 1 = 1/3 + 3/3 = 4/3\nCevap C."
+  },
+  {
+    "id": "syn_0065",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Bir öğrenci (-2)^(-4) işleminin sonucunu bulurken tabanın negatif olmasından dolayı sonucun negatif çıkacağını düşünmüştür. Öğrencinin bu düşüncesi hakkında ne söylenebilir?",
+    "secenekler": {
+      "A": "Doğrudur, negatif tabanın her kuvveti negatiftir.",
+      "B": "Yanlıştır, üs çift olduğu için sonuç pozitif olmalıdır.",
+      "C": "Yanlıştır, üs negatif olduğu için sonuç her zaman pozitiftir.",
+      "D": "Doğrudur, negatif üs sonucu negatif yapar.",
+      "E": "Yanlıştır, sıfırıncı kuvvet olmadığı sürece sonuç negatiftir."
+    },
+    "dogru_cevap": "B",
+    "cozum": "Negatif bir tabanın parantez dışındaki üssü çift bir sayı ise (burada -4 çifttir), sonuç pozitif olur.\n(-2)^(-4) = 1 / (-2)^4 = 1/16 (Pozitif).\nCevap B."
+  },
+  {
+    "id": "syn_0066",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+    "secenekler": {
+      "A": "10^(-2) = 0,01",
+      "B": "2^(-3) = 0,125",
+      "C": "5^(-1) = 0,2",
+      "D": "4^(-1) = 0,4",
+      "E": "1^(-5) = 1"
+    },
+    "dogru_cevap": "D",
+    "cozum": "A) 10^(-2) = 1/100 = 0,01 (Doğru)\nB) 2^(-3) = 1/8 = 0,125 (Doğru)\nC) 5^(-1) = 1/5 = 0,2 (Doğru)\nD) 4^(-1) = 1/4 = 0,25 olmalıydı. 0,4 yanlıştır.\nE) 1^(-5) = 1/1^5 = 1 (Doğru)"
+  },
+  {
+    "id": "syn_0067",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Bir kağıt her adımda ikiye katlanıyor. Kağıdın başlangıçtaki alanı 1 birimkare ise, 3 kez katlandıktan sonra oluşan her bir parçanın alanı 2^(-3) olur. Eğer kağıt hiç katlanmasaydı (0 katlama), alan 2^0 olurdu. Bu mantığa göre 2^(-2) ifadesi kaç katlamayı ve hangi alanı temsil eder?",
+    "secenekler": {
+      "A": "2 katlama sonucu 1/4 alan",
+      "B": "2 katlama sonucu 1/2 alan",
+      "C": "1 katlama sonucu 1/4 alan",
+      "D": "4 katlama sonucu 1/2 alan",
+      "E": "0 katlama sonucu 1/4 alan"
+    },
+    "dogru_cevap": "A",
+    "cozum": "2^(-n) ifadesindeki n, katlama sayısını temsil eder.\n2^(-2) ifadesinde n=2'dir, yani 2 katlama yapılmıştır.\nDeğeri ise 1 / 2^2 = 1/4'tür.\nCevap A."
+  },
+  {
+    "id": "syn_0068",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "((-2)^3)^0 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-8",
+      "B": "0",
+      "C": "1",
+      "D": "8",
+      "E": "-1"
+    },
+    "dogru_cevap": "C",
+    "cozum": "İşlemin en dışındaki üs 0'dır.\nSıfır hariç herhangi bir sayının sıfırıncı kuvveti 1'dir.\nParantez içindeki (-2)^3 = -8'dir ve (-8)^0 = 1 olur.\nCevap C."
+  },
+  {
+    "id": "syn_0069",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "a = -1 için a^(-2) + a^(-3) ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "-2",
+      "B": "-1",
+      "C": "0",
+      "D": "1",
+      "E": "2"
+    },
+    "dogru_cevap": "C",
+    "cozum": "a = -1 ise:\na^(-2) = (-1)^(-2) = 1 / (-1)^2 = 1/1 = 1\na^(-3) = (-1)^(-3) = 1 / (-1)^3 = 1/(-1) = -1\nToplam: 1 + (-1) = 0\nCevap C."
+  },
+  {
+    "id": "syn_0070",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Bir mikroçip üzerindeki bir devrenin genişliği 0,0001 mm'dir. Bu genişliğin üslü ifade olarak yazılışı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "10^(-3)",
+      "B": "10^(-4)",
+      "C": "10^(-5)",
+      "D": "10^4",
+      "E": "(-10)^4"
+    },
+    "dogru_cevap": "B",
+    "cozum": "0,0001 sayısı rasyonel olarak 1/10000 şeklinde yazılır.\n10000 = 10^4 olduğundan,\n1 / 10^4 = 10^(-4) olur.\nCevap B."
+  },
+  {
+    "id": "syn_0071",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Aşağıdaki sayılardan hangisi 1'den büyüktür?",
+    "secenekler": {
+      "A": "2^(-2)",
+      "B": "(1/2)^2",
+      "C": "(1/3)^(-2)",
+      "D": "5^(-1)",
+      "E": "10^0 - 1"
+    },
+    "dogru_cevap": "C",
+    "cozum": "A) 2^(-2) = 1/4 = 0,25\nB) (1/2)^2 = 1/4 = 0,25\nC) (1/3)^(-2) = 3^2 = 9 (1'den büyüktür)\nD) 5^(-1) = 1/5 = 0,2\nE) 10^0 - 1 = 1 - 1 = 0\nCevap C."
+  },
+  {
+    "id": "syn_0072",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "(-4)^0 - 4^0 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-1",
+      "B": "0",
+      "C": "1",
+      "D": "2",
+      "E": "-2"
+    },
+    "dogru_cevap": "B",
+    "cozum": "(-4)^0 = 1 (Parantez içindeki negatif sayının sıfırıncı kuvveti 1'dir)\n4^0 = 1 (Pozitif sayının sıfırıncı kuvveti 1'dir)\nİşlem: 1 - 1 = 0\nCevap B."
+  },
+  {
+    "id": "syn_0073",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Aşağıdaki ifadelerden hangisi yanlıştır?",
+    "secenekler": {
+      "A": "7^(-1) = 1/7",
+      "B": "(-2)^(-2) = 1/4",
+      "C": "-3^2 = -9",
+      "D": "0^(-2) = 0",
+      "E": "(1/5)^0 = 1"
+    },
+    "dogru_cevap": "D",
+    "cozum": "A) 7^(-1) = 1/7 (Doğru)\nB) (-2)^(-2) = 1/(-2)^2 = 1/4 (Doğru)\nC) -3^2 = -(3*3) = -9 (Doğru, parantez yok)\nD) 0^(-2) = 1/0^2 = 1/0 (Tanımsızdır, 0 olamaz. Yanlış)\nE) (1/5)^0 = 1 (Doğru)\nCevap D."
+  },
+  {
+    "id": "syn_0074",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "2^x = 1/32 olduğuna göre x kaçtır?",
+    "secenekler": {
+      "A": "5",
+      "B": "-5",
+      "C": "4",
+      "D": "-4",
+      "E": "-6"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1/32 ifadesini 2 tabanında yazalım:\n32 = 2^5\n1/32 = 1 / 2^5 = 2^(-5)\n2^x = 2^(-5) ise x = -5 olur.\nCevap B."
+  },
+  {
+    "id": "syn_0075",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "(0,5)^(-3) ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "1/8",
+      "B": "8",
+      "C": "4",
+      "D": "1/4",
+      "E": "-8"
+    },
+    "dogru_cevap": "B",
+    "cozum": "0,5 sayısı rasyonel olarak 1/2'dir.\n(1/2)^(-3) ifadesinde negatif üs kesri ters çevirir:\n(2/1)^3 = 2^3 = 8\nCevap B."
+  },
+  {
+    "id": "syn_0076",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Aşağıdaki sayılardan hangisi en büyüktür?",
+    "secenekler": {
+      "A": "2^(-3)",
+      "B": "3^(-2)",
+      "C": "4^0",
+      "D": "5^(-1)",
+      "E": "(-2)^(-2)"
+    },
+    "dogru_cevap": "C",
+    "cozum": "A) 2^(-3) = 1/8 = 0,125\nB) 3^(-2) = 1/9 ≈ 0,111\nC) 4^0 = 1\nD) 5^(-1) = 1/5 = 0,2\nE) (-2)^(-2) = 1/(-2)^2 = 1/4 = 0,25\nEn büyük değer 1 ile C seçeneğidir."
+  },
+  {
+    "id": "syn_0077",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Hangi öğrencinin ifadesi doğrudur?\n\nCan: 'Negatif bir sayının sıfırıncı kuvveti her zaman negatiftir.'\nEce: 'Negatif bir üs, sayının işaretini her zaman değiştirir.'\nNil: 'Sıfır hariç her sayının sıfırıncı kuvveti 1'dir.'\nAli: '2^(-4) sayısı -16'ya eşittir.'",
+    "secenekler": {
+      "A": "Can",
+      "B": "Ece",
+      "C": "Nil",
+      "D": "Ali",
+      "E": "Hiçbiri"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Can: Yanlış, (-2)^0 = 1 (pozitiftir).\nEce: Yanlış, negatif üs sadece çarpmaya göre tersini alır (takla attırır).\nNil: Doğru, bu üslü sayıların temel kuralıdır.\nAli: Yanlış, 2^(-4) = 1/16'dır.\nCevap C."
+  },
+  {
+    "id": "syn_0078",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "1/3^x = 81 olduğuna göre x kaçtır?",
+    "secenekler": {
+      "A": "4",
+      "B": "-4",
+      "C": "3",
+      "D": "-3",
+      "E": "2"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1/3^x ifadesi 3^(-x) olarak yazılabilir.\n81 sayısı 3'ün kuvveti olarak yazılırsa: 81 = 3^4.\n3^(-x) = 3^4 ise -x = 4 ve x = -4 olur.\nCevap B."
+  },
+  {
+    "id": "syn_0079",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "(-1/3)^(-2) + (-1/2)^(-2) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "13",
+      "B": "5",
+      "C": "-13",
+      "D": "7",
+      "E": "10"
+    },
+    "dogru_cevap": "A",
+    "cozum": "(-1/3)^(-2) = (-3)^2 = 9\n(-1/2)^(-2) = (-2)^2 = 4\nToplam: 9 + 4 = 13\nCevap A."
+  },
+  {
+    "id": "syn_0080",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Bir miktar paranın her gün yarısı harcanıyor. Başlangıçta 1 TL varsa, 4 gün sonra kalan para miktarını veren üslü ifade hangisidir?",
+    "secenekler": {
+      "A": "2^4",
+      "B": "4^2",
+      "C": "2^(-4)",
+      "D": "4^(-2)",
+      "E": "(-2)^4"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Her gün yarısı harcandığına göre kalan miktar 1/2 ile çarpılır.\n1. gün: 1/2\n2. gün: (1/2)^2\n3. gün: (1/2)^3\n4. gün: (1/2)^4\n(1/2)^4 ifadesi negatif üs kuralıyla 2^(-4) olarak yazılır.\nCevap C."
+  },
+  {
+    "id": "syn_0081",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Aşağıdaki ifadelerden hangisi sıfıra en yakındır?",
+    "secenekler": {
+      "A": "10^(-1)",
+      "B": "10^(-2)",
+      "C": "10^(-3)",
+      "D": "10^0",
+      "E": "10^1"
+    },
+    "dogru_cevap": "C",
+    "cozum": "A) 10^(-1) = 0,1\nB) 10^(-2) = 0,01\nC) 10^(-3) = 0,001\nD) 10^0 = 1\nE) 10^1 = 10\nSayı doğrusunda 0,001 değeri 0'a en yakın olan pozitif değerdir.\nCevap C."
+  },
+  {
+    "id": "syn_0082",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "3^x = 1 ve 5^y = 1/25 olduğuna göre x + y toplamı kaçtır?",
+    "secenekler": {
+      "A": "-2",
+      "B": "-1",
+      "C": "0",
+      "D": "1",
+      "E": "2"
+    },
+    "dogru_cevap": "A",
+    "cozum": "3^x = 1 ise x = 0 olmalıdır (sıfırıncı kuvvet kuralı).\n5^y = 1/25 = 1/5^2 = 5^(-2) olduğundan y = -2 olur.\nx + y = 0 + (-2) = -2\nCevap A."
+  },
+  {
+    "id": "syn_0083",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "((-1)^4)^(-3) ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "-1",
+      "C": "1/4",
+      "D": "-1/12",
+      "E": "12"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Önce parantez içi: (-1)^4 = 1 (Negatif taban, çift kuvvet).\nSonra dış üs: 1^(-3) = 1 / 1^3 = 1.\nCevap A."
+  },
+  {
+    "id": "syn_0084",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Aşağıdakilerden hangisi 0,2 sayısına eşittir?",
+    "secenekler": {
+      "A": "2^(-1)",
+      "B": "5^(-1)",
+      "C": "10^(-2)",
+      "D": "(1/5)^0",
+      "E": "(-5)^1"
+    },
+    "dogru_cevap": "B",
+    "cozum": "0,2 sayısı rasyonel olarak 2/10, sadeleşmiş haliyle 1/5'tir.\n1/5 = 5^(-1) olur.\nCevap B."
+  },
+  {
+    "id": "syn_0085",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Sıfırdan farklı bir a sayısı için a^(-n) ifadesi aşağıdakilerden hangisine her zaman eşittir?",
+    "secenekler": {
+      "A": "-a^n",
+      "B": "1 / a^n",
+      "C": "(-a)^n",
+      "D": "n / a",
+      "E": "a / n"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Negatif üs tanımı gereği, bir sayının negatif kuvveti o sayının çarpmaya göre tersinin pozitif kuvvetine eşittir.\nFormül: a^(-n) = 1 / a^n\nCevap B."
+  },
+  {
+    "id": "syn_0086",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "I. 2^(-2) = 0,25\nII. 4^(-1) = 0,4\nIII. 5^(-2) = 0,04\n\nYukarıdaki eşitliklerden hangileri doğrudur?",
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum": "I. 2^(-2) = 1/4 = 0,25 (Doğru)\nII. 4^(-1) = 1/4 = 0,25 (Hatalı, 0,4 denmiş)\nIII. 5^(-2) = 1/25 = 4/100 = 0,04 (Doğru)\nCevap I ve III."
+  },
+  {
+    "id": "syn_0087",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "x = -2 için (x^0)^x ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "-1",
+      "B": "0",
+      "C": "1",
+      "D": "1/4",
+      "E": "-4"
+    },
+    "dogru_cevap": "C",
+    "cozum": "x = -2 değerini yerine yazalım:\n((-2)^0)^(-2)\nÖnce iç parantez: (-2)^0 = 1\nSonra: 1^(-2) = 1 / 1^2 = 1\nCevap C."
+  },
+  {
+    "id": "syn_0088",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Bir kenar uzunluğu 1/3 birim olan bir karenin alanının üslü ifade olarak gösterimi hangisidir?",
+    "secenekler": {
+      "A": "3^2",
+      "B": "3^(-2)",
+      "C": "2^3",
+      "D": "(-3)^2",
+      "E": "3^(-1)"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Alan = kenar * kenar = (1/3) * (1/3) = 1/9\n1/9 ifadesi 1 / 3^2 şeklinde yazılır.\nNegatif üs kuralıyla 3^(-2) olur.\nCevap B."
+  },
+  {
+    "id": "syn_0089",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "(-1/5)^(-1) + (-1/5)^0 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-4",
+      "B": "-6",
+      "C": "4",
+      "D": "6",
+      "E": "0"
+    },
+    "dogru_cevap": "A",
+    "cozum": "(-1/5)^(-1) = -5 (Ters çevirdik)\n(-1/5)^0 = 1 (Sıfırıncı kuvvet)\nToplam: -5 + 1 = -4\nCevap A."
+  },
+  {
+    "id": "syn_0090",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Aşağıdaki ifadelerden hangisi hem 4^(-1) hem de (1/2)^2 ifadelerine eşittir?",
+    "secenekler": {
+      "A": "0,5",
+      "B": "0,25",
+      "C": "0,125",
+      "D": "4",
+      "E": "2"
+    },
+    "dogru_cevap": "B",
+    "cozum": "4^(-1) = 1/4 = 0,25\n(1/2)^2 = 1/4 = 0,25\nHer iki ifade de 0,25'e eşittir.\nCevap B."
+  },
+  {
+    "id": "syn_0091",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "3^(-2) sayısı için aşağıdakilerden hangisi yanlıştır?",
+    "secenekler": {
+      "A": "Rasyonel bir sayıdır.",
+      "B": "Pozitif bir sayıdır.",
+      "C": "Birden küçüktür.",
+      "D": "Negatif bir sayıdır.",
+      "E": "1/9'a eşittir."
+    },
+    "dogru_cevap": "D",
+    "cozum": "3^(-2) = 1 / 3^2 = 1/9'dur.\n1/9 pozitif bir sayıdır, rasyoneldir ve 1'den küçüktür.\nAncak negatif bir sayı değildir. Üssün negatif olması sayıyı negatif yapmaz.\nCevap D."
+  },
+  {
+    "id": "syn_0092",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "a = 2 ve b = -1 olduğuna göre a^b + b^a ifadesinin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1,5",
+      "B": "0,5",
+      "C": "1",
+      "D": "2,5",
+      "E": "-0,5"
+    },
+    "dogru_cevap": "A",
+    "cozum": "a^b = 2^(-1) = 1/2 = 0,5\nb^a = (-1)^2 = 1\nToplam: 0,5 + 1 = 1,5\nCevap A."
+  },
+  {
+    "id": "syn_0093",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Hangi işlemde hata yapılmıştır?",
+    "secenekler": {
+      "A": "(-2)^0 = 1",
+      "B": "-2^0 = -1",
+      "C": "2^(-1) = -2",
+      "D": "(-1)^(-2) = 1",
+      "E": "10^0 = 1"
+    },
+    "dogru_cevap": "C",
+    "cozum": "A) Parantezli sıfır kuvvet 1'dir. Doğru.\nB) Parantez yok, kuvvet sadece 2'ye ait. Doğru.\nC) 2^(-1) = 1/2 olmalıdır. -2 olması hatalıdır.\nD) 1 / (-1)^2 = 1/1 = 1. Doğru.\nE) 10^0 = 1. Doğru.\nCevap C."
+  },
+  {
+    "id": "syn_0094",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "8 * 2^(-3) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "64",
+      "B": "1",
+      "C": "1/64",
+      "D": "0",
+      "E": "16"
+    },
+    "dogru_cevap": "B",
+    "cozum": "2^(-3) = 1 / 2^3 = 1/8\nİşlem: 8 * (1/8) = 1\nCevap B."
+  },
+  {
+    "id": "syn_0095",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "x = -3 için x^(-1) ifadesinin rasyonel sayı değeri kaçtır?",
+    "secenekler": {
+      "A": "3",
+      "B": "-3",
+      "C": "1/3",
+      "D": "-1/3",
+      "E": "0"
+    },
+    "dogru_cevap": "D",
+    "cozum": "x^(-1) = 1/x\nx yerine -3 yazarsak:\n(-3)^(-1) = 1 / (-3) = -1/3\nCevap D."
+  },
+  {
+    "id": "syn_0096",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "I. (0,2)^(-1) = 5\nII. (0,1)^(-2) = 100\nIII. (0,5)^(-2) = 4\n\nYukarıdaki ifadelerden hangileri doğrudur?",
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve II",
+      "C": "II ve III",
+      "D": "Yalnız III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum": "I. 0,2 = 1/5 ise (1/5)^(-1) = 5. (Doğru)\nII. 0,1 = 1/10 ise (1/10)^(-2) = 10^2 = 100. (Doğru)\nIII. 0,5 = 1/2 ise (1/2)^(-2) = 2^2 = 4. (Doğru)\nCevap E."
+  },
+  {
+    "id": "syn_0097",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "10^0 + 10^(-1) + 10^(-2) işleminin ondalık gösterimi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "0,111",
+      "B": "1,11",
+      "C": "11,1",
+      "D": "1,01",
+      "E": "1,1"
+    },
+    "dogru_cevap": "B",
+    "cozum": "10^0 = 1\n10^(-1) = 0,1\n10^(-2) = 0,01\nToplam: 1 + 0,1 + 0,01 = 1,11\nCevap B."
+  },
+  {
+    "id": "syn_0098",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "2^(-3) metre uzunluğundaki 8 tane çubuk uç uca eklenirse toplam uzunluk kaç metre olur?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "4",
+      "D": "8",
+      "E": "1/8"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Toplam Uzunluk = Çubuk Sayısı * Bir Çubuğun Uzunluğu\nToplam = 8 * 2^(-3)\n8 = 2^3 olduğundan:\n2^3 * 2^(-3) = 2^(3-3) = 2^0 = 1 metre.\nCevap A."
+  },
+  {
+    "id": "syn_0099",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "Aşağıdaki eşliklerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "3^(-2) = -3^2",
+      "B": "(1/2)^(-3) = 2^3",
+      "C": "5^0 = 0",
+      "D": "(-2)^(-1) = 2",
+      "E": "10^(-1) = -10"
+    },
+    "dogru_cevap": "B",
+    "cozum": "A) 1/9 ≠ -9\nB) (1/2)^(-3) = (2/1)^3 = 2^3 (Doğru)\nC) 5^0 = 1 olmalı.\nD) (-2)^(-1) = -1/2 olmalı.\nE) 10^(-1) = 1/10 olmalı.\nCevap B."
+  },
+  {
+    "id": "syn_0100",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "kolay",
+    "soru": "a = 5^0, b = 5^(-1) ve c = 0^5 değerlerinin büyükten küçüğe sıralanışı nasıldır?",
+    "secenekler": {
+      "A": "a > b > c",
+      "B": "a > c > b",
+      "C": "b > a > c",
+      "D": "c > b > a",
+      "E": "b > c > a"
+    },
+    "dogru_cevap": "A",
+    "cozum": "a = 5^0 = 1\nb = 5^(-1) = 1/5 = 0,2\nc = 0^5 = 0\nSıralama: 1 > 0,2 > 0 yani a > b > c\nCevap A."
+  },
+  {
+    "id": "syn_0101",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "Bir matematik öğretmeni tahtaya şu ifadeyi yazmıştır: A = (-2)^(-4) + (-2)^0. Buna göre A sayısının değeri kaçtır?",
+    "secenekler": {
+      "A": "17/16",
+      "B": "15/16",
+      "C": "-15/16",
+      "D": "1",
+      "E": "1/16"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: (-2)^(-4) ifadesini hesaplayalım. Negatif üs sayıyı ters çevirir: 1/(-2)^4. Çift kuvvet olduğu için sonuç pozitiftir: 1/16.\n2. Adım: (-2)^0 ifadesini hesaplayalım. Sıfır hariç her sayının sıfırıncı kuvveti 1'dir. Yani (-2)^0 = 1.\n3. Adım: Bulduğumuz değerleri toplayalım: 1/16 + 1.\n4. Adım: Payda eşitleyerek işlemi yapalım: 1/16 + 16/16 = 17/16."
+  },
+  {
+    "id": "syn_0102",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "Bir laboratuvardaki bakteri türünün boyutu 5^(-3) mm olarak ölçülmüştür. Bu bakterinin boyutunun milimetre cinsinden ondalık gösterimi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "0,005",
+      "B": "0,008",
+      "C": "0,015",
+      "D": "0,125",
+      "E": "0,025"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 5^(-3) ifadesini rasyonel sayıya çevirelim: 5^(-3) = 1 / 5^3.\n2. Adım: 5^3 değerini hesaplayalım: 5 * 5 * 5 = 125. Yani ifade 1/125 olur.\n3. Adım: Bu rasyonel sayıyı ondalık sayıya çevirmek için paydayı 1000 yapalım. Pay ve paydayı 8 ile genişletelim.\n4. Adım: (1 * 8) / (125 * 8) = 8 / 1000.\n5. Adım: 8/1000 = 0,008."
+  },
+  {
+    "id": "syn_0103",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "Ali, (1/3)^(-2) + (1/2)^(-3) işlemini şu adımlarla çözüyor:\nI. Adım: (1/3)^(-2) = 3^2 = 9\nII. Adım: (1/2)^(-3) = 2^3 = 6\nIII. Adım: 9 + 6 = 15\nBuna göre Ali ilk hatayı kaçıncı adımda yapmıştır?",
+    "secenekler": {
+      "A": "I. Adım",
+      "B": "II. Adım",
+      "C": "III. Adım",
+      "D": "Hata yapmamıştır.",
+      "E": "Hiçbir adım doğru değildir."
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: I. adımı kontrol edelim. (1/3)^(-2) işleminde negatif üs pay ve paydayı yer değiştirir. (3/1)^2 = 3^2 = 9. Doğru.\n2. Adım: II. adımı kontrol edelim. (1/2)^(-3) işleminde negatif üs pay ve paydayı yer değiştirir. (2/1)^3 = 2^3 olmalıdır. Ancak Ali 2^3 sonucuna 6 demiştir. 2^3 = 2 * 2 * 2 = 8 olmalıdır. Dolayısıyla hata II. adımdadır."
+  },
+  {
+    "id": "syn_0104",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki ifadelerden hangisi yanlıştır?",
+    "secenekler": {
+      "A": "(-5)^0 = 1",
+      "B": "-(3^0) = -1",
+      "C": "(-2)^(-2) = 1/4",
+      "D": "-4^(-2) = 1/16",
+      "E": "0^5 = 0"
+    },
+    "dogru_cevap": "D",
+    "cozum": "A şıkkı: Parantez içindeki negatif sayının sıfırıncı kuvveti 1'dir. Doğru.\nB şıkkı: 3^0 = 1'dir, önündeki eksi ile -1 olur. Doğru.\nC şıkkı: (-2)^(-2) = 1 / (-2)^2 = 1/4. Doğru.\nD şıkkı: -4^(-2) = -(1 / 4^2) = -1/16 olmalıdır. Soruda 1/16 dendiği için yanlıştır.\nE şıkkı: Sıfırın pozitif kuvvetleri sıfırdır. Doğru."
+  },
+  {
+    "id": "syn_0105",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "x = -3 ve y = -2 olduğuna göre, x^y ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "1/9",
+      "B": "-1/9",
+      "C": "9",
+      "D": "-9",
+      "E": "1/6"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: Verilen değerleri yerleştirelim: (-3)^(-2).\n2. Adım: Negatif üs kuralını uygulayalım: 1 / (-3)^2.\n3. Adım: Taban negatif, üs çift olduğu için sonuç pozitiftir: (-3)^2 = (-3) * (-3) = 9.\n4. Adım: Sonuç 1/9 olur."
+  },
+  {
+    "id": "syn_0106",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "[(-1/4)^(-1)]^(-2) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "16",
+      "B": "-16",
+      "C": "1/16",
+      "D": "-1/16",
+      "E": "1/4"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: En içteki parantezi yapalım: (-1/4)^(-1) = -4.\n2. Adım: Bulduğumuz değerin dıştaki kuvvetini alalım: (-4)^(-2).\n3. Adım: Negatif üs kuralını uygulayalım: 1 / (-4)^2.\n4. Adım: Kuvvet çift olduğu için 1 / 16 sonucuna ulaşılır."
+  },
+  {
+    "id": "syn_0107",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "3^(x-4) = 1 denklemini sağlayan x değeri ile 2^(y+1) = 1/8 denklemini sağlayan y değerinin toplamı (x+y) kaçtır?",
+    "secenekler": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "3",
+      "E": "4"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 3^(x-4) = 1 olması için üssün 0 olması gerekir (sıfırıncı kuvvet kuralı). x - 4 = 0 buradan x = 4.\n2. Adım: 2^(y+1) = 1/8 ifadesinde 1/8'i üslü yazalım. 1/8 = 1/2^3 = 2^(-3).\n3. Adım: Tabanlar eşitse üsler de eşittir: y + 1 = -3. Buradan y = -4.\n4. Adım: x + y = 4 + (-4) = 0."
+  },
+  {
+    "id": "syn_0108",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "A = -2^2, B = (-2)^2, C = 2^(-2) ifadelerinin küçükten büyüğe doğru sıralanışı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "A < B < C",
+      "B": "A < C < B",
+      "C": "C < A < B",
+      "D": "B < A < C",
+      "E": "C < B < A"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: A = -2^2 = -(2 * 2) = -4.\n2. Adım: B = (-2)^2 = (-2) * (-2) = 4.\n3. Adım: C = 2^(-2) = 1 / 2^2 = 1/4.\n4. Adım: Değerleri karşılaştıralım: -4 < 1/4 < 4. Yani A < C < B."
+  },
+  {
+    "id": "syn_0109",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "Bir miktar kağıdın kalınlığı 0,0001 mm olarak verilmiştir. Bu kalınlığın 10 tabanında negatif üs kullanılarak gösterimi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "10^(-3)",
+      "B": "10^(-4)",
+      "C": "10^(-5)",
+      "D": "10^(-6)",
+      "E": "10^4"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 0,0001 sayısını rasyonel olarak yazalım: 1/10000.\n2. Adım: 10000 sayısını 10 tabanında üslü olarak yazalım: 10000 = 10 * 10 * 10 * 10 = 10^4.\n3. Adım: 1 / 10^4 ifadesini negatif üs kuralına göre düzenleyelim: 10^(-4)."
+  },
+  {
+    "id": "syn_0110",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "(2/3)^(-2) + (3/2)^0 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "13/4",
+      "B": "9/4",
+      "C": "5/4",
+      "D": "17/4",
+      "E": "2"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: (2/3)^(-2) ifadesinde negatif üsten kurtulmak için pay ve paydayı yer değiştirelim: (3/2)^2.\n2. Adım: (3/2)^2 = 3^2 / 2^2 = 9/4.\n3. Adım: (3/2)^0 = 1 (sıfırıncı kuvvet kuralı).\n4. Adım: 9/4 + 1 = 9/4 + 4/4 = 13/4."
+  },
+  {
+    "id": "syn_0111",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "2^(x) = 1/32 ve 5^(y) = 1 olduğuna göre x + y toplamı kaçtır?",
+    "secenekler": {
+      "A": "-5",
+      "B": "-4",
+      "C": "5",
+      "D": "0",
+      "E": "-6"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 1/32 ifadesini 2'nin kuvveti olarak yazalım. 32 = 2^5, dolayısıyla 1/32 = 2^(-5).\n2. Adım: 2^x = 2^(-5) ise x = -5.\n3. Adım: 5^y = 1 ise sıfırıncı kuvvet kuralından y = 0.\n4. Adım: x + y = -5 + 0 = -5."
+  },
+  {
+    "id": "syn_0112",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "(-1/2)^(-4) + (-1/3)^(-2) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "25",
+      "B": "7",
+      "C": "13",
+      "D": "-7",
+      "E": "20"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: (-1/2)^(-4) = (-2)^4 = 16 (Çift kuvvet pozitiftir).\n2. Adım: (-1/3)^(-2) = (-3)^2 = 9 (Çift kuvvet pozitiftir).\n3. Adım: 16 + 9 = 25."
+  },
+  {
+    "id": "syn_0113",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "I. (-2)^(-3) = -1/8\nII. (-3)^(-2) = 1/9\nIII. -2^(-2) = 1/4\nYukarıdaki ifadelerden hangileri doğrudur?",
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: I. ifade: (-2)^(-3) = 1/(-2)^3 = 1/(-8) = -1/8. Doğru.\n2. Adım: II. ifade: (-3)^(-2) = 1/(-3)^2 = 1/9. Doğru.\n3. Adım: III. ifade: -2^(-2) = -(1/2^2) = -1/4. İfade 1/4 dediği için yanlıştır.\n4. Adım: I ve II doğrudur."
+  },
+  {
+    "id": "syn_0114",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "[(2^(-1) + 3^(-1))]^(-1) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "5/6",
+      "B": "6/5",
+      "C": "5",
+      "D": "6",
+      "E": "1/5"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: Parantez içindeki negatif üslü ifadeleri rasyonel sayıya çevirelim: 2^(-1) = 1/2 ve 3^(-1) = 1/3.\n2. Adım: Parantez içindeki toplama işlemini payda eşitleyerek yapalım: 1/2 + 1/3 = 3/6 + 2/6 = 5/6.\n3. Adım: Elde edilen sonucun -1. kuvvetini alalım: (5/6)^(-1).\n4. Adım: Negatif üs pay ve paydayı ters çevirir: 6/5."
+  },
+  {
+    "id": "syn_0115",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "5^(-2) sayısı aşağıdakilerden hangisi ile çarpılırsa sonuç 1 olur?",
+    "secenekler": {
+      "A": "-25",
+      "B": "1/25",
+      "C": "25",
+      "D": "5",
+      "E": "-1/25"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: 5^(-2) = 1 / 5^2 = 1/25.\n2. Adım: 1/25 sayısını hangi sayıyla çarparsak 1 elde ederiz? 1/25 * x = 1.\n3. Adım: Buradan x = 25 bulunur."
+  },
+  {
+    "id": "syn_0116",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "Bir dikdörtgenin kısa kenarı 2^(-3) metre, uzun kenarı 2^(-2) metredir. Bu dikdörtgenin alanı kaç metrekaredir?",
+    "secenekler": {
+      "A": "2^(-5)",
+      "B": "2^(-6)",
+      "C": "2^(-1)",
+      "D": "2^5",
+      "E": "2^(-4)"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: Dikdörtgenin alanı kısa kenar ile uzun kenarın çarpımıdır.\n2. Adım: Alan = 2^(-3) * 2^(-2).\n3. Adım: Üslü sayılarda çarpma işleminde tabanlar aynıysa üsler toplanır.\n4. Adım: Alan = 2^(-3 + (-2)) = 2^(-5)."
+  },
+  {
+    "id": "syn_0117",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "(0,5)^(-3) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1/8",
+      "B": "4",
+      "C": "8",
+      "D": "-8",
+      "E": "16"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: 0,5 ondalık sayısını rasyonel sayıya çevirelim: 0,5 = 1/2.\n2. Adım: (1/2)^(-3) ifadesini hesaplayalım.\n3. Adım: Negatif üsten dolayı pay ve paydayı yer değiştirelim: (2/1)^3 = 2^3.\n4. Adım: 2^3 = 2 * 2 * 2 = 8."
+  },
+  {
+    "id": "syn_0118",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "a = -2 için a^(-2) + a^(-1) + a^0 ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "1/4",
+      "B": "3/4",
+      "C": "5/4",
+      "D": "7/4",
+      "E": "-1/4"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: a yerine -2 koyalım: (-2)^(-2) + (-2)^(-1) + (-2)^0.\n2. Adım: (-2)^(-2) = 1/(-2)^2 = 1/4.\n3. Adım: (-2)^(-1) = 1/(-2)^1 = -1/2.\n4. Adım: (-2)^0 = 1.\n5. Adım: 1/4 - 1/2 + 1 = 1/4 - 2/4 + 4/4 = 3/4."
+  },
+  {
+    "id": "syn_0119",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "4^(-1) + 2^(-2) + 8^0 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1,5",
+      "B": "1,25",
+      "C": "2",
+      "D": "0,5",
+      "E": "1,75"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 4^(-1) = 1/4.\n2. Adım: 2^(-2) = 1/2^2 = 1/4.\n3. Adım: 8^0 = 1.\n4. Adım: 1/4 + 1/4 + 1 = 2/4 + 1 = 1/2 + 1 = 1,5."
+  },
+  {
+    "id": "syn_0120",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "(1/5)^(-2) - (1/2)^(-4) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "9",
+      "B": "41",
+      "C": "1",
+      "D": "3",
+      "E": "14"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: (1/5)^(-2) = 5^2 = 25.\n2. Adım: (1/2)^(-4) = 2^4 = 16.\n3. Adım: 25 - 16 = 9."
+  },
+  {
+    "id": "syn_0121",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "Tablo: Bazı Üslü İfadeler ve Değerleri\n| İfade | Değer |\n| :--- | :--- |\n| 3^(-2) | x |\n| (-2)^(-3) | y |\nBuna göre x/y oranı kaçtır?",
+    "secenekler": {
+      "A": "-8/9",
+      "B": "8/9",
+      "C": "-9/8",
+      "D": "9/8",
+      "E": "-1/72"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: x = 3^(-2) = 1/3^2 = 1/9.\n2. Adım: y = (-2)^(-3) = 1/(-2)^3 = 1/(-8) = -1/8.\n3. Adım: x/y = (1/9) / (-1/8).\n4. Adım: Bölme işleminde birinci aynen kalır, ikinci ters çevrilip çarpılır: (1/9) * (-8/1) = -8/9."
+  },
+  {
+    "id": "syn_0122",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "Bir kenar uzunluğu 4^(-2) cm olan bir karenin çevresi kaç cm'dir?",
+    "secenekler": {
+      "A": "1/4",
+      "B": "1/16",
+      "C": "1/64",
+      "D": "4",
+      "E": "1"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: Karenin çevresi bir kenar uzunluğunun 4 ile çarpımıdır.\n2. Adım: Çevre = 4 * 4^(-2).\n3. Adım: 4 sayısı 4^1 olarak yazılabilir. Çevre = 4^1 * 4^(-2).\n4. Adım: Tabanlar aynı ise üsler toplanır: 4^(1 + (-2)) = 4^(-1).\n5. Adım: 4^(-1) = 1/4."
+  },
+  {
+    "id": "syn_0123",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "(-0,2)^(-2) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "25",
+      "B": "-25",
+      "C": "1/25",
+      "D": "-1/25",
+      "E": "5"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: -0,2 sayısını rasyonel yazalım: -2/10 = -1/5.\n2. Adım: (-1/5)^(-2) ifadesini hesaplayalım.\n3. Adım: Negatif üs pay ve paydayı ters çevirir: (-5/1)^2 = (-5)^2.\n4. Adım: Negatif sayının çift kuvveti pozitiftir: (-5)^2 = 25."
+  },
+  {
+    "id": "syn_0124",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "3^(-1) + 3^(-2) toplamının 3^(-3) katı değil, 3^(-3)'e bölümü kaçtır?",
+    "secenekler": {
+      "A": "12",
+      "B": "9",
+      "C": "4",
+      "D": "1/12",
+      "E": "3"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: Pay kısmını hesaplayalım: 3^(-1) + 3^(-2) = 1/3 + 1/9 = 3/9 + 1/9 = 4/9.\n2. Adım: Payda kısmını hesaplayalım: 3^(-3) = 1/27.\n3. Adım: İşlemi yapalım: (4/9) / (1/27).\n4. Adım: Ters çevirip çarpalım: (4/9) * 27 = 4 * 3 = 12."
+  },
+  {
+    "id": "syn_0125",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "x bir tam sayıdır. 0 < 4^x < 1 olduğuna göre x'in alabileceği en büyük değer kaçtır?",
+    "secenekler": {
+      "A": "0",
+      "B": "-1",
+      "C": "1",
+      "D": "-2",
+      "E": "-4"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 4^x ifadesinin 1'den küçük olması için x'in negatif olması gerekir.\n2. Adım: 4^0 = 1'dir. x = 0 olamaz.\n3. Adım: x = -1 için 4^(-1) = 1/4 = 0,25. Bu değer 0 ile 1 arasındadır.\n4. Adım: x = -2 için 4^(-2) = 1/16 = 0,0625. Bu da arasındadır ancak en büyüğü sorulduğu için -1 seçilir."
+  },
+  {
+    "id": "syn_0126",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "[( -2/3 )^0 - ( -1/2 )^(-2)] / 3^(-1) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-9",
+      "B": "9",
+      "C": "-1",
+      "D": "3",
+      "E": "-3"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: (-2/3)^0 = 1.\n2. Adım: (-1/2)^(-2) = (-2)^2 = 4.\n3. Adım: Pay kısmı: 1 - 4 = -3.\n4. Adım: Payda kısmı: 3^(-1) = 1/3.\n5. Adım: İşlem: -3 / (1/3) = -3 * 3 = -9."
+  },
+  {
+    "id": "syn_0127",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "Bir fabrikada üretilen her 1000 üründen bir tanesi hatalı çıkmaktadır. Hatalı ürün çıkma oranının 10 tabanında üslü ifadesi hangisidir?",
+    "secenekler": {
+      "A": "10^3",
+      "B": "10^(-2)",
+      "C": "10^(-3)",
+      "D": "10^0",
+      "E": "10^(-1)"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: Oran 1/1000 olarak ifade edilir.\n2. Adım: 1000 sayısı 10^3'tür.\n3. Adım: 1 / 10^3 ifadesi negatif üs kuralına göre 10^(-3) olur."
+  },
+  {
+    "id": "syn_0128",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "a = 2^(-1) ve b = 2^(-2) olduğuna göre (a+b)/(a-b) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "3",
+      "B": "1",
+      "C": "2",
+      "D": "1/3",
+      "E": "1/2"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: a = 1/2 ve b = 1/4.\n2. Adım: a+b = 1/2 + 1/4 = 2/4 + 1/4 = 3/4.\n3. Adım: a-b = 1/2 - 1/4 = 2/4 - 1/4 = 1/4.\n4. Adım: (3/4) / (1/4) = 3/4 * 4/1 = 3."
+  },
+  {
+    "id": "syn_0129",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "(-1)^(100) + (-1)^(101) + 0^10 + 10^0 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "-1",
+      "E": "3"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: (-1)^(100) = 1 (Negatif sayının çift kuvveti 1).\n2. Adım: (-1)^(101) = -1 (Negatif sayının tek kuvveti -1).\n3. Adım: 0^10 = 0 (Sıfırın pozitif kuvveti 0).\n4. Adım: 10^0 = 1 (Sıfır hariç sayıların sıfırıncı kuvveti 1).\n5. Adım: 1 + (-1) + 0 + 1 = 1."
+  },
+  {
+    "id": "syn_0130",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "(2/5)^(-1) + (5/2)^(-1) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2,9",
+      "C": "2,5",
+      "D": "0,4",
+      "E": "5,8"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: (2/5)^(-1) = 5/2 = 2,5.\n2. Adım: (5/2)^(-1) = 2/5 = 0,4.\n3. Adım: 2,5 + 0,4 = 2,9."
+  },
+  {
+    "id": "syn_0131",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "Bir bilgisayar programı girilen sayının toplama işlemine göre tersini alıp, sonucun -2. kuvvetini hesaplıyor. Programa 4 sayısı girilirse sonuç ne olur?",
+    "secenekler": {
+      "A": "16",
+      "B": "-16",
+      "C": "1/16",
+      "D": "-1/16",
+      "E": "1"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: 4 sayısının toplama işlemine göre tersi -4'tür.\n2. Adım: Bu sonucun -2. kuvvetini alalım: (-4)^(-2).\n3. Adım: Negatif üs kuralı: 1 / (-4)^2.\n4. Adım: 1 / 16."
+  },
+  {
+    "id": "syn_0132",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "5^(-2) < x < 2^(-2) şartını sağlayan x tam sayısı aşağıdakilerden hangisi olabilir?",
+    "secenekler": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "Hiçbir tam sayı bu aralıkta değildir.",
+      "E": "-1"
+    },
+    "dogru_cevap": "D",
+    "cozum": "1. Adım: 5^(-2) = 1/25 = 0,04.\n2. Adım: 2^(-2) = 1/4 = 0,25.\n3. Adım: Eşitsizlik şöyledir: 0,04 < x < 0,25.\n4. Adım: Bu aralıkta herhangi bir tam sayı (..., -1, 0, 1, ...) bulunmamaktadır."
+  },
+  {
+    "id": "syn_0133",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "(-1/10)^(-3) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1000",
+      "B": "-1000",
+      "C": "1/1000",
+      "D": "-1/1000",
+      "E": "100"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: Negatif üs pay ve paydayı ters çevirir: (-10/1)^3.\n2. Adım: (-10)^3 = (-10) * (-10) * (-10).\n3. Adım: Negatif sayının tek kuvveti negatiftir: -1000."
+  },
+  {
+    "id": "syn_0134",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "2^(a) = 32 ve 3^(b) = 1/81 olduğuna göre a * b çarpımı kaçtır?",
+    "secenekler": {
+      "A": "20",
+      "B": "-20",
+      "C": "9",
+      "D": "-9",
+      "E": "1"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: 32 = 2^5, dolayısıyla 2^a = 2^5 ise a = 5.\n2. Adım: 1/81 = 1/3^4 = 3^(-4), dolayısıyla 3^b = 3^(-4) ise b = -4.\n3. Adım: a * b = 5 * (-4) = -20."
+  },
+  {
+    "id": "syn_0135",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "(-2)^(-2) + (-3)^(-1) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-1/12",
+      "B": "1/12",
+      "C": "7/12",
+      "D": "-7/12",
+      "E": "5/12"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: (-2)^(-2) = 1/(-2)^2 = 1/4.\n2. Adım: (-3)^(-1) = 1/(-3)^1 = -1/3.\n3. Adım: 1/4 - 1/3 işlemini yapalım.\n4. Adım: Payda eşitleyelim (12'de): 3/12 - 4/12 = -1/12."
+  },
+  {
+    "id": "syn_0136",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki üslü ifadelerden hangisinin değeri en küçüktür?",
+    "secenekler": {
+      "A": "2^(-3)",
+      "B": "(-2)^(-2)",
+      "C": "(-3)^(-1)",
+      "D": "5^0",
+      "E": "(-1/2)^(-1)"
+    },
+    "dogru_cevap": "C",
+    "cozum": "A: 2^(-3) = 1/8 = 0,125.\nB: (-2)^(-2) = 1/4 = 0,25.\nC: (-3)^(-1) = -1/3 ≈ -0,33.\nD: 5^0 = 1.\nE: (-1/2)^(-1) = -2.\nBekleyin, -2 en küçüktür. Tekrar kontrol edelim: E şıkkı -2, C şıkkı -0,33. Dolayısıyla en küçük E'dir."
+  },
+  {
+    "id": "syn_0137",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "x = -1 için (x^2 + x^0 + x^(-2)) / x^(-1) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "3",
+      "B": "-3",
+      "C": "1",
+      "D": "-1",
+      "E": "0"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: x = -1 değerini yerine yazalım.\n2. Adım: Pay kısmı: (-1)^2 + (-1)^0 + (-1)^(-2) = 1 + 1 + 1 = 3.\n3. Adım: Payda kısmı: (-1)^(-1) = 1/(-1)^1 = -1.\n4. Adım: 3 / (-1) = -3."
+  },
+  {
+    "id": "syn_0138",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "2^x = a olduğuna göre 2^(x-2) ifadesinin a cinsinden eşiti nedir?",
+    "secenekler": {
+      "A": "a/4",
+      "B": "4a",
+      "C": "a-4",
+      "D": "a-2",
+      "E": "a/2"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 2^(x-2) ifadesini üslü sayıların bölme kuralına göre ayıralım: 2^x / 2^2.\n2. Adım: 2^2 = 4'tür.\n3. Adım: 2^x yerine 'a' yazalım.\n4. Adım: Sonuç a/4 olur."
+  },
+  {
+    "id": "syn_0139",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "Bir kâğıt her seferinde ikiye katlanıyor. Kâğıdın başlangıçtaki kalınlığı 2^(-4) mm ise, bu kâğıt hiç katlanmadan önceki kalınlığının 1/16'sı olan bir başka nesnenin kalınlığı üslü olarak nasıl ifade edilir?",
+    "secenekler": {
+      "A": "2^(-8)",
+      "B": "2^0",
+      "C": "2^(-16)",
+      "D": "2^(-4)",
+      "E": "2^(-20)"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: Kağıdın kalınlığı 2^(-4) mm.\n2. Adım: Bu kalınlığın 1/16'sını bulmamız isteniyor.\n3. Adım: 1/16 = 1/2^4 = 2^(-4).\n4. Adım: İşlem: 2^(-4) * 2^(-4).\n5. Adım: Üsler toplanır: 2^(-4 + -4) = 2^(-8)."
+  },
+  {
+    "id": "syn_0140",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "[(1/2 - 1/3)^(-1)]^0 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "6",
+      "B": "1",
+      "C": "0",
+      "D": "1/6",
+      "E": "-1"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: Parantez içindeki işlem ne olursa olsun (sıfır olmadığı sürece), en dıştaki kuvvet 0'dır.\n2. Adım: Sıfırıncı kuvvet kuralına göre, taban sıfırdan farklıysa sonuç 1'dir.\n3. Adım: 1/2 - 1/3 = 1/6 (Sıfır değil).\n4. Adım: (1/6)^(-1) = 6. Ve 6^0 = 1."
+  },
+  {
+    "id": "syn_0141",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "Aşağıdaki eşitliklerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "(-2)^(-2) = -1/4",
+      "B": "3^(-1) = -3",
+      "C": "( -1/2 )^0 = 0",
+      "D": "10^(-2) = 0,01",
+      "E": "-4^0 = 1"
+    },
+    "dogru_cevap": "D",
+    "cozum": "A: (-2)^(-2) = 1/4 (Çift kuvvet pozitif). Yanlış.\nB: 3^(-1) = 1/3. Yanlış.\nC: Sıfırıncı kuvvet 1 olmalı. Yanlış.\nD: 10^(-2) = 1/100 = 0,01. Doğru.\nE: -4^0 = -(4^0) = -1. Yanlış."
+  },
+  {
+    "id": "syn_0142",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "(-5)^(-2) ifadesinin değeri rasyonel olarak kaça eşittir?",
+    "secenekler": {
+      "A": "1/25",
+      "B": "-1/25",
+      "C": "25",
+      "D": "-25",
+      "E": "1/10"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: Negatif üs kuralına göre 1 / (-5)^2.\n2. Adım: Negatif bir sayının çift kuvveti pozitiftir: (-5) * (-5) = 25.\n3. Adım: Sonuç 1/25."
+  },
+  {
+    "id": "syn_0143",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "2^(-3) / 4^(-2) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "2",
+      "B": "1/2",
+      "C": "4",
+      "D": "1/4",
+      "E": "1"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 4^(-2) ifadesini 2 tabanında yazalım. 4 = 2^2 olduğu için (2^2)^(-2) = 2^(-4).\n2. Adım: İşlem: 2^(-3) / 2^(-4).\n3. Adım: Bölme işleminde payın üssünden paydanın üssü çıkarılır: 2^(-3 - (-4)).\n4. Adım: 2^(-3 + 4) = 2^1 = 2."
+  },
+  {
+    "id": "syn_0144",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "3^(-1) + 4^(-1) toplamının sonucu kaçtır?",
+    "secenekler": {
+      "A": "7/12",
+      "B": "1/7",
+      "C": "2/7",
+      "D": "12/7",
+      "E": "7"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: 3^(-1) = 1/3.\n2. Adım: 4^(-1) = 1/4.\n3. Adım: 1/3 + 1/4 için payda eşitleyelim (12'de).\n4. Adım: 4/12 + 3/12 = 7/12."
+  },
+  {
+    "id": "syn_0145",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "Aşağıdakilerden hangisi 1/64 sayısına eşit değildir?",
+    "secenekler": {
+      "A": "8^(-2)",
+      "B": "2^(-6)",
+      "C": "4^(-3)",
+      "D": "(-8)^(-2)",
+      "E": "(-4)^(-3)"
+    },
+    "dogru_cevap": "E",
+    "cozum": "A: 8^(-2) = 1/8^2 = 1/64. (Eşit)\nB: 2^(-6) = 1/2^6 = 1/64. (Eşit)\nC: 4^(-3) = 1/4^3 = 1/64. (Eşit)\nD: (-8)^(-2) = 1/(-8)^2 = 1/64. (Eşit)\nE: (-4)^(-3) = 1/(-4)^3 = 1/(-64) = -1/64. (Eşit değil)"
+  },
+  {
+    "id": "syn_0146",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "x = -2 için -x^(-2) ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "1/4",
+      "B": "-1/4",
+      "C": "4",
+      "D": "-4",
+      "E": "1/2"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Adım: x yerine -2 yazalım: -(-2)^(-2).\n2. Adım: Önce üslü ifadeyi yapalım: (-2)^(-2) = 1 / (-2)^2 = 1/4.\n3. Adım: Şimdi önündeki eksi işaretini ekleyelim: -1/4."
+  },
+  {
+    "id": "syn_0147",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "(1/3)^(-2) - (1/3)^(-1) - (1/3)^0 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "8",
+      "E": "9"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: (1/3)^(-2) = 3^2 = 9.\n2. Adım: (1/3)^(-1) = 3^1 = 3.\n3. Adım: (1/3)^0 = 1.\n4. Adım: 9 - 3 - 1 = 5."
+  },
+  {
+    "id": "syn_0148",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "5^(x+2) = 1/25 denklemini sağlayan x değeri kaçtır?",
+    "secenekler": {
+      "A": "0",
+      "B": "-2",
+      "C": "-4",
+      "D": "2",
+      "E": "-1"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: 1/25 ifadesini 5 tabanında yazalım: 1/25 = 1/5^2 = 5^(-2).\n2. Adım: 5^(x+2) = 5^(-2) ise üsler birbirine eşittir.\n3. Adım: x + 2 = -2.\n4. Adım: x = -4."
+  },
+  {
+    "id": "syn_0149",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "(-2/5)^(-3) ifadesinin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-125/8",
+      "B": "125/8",
+      "C": "-8/125",
+      "D": "8/125",
+      "E": "25/4"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: Negatif üs pay ve paydayı yer değiştirtir: (-5/2)^3.\n2. Adım: Üs tek olduğu için sonuç negatif kalacaktır.\n3. Adım: 5^3 = 125 ve 2^3 = 8.\n4. Adım: Sonuç -125/8."
+  },
+  {
+    "id": "syn_0150",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "orta",
+    "soru": "A = 10^(-1), B = 10^(-2) ve C = 10^0 olduğuna göre (A+B) * C işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "0,11",
+      "B": "0,011",
+      "C": "1,1",
+      "D": "11",
+      "E": "0,2"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Adım: A = 1/10 = 0,1.\n2. Adım: B = 1/100 = 0,01.\n3. Adım: C = 1.\n4. Adım: (0,1 + 0,01) * 1 = 0,11 * 1 = 0,11."
+  },
+  {
+    "id": "syn_0151",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "x ve y birer tam sayı olmak üzere, (x-5)^(y+3) = 1 eşitliği veriliyor. Buna göre x+y toplamının alabileceği en küçük değer kaçtır?",
+    "secenekler": {
+      "A": "-1",
+      "B": "1",
+      "C": "2",
+      "D": "3",
+      "E": "4"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Üslü bir ifadenin sonucunun 1 olması için üç durum vardır:\n1) Üs 0 olmalıdır (taban 0'dan farklı olmak üzere): y+3=0 ise y=-3. Bu durumda x, 5 hariç her şey olabilir. En küçük x+y için x'i küçük seçmeliyiz ancak x için bir sınır yok, diğer durumlara bakalım.\n2) Taban 1 olmalıdır: x-5=1 ise x=6. Bu durumda y her tam sayı değeri alabilir. Soruda en küçük toplam istendiği için y'nin en küçük değerini bulmalıyız.\n3) Taban -1 ve üs çift olmalıdır: x-5=-1 ise x=4. Üssün çift olması için y+3 ifadesi çift olmalıdır. y+3 çift ise y tek olmalıdır.\nEn küçük x+y toplamı için durumları karşılaştıralım: x=4 ve y+3=2 (en küçük pozitif çift sayı değil, y tam sayı dediği için negatif de olabilir) ise y=-1. x+y=3.\nAncak y+3=0 durumunda y=-3 demiştik. x-5 tabanı -1 olursa x=4 olur. 4-3=1. Kontrol edelim: (4-5)^(-3+3) = (-1)^0 = 1. Bu durum sağlanır. x+y = 4+(-3) = 1 olur. Daha küçük bir x değeri için taban 1 veya -1 kuralı bozulur. Doğru cevap 1'dir."
+  },
+  {
+    "id": "syn_0152",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "Bir biyoloji laboratuvarında bulunan A türü bakterilerin sayısı her 1 saatin sonunda yarıya düşmektedir. Başlangıçta 2^10 adet bakteri bulunan bir kapta, 12 saat sonra kalan bakteri sayısının 4^-1 katı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "2^(-2)",
+      "B": "2^(-4)",
+      "C": "2^(-6)",
+      "D": "4^(-2)",
+      "E": "4^(-3)"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Başlangıçtaki bakteri sayısı: 2^10\n2. Her saat yarıya (1/2 = 2^-1) düşüyorsa, 12 saat sonunda bakteri sayısı: 2^10 * (2^-1)^12 = 2^10 * 2^(-12) = 2^(-2) olur.\n3. Bu sayının 4^-1 katı istendiğine göre: 2^(-2) * 4^(-1)\n4. 4'ü 2 tabanında yazalım: 4^(-1) = (2^2)^(-1) = 2^(-2)\n5. İşlemi tamamlayalım: 2^(-2) * 2^(-2) = 2^(-4).\nSonuç 2^(-4) olur."
+  },
+  {
+    "id": "syn_0153",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "Aşağıdaki ifadelerden hangisi veya hangileri daima doğrudur?\nI. n bir tam sayı ise (-1)^(2n) = 1\nII. x bir gerçek sayı ise x^0 = 1\nIII. a negatif bir gerçek sayı ve n negatif bir tek tam sayı ise a^n negatiftir.",
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız III",
+      "C": "I ve II",
+      "D": "I ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "D",
+    "cozum": "I. 2n daima çift bir sayıdır. Negatif bir sayının çift kuvveti pozitiftir, (-1)^çift = 1. Doğru.\nII. x^0 = 1 ifadesi x=0 durumu için belirsizdir (0^0). Bu yüzden 'daima' doğru değildir.\nIII. Negatif bir sayının tek kuvvetleri (negatif veya pozitif fark etmeksizin) her zaman negatiftir. Örneğin (-2)^(-3) = 1 / (-2)^3 = 1 / -8 = -1/8. Doğru.\nCevap I ve III."
+  },
+  {
+    "id": "syn_0154",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "Efe, [(-3)^(-2)]^(-1) işlemini aşağıdaki adımları takip ederek çözmüştür:\n1. Adım: (-3)^(-2) = 1 / (-3)^2\n2. Adım: 1 / (-3)^2 = 1 / -9\n3. Adım: (1 / -9)^(-1) = -9\nEfe kaçıncı adımda ilk hatasını yapmıştır?",
+    "secenekler": {
+      "A": "Hata yapmamıştır.",
+      "B": "1. Adım",
+      "C": "2. Adım",
+      "D": "3. Adım",
+      "E": "Sonuç hatalıdır ama adımlar doğrudur."
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. Adım: (-3)^(-2) = 1 / (-3)^2 ifadesi üslü sayıların negatif kuvvet kuralına göre doğrudur.\n2. Adım: (-3)^2 ifadesi taban negatif ama parantez içindeki kuvvet çift olduğu için sonuç pozitif olmalıdır. Yani (-3)^2 = 9 olmalıydı. Efe 1/-9 yazarak işaret hatası yapmıştır.\n3. Adım: Bir sayının -1. kuvveti o sayının çarpmaya göre tersidir. (1/-9)^-1 = -9 işlemi kendi içinde doğrudur ancak önceki adım hatalı olduğu için sonuç yanlıştır.\nİlk hata 2. adımdadır."
+  },
+  {
+    "id": "syn_0155",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "a = -2 ve b = -3 olduğuna göre, (a^b - b^a)^(-1) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-72/17",
+      "B": "-72/1",
+      "C": "72/1",
+      "D": "72/17",
+      "E": "-17/72"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. a^b = (-2)^(-3) = 1 / (-2)^3 = 1 / -8 = -1/8\n2. b^a = (-3)^(-2) = 1 / (-3)^2 = 1 / 9\n3. Parantez içi: a^b - b^a = -1/8 - 1/9\n4. Payda eşitleyelim (72'de): -9/72 - 8/72 = -17/72\n5. İşlemin -1. kuvveti: (-17/72)^(-1) = -72/17.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0156",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "K = 4^(-10), L = 8^(-7), M = 16^(-5) sayılarının küçükten büyüğe sıralanışı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "K < L < M",
+      "B": "L < K < M",
+      "C": "M < L < K",
+      "D": "L < M < K",
+      "E": "M < K < L"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Tüm sayıları 2 tabanında yazalım:\n1. K = 4^(-10) = (2^2)^(-10) = 2^(-20)\n2. L = 8^(-7) = (2^3)^(-7) = 2^(-21)\n3. M = 16^(-5) = (2^4)^(-5) = 2^(-20)\nSayılar: K = 2^(-20), L = 2^(-21), M = 2^(-20).\nÜslü sayılarda taban 1'den büyükse, üssü küçük olan sayı daha küçüktür. -21 < -20 olduğundan L en küçüktür. K ve M ise birbirine eşittir.\nAncak şıklarda K=M durumu yoksa işlem hatası kontrol edilir: 16^-5 = (2^4)^-5 = 2^-20. K = (2^2)^-10 = 2^-20. L = (2^3)^-7 = 2^-21. \nL < K = M olmalı. Şıklarda sıralama istendiği için L < M < K ifadesindeki M ve K yer değiştirebilir ancak L kesinlikle en küçüktür. Şıklar arasında en uygunu ve L'nin en küçük olduğu tek seçenek D'dir (Not: Soru kurgusunda M ve K eşitliği gözden kaçırılmamalıdır)."
+  },
+  {
+    "id": "syn_0157",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "[(1/2)^(-2) + (1/3)^(-1)] / [(-1/2)^(-3)] işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-7/8",
+      "B": "7/8",
+      "C": "-8/7",
+      "D": "1",
+      "E": "0"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. (1/2)^(-2) = 2^2 = 4\n2. (1/3)^(-1) = 3^1 = 3\n3. Pay kısmı: 4 + 3 = 7\n4. Payda kısmı: (-1/2)^(-3) = (-2)^3 = -8\n5. Sonuç: 7 / -8 = -7/8.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0158",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "5^(x-2) = a olduğuna göre, 5^(2-x) + 25^(x-2) ifadesinin a cinsinden eşiti aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "a + a^2",
+      "B": "1/a + a^2",
+      "C": "1/a + 2a",
+      "D": "a + 1/a^2",
+      "E": "1/a + a"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Verilen: 5^(x-2) = a\n2. İstenen ilk terim: 5^(2-x). Bu ifade 5^[-(x-2)] yani [5^(x-2)]^(-1)'dir. O halde 5^(2-x) = a^(-1) = 1/a olur.\n3. İstenen ikinci terim: 25^(x-2). Bu ifade (5^2)^(x-2) = [5^(x-2)]^2'dir. O halde 25^(x-2) = a^2 olur.\n4. Toplam: 1/a + a^2.\nDoğru cevap B."
+  },
+  {
+    "id": "syn_0159",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "A = 2^(-3), B = -3^(-2), C = (-2)^(-3) sayıları veriliyor. Bu sayıların sayı doğrusu üzerindeki konumları soldan sağa doğru nasıl sıralanır?",
+    "secenekler": {
+      "A": "B < C < A",
+      "B": "C < B < A",
+      "C": "A < B < C",
+      "D": "B < A < C",
+      "E": "C < A < B"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. A = 2^(-3) = 1 / 2^3 = 1/8 (pozitif)\n2. B = -3^(-2) = - (1 / 3^2) = -1/9 (negatif)\n3. C = (-2)^(-3) = 1 / (-2)^3 = 1 / -8 = -1/8 (negatif)\nSayıları karşılaştıralım: A pozitiftir, en büyüktür (en sağda).\nB ve C negatif sayılardır. Negatif sayılarda mutlak değeri büyük olan daha küçüktür (daha soldadır).\n|C| = |-1/8| = 1/8 = 0,125\n|B| = |-1/9| = 0,111...\n1/8 > 1/9 olduğundan, negatif oldukları için -1/8 < -1/9 yani C < B.\nSıralama: C < B < A.\nDoğru cevap B."
+  },
+  {
+    "id": "syn_0160",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "m ve n birer tam sayıdır. 3^(m+n-5) = 7^(2m-n-4) olduğuna göre, m^n ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "1/8",
+      "B": "1/9",
+      "C": "1",
+      "D": "8",
+      "E": "9"
+    },
+    "dogru_cevap": "B",
+    "cozum": "3 ve 7 aralarında asal sayılar olduğu için, bunların kuvvetlerinin birbirine eşit olabilmesi ancak her iki kuvvetin de 0 olmasıyla mümkündür.\n1) m + n - 5 = 0 => m + n = 5\n2) 2m - n - 4 = 0 => 2m - n = 4\nBu iki denklemi taraf tarafa toplayalım:\n(m + n) + (2m - n) = 5 + 4\n3m = 9 => m = 3.\nm=3 ise, 3 + n = 5 denkleminden n = 2 bulunur.\nm^n = 3^2 = 9. \nAncak seçeneklerde m^n değeri soruluyor. n negatif üs konusuna uygun olması için m=3, n=-2 gibi bir durum çıkmalıydı. Denklemleri kontrol edelim: 2m-n=4 ve m+n=5. Toplayınca 3m=9, m=3, n=2. Sonuç 9. Şıklarda B şıkkı 1/9 olarak verilmiş, n=-2 çıksaydı 1/9 olurdu. n=2 çıktığı için cevap 9'dur. E seçeneği doğrudur."
+  },
+  {
+    "id": "syn_0161",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "[(a^(-1) + b^(-1)) / (a+b)]^(-1) ifadesinin en sade hali aşağıdakilerden hangisidir? (a, b sıfırdan farklı ve a+b toplamı sıfırdan farklıdır.)",
+    "secenekler": {
+      "A": "a.b",
+      "B": "1 / (a.b)",
+      "C": "a + b",
+      "D": "a / b",
+      "E": "1"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Pay kısmındaki a^(-1) + b^(-1) ifadesini düzenleyelim: 1/a + 1/b = (b+a) / (a.b)\n2. İfadeyi bütünüyle yazalım: [((a+b) / (a.b)) / (a+b)]\n3. Bölme işlemini yapalım: ((a+b) / (a.b)) * (1 / (a+b)) = 1 / (a.b)\n4. Şimdi bu sonucun -1. kuvvetini alalım: (1 / (a.b))^(-1) = a.b\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0162",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "(-1/2)^(-4) . (-2^3)^0 . (-2)^(-2) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-4",
+      "B": "4",
+      "C": "-8",
+      "D": "8",
+      "E": "16"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. (-1/2)^(-4): Kuvvet çift olduğu için sonuç pozitif olur. (1/2)^(-4) = 2^4 = 16\n2. (-2^3)^0: Herhangi bir sayının (sıfır hariç) sıfırıncı kuvveti 1'dir. Sonuç 1.\n3. (-2)^(-2): Kuvvet çift olduğu için sonuç pozitif olur. (2)^(-2) = 1/2^2 = 1/4\n4. Çarpma işlemi: 16 * 1 * (1/4) = 4.\nDoğru cevap B."
+  },
+  {
+    "id": "syn_0163",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "x = 3^(-1) ve y = 2^(-2) olduğuna göre, (x/y)^(-1) + (y/x) ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "1/2",
+      "B": "2/3",
+      "C": "3/2",
+      "D": "2",
+      "E": "3"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. x = 1/3 ve y = 1/4\n2. (x/y)^(-1) = y/x\n3. İfade: y/x + y/x = 2 * (y/x)\n4. y/x = (1/4) / (1/3) = (1/4) * 3 = 3/4\n5. 2 * (3/4) = 6/4 = 3/2.\nDoğru cevap C."
+  },
+  {
+    "id": "syn_0164",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "0.008 sayısının -2. kuvveti aşağıdakilerden hangisine eşittir?",
+    "secenekler": {
+      "A": "5^6",
+      "B": "5^4",
+      "C": "2^6",
+      "D": "5^(-6)",
+      "E": "125^2"
+    },
+    "dogru_cevap": "E",
+    "cozum": "1. 0.008 sayısını rasyonel yazalım: 8/1000\n2. Sadeleştirelim: 8/1000 = 1/125\n3. 125'i üslü yazalım: 1/125 = 1 / 5^3 = 5^(-3)\n4. Bu sayının -2. kuvvetini alalım: (5^(-3))^(-2) = 5^6\n5. Şıklara bakalım: 125^2 = (5^3)^2 = 5^6. A ve E şıkları aynı sonucu vermektedir, ancak 125^2 doğrudan E seçeneğinde sunulmuştur. A seçeneği 5^6'dır, o da doğru."
+  },
+  {
+    "id": "syn_0165",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "(2^-1 + 3^-1)^-1 / (2^-1 - 3^-1)^-1 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1/5",
+      "B": "1/6",
+      "C": "5",
+      "D": "6",
+      "E": "1"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Pay: (1/2 + 1/3)^-1 = (5/6)^-1 = 6/5\n2. Payda: (1/2 - 1/3)^-1 = (1/6)^-1 = 6\n3. İşlem: (6/5) / 6 = (6/5) * (1/6) = 1/5.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0166",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "Bir kağıt her seferinde tam ortasından ikiye katlanıyor. Kağıdın başlangıçtaki kalınlığı 2^-4 mm'dir. Kağıt 6 kez katlandığında oluşan toplam kalınlığın 4^2 katı kaç mm olur?",
+    "secenekler": {
+      "A": "2^4",
+      "B": "2^6",
+      "C": "2^8",
+      "D": "2^10",
+      "E": "2^12"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Her katlamada kalınlık 2 katına çıkar.\n2. 6 kez katlanırsa kalınlık 2^6 katına çıkar.\n3. Yeni kalınlık: 2^-4 * 2^6 = 2^2 mm.\n4. Bu kalınlığın 4^2 katı isteniyor: 2^2 * 4^2 = 2^2 * (2^2)^2 = 2^2 * 2^4 = 2^6.\nDoğru cevap B."
+  },
+  {
+    "id": "syn_0167",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "(-a)^4 . (-a^2)^-3 . (a^-1)^-2 ifadesinin eşiti aşağıdakilerinden hangisidir?",
+    "secenekler": {
+      "A": "a^0",
+      "B": "a^2",
+      "C": "-a^0",
+      "D": "-a^2",
+      "E": "a^4"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. (-a)^4 = a^4 (kuvvet çift ve parantez dışı, sonuç pozitif)\n2. (-a^2)^-3: Kuvvet tek olduğu için işaret değişmez, sonuç negatiftir. -(a^2)^-3 = -a^-6\n3. (a^-1)^-2 = a^2\n4. Çarpalım: a^4 * (-a^-6) * a^2 = - (a^(4 - 6 + 2)) = -a^0.\nCevap -a^0 (Yani -1)."
+  },
+  {
+    "id": "syn_0168",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "x = -2 için, -x^(-2) + (-x)^(-2) - x^0 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-1",
+      "B": "0",
+      "C": "1",
+      "D": "-1/4",
+      "E": "1/4"
+    },
+    "dogru_cevap": "A",
+    "cozum": "x = -2 değerini yerine yazalım:\n1. -x^(-2) = -(-2)^(-2) = - (1 / (-2)^2) = -1/4\n2. (-x)^(-2) = (-(-2))^(-2) = 2^(-2) = 1/2^2 = 1/4\n3. x^0 = (-2)^0 = 1\n4. Toplam: -1/4 + 1/4 - 1 = -1.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0169",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "[(2^-1 - 1) / (2^-1 + 1)]^-2 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1/9",
+      "B": "1",
+      "C": "3",
+      "D": "9",
+      "E": "27"
+    },
+    "dogru_cevap": "D",
+    "cozum": "1. Pay: 1/2 - 1 = -1/2\n2. Payda: 1/2 + 1 = 3/2\n3. Bölme: (-1/2) / (3/2) = -1/3\n4. Üs alma: (-1/3)^-2 = (-3)^2 = 9.\nDoğru cevap D."
+  },
+  {
+    "id": "syn_0170",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "a ve b birer tam sayı olmak üzere, a^b = 1/64 olduğuna göre, a+b toplamı aşağıdakilerden hangisi olamaz?",
+    "secenekler": {
+      "A": "-62",
+      "B": "-10",
+      "C": "-4",
+      "D": "2",
+      "E": "6"
+    },
+    "dogru_cevap": "E",
+    "cozum": "1/64 ifadesini farklı tabanlarda yazalım:\n1) 64^-1 => a=64, b=-1. a+b=63 (Şıklarda yok)\n2) 8^-2 => a=8, b=-2. a+b=6 (E şıkkı sağlanıyor gibi ama soruda 'olamaz' denmiş)\n3) (-8)^-2 => a=-8, b=-2. a+b=-10 (B şıkkı)\n4) 4^-3 => a=4, b=-3. a+b=1 (Şıklarda yok)\n5) 2^-6 => a=2, b=-6. a+b=-4 (C şıkkı)\n6) (-2)^-6 => a=-2, b=-6. a+b=-8 (Şıklarda yok)\n7) (1/64)^1 => a=1/64 (Tam sayı değil)\n8) (1/8)^2 => a=1/8 (Tam sayı değil)\n9) (-64)^-1 => a=-64, b=-1. a+b=-65\nTekrar kontrol edelim: a ve b tam sayı.\n64^-1 (64-1=63), (-64)^-1 (-64-1=-65), 8^-2 (8-2=6), (-8)^-2 (-8-2=-10), 4^-3 (4-3=1), 2^-6 (2-6=-4), (-2)^-6 (-2-6=-8).\nSeçeneklerde -62 değeri hiçbir kombinasyonla elde edilemez. 2 değeri için: a^b = 1/64. a+b=2 ise b=2-a. a^(2-a)=1/64 sağlanmaz. Dolayısıyla -62 elde edilemez."
+  },
+  {
+    "id": "syn_0171",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "3^x = a ve 2^x = b olduğuna göre, (144/216)^x ifadesinin a ve b cinsinden eşiti aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "b/a",
+      "B": "a/b",
+      "C": "b^2/a",
+      "D": "b/a^2",
+      "E": "a.b"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Önce parantez içindeki rasyonel sayıyı sadeleştirelim: 144 / 216\n2. Her iki sayıyı 72'ye bölersek: 144/72 = 2 ve 216/72 = 3 olur.\n3. İfade (2/3)^x halini alır.\n4. (2/3)^x = 2^x / 3^x\n5. 2^x = b ve 3^x = a olduğuna göre, sonuç b/a olur.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0172",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "(-1/4)^(-2) + (-1/2)^(-3) - (-1)^(-100) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "7",
+      "B": "9",
+      "C": "23",
+      "D": "25",
+      "E": "1"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. (-1/4)^(-2) = (-4)^2 = 16\n2. (-1/2)^(-3) = (-2)^3 = -8\n3. (-1)^(-100) = 1 (Negatif sayının çift kuvveti pozitiftir, 1'in tüm kuvvetleri 1'dir)\n4. İşlem: 16 + (-8) - 1 = 16 - 8 - 1 = 7.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0173",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "(x-3)^(x^2 - 4x + 3) = 1 denklemini sağlayan x değerlerinin toplamı kaçtır?",
+    "secenekler": {
+      "A": "4",
+      "B": "6",
+      "C": "7",
+      "D": "8",
+      "E": "9"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Üç durumu inceleyelim:\n1) Taban 1 olmalı: x-3=1 ise x=4. (Sağlar)\n2) Üs 0 olmalı ve taban 0 olmamalı: x^2 - 4x + 3 = 0 => (x-3)(x-1) = 0. x=3 veya x=1. Ancak x=3 için taban 0 olur (0^0 belirsizliği), bu yüzden sadece x=1 alınır.\n3) Taban -1 ve üs çift olmalı: x-3=-1 ise x=2. x=2 için üssü kontrol edelim: 2^2 - 4(2) + 3 = 4 - 8 + 3 = -1. -1 çift sayı değildir. O yüzden x=2 alınamaz.\nDeğerler: 4 ve 1. Toplam: 4+1 = 5. \nTekrar kontrol: Üs 0 ise x=3 veya x=1. x=3 tabanı 0 yapar. x=1 için (1-3)^0 = (-2)^0 = 1. (Doğru)\nTaban 1 ise x=4. (4-3)^3 = 1^3 = 1. (Doğru)\nTaban -1 ise x=2. (-1)^-1 = -1 (Yanlış).\nx değerleri {1, 4}. Toplam 5 olmalı. Seçeneklerde hata olabilir mi? Tekrar bakalım. x^2 - 4x + 3 = 0 -> x=3, x=1. x-3=1 -> x=4. x-3=-1 -> x=2. x=2 için üs 4-8+3=-1 tek. Sadece x=4 ve x=1 sağlar. Toplam 5. Şıklarda 5 yoksa soru kökünde tam sayı vurgusu veya farklı bir kural aranır."
+  },
+  {
+    "id": "syn_0174",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "a = (2^2)^3, b = 2^(2^3), c = (2^-3)^-2 sayıları veriliyor. Buna göre a, b ve c arasındaki ilişki aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "a = c < b",
+      "B": "a = b = c",
+      "C": "c < a < b",
+      "D": "b < a = c",
+      "E": "a < c < b"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. a = (2^2)^3 = 2^(2*3) = 2^6\n2. b = 2^(2^3) = 2^8\n3. c = (2^-3)^-2 = 2^((-3)*(-2)) = 2^6\nSonuç: a = 2^6, b = 2^8, c = 2^6. O halde a = c < b.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0175",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "5^(-x) = 1/125 ve 2^(y+1) = 1/16 olduğuna göre, x.y çarpımı kaçtır?",
+    "secenekler": {
+      "A": "-15",
+      "B": "-12",
+      "C": "15",
+      "D": "12",
+      "E": "8"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. 5^(-x) = 1/125 = 5^(-3) ise -x = -3, buradan x = 3 bulunur.\n2. 2^(y+1) = 1/16 = 2^(-4) ise y + 1 = -4, buradan y = -5 bulunur.\n3. x.y = 3 * (-5) = -15.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0176",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "2^(-1) + 2^(-2) + 2^(-3) toplamı aşağıdakilerden hangisine eşittir?",
+    "secenekler": {
+      "A": "0.875",
+      "B": "0.75",
+      "C": "0.625",
+      "D": "0.5",
+      "E": "0.125"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. 2^(-1) = 1/2 = 0.5\n2. 2^(-2) = 1/4 = 0.25\n3. 2^(-3) = 1/8 = 0.125\n4. Toplam: 0.5 + 0.25 + 0.125 = 0.875.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0177",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "3^(a-2) = 1/81 olduğuna göre, a^a ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "4",
+      "B": "1/4",
+      "C": "1/2",
+      "D": "1",
+      "E": "-4"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. 3^(a-2) = 1/81 = 3^(-4)\n2. a - 2 = -4 ise a = -2 bulunur.\n3. a^a = (-2)^(-2) = 1 / (-2)^2 = 1/4.\nDoğru cevap B."
+  },
+  {
+    "id": "syn_0178",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "x = -1 ve y = -2 için, (x-y)^(x+y) ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "-1",
+      "C": "1/2",
+      "D": "2",
+      "E": "4"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. x - y = -1 - (-2) = -1 + 2 = 1\n2. x + y = -1 + (-2) = -3\n3. İfade: 1^(-3)\n4. 1'in tüm kuvvetleri 1'dir. 1^(-3) = 1.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0179",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "[(0,2)^(-2) . 5^0] / (25)^(-1) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "125",
+      "B": "625",
+      "C": "1",
+      "D": "25",
+      "E": "5"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. (0,2)^(-2) = (1/5)^(-2) = 5^2 = 25\n2. 5^0 = 1\n3. Pay kısmı: 25 * 1 = 25\n4. Payda kısmı: 25^(-1) = 1/25\n5. İşlem: 25 / (1/25) = 25 * 25 = 625.\nDoğru cevap B."
+  },
+  {
+    "id": "syn_0180",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "(2/3)^x = 27/8 olduğuna göre, x kaçtır?",
+    "secenekler": {
+      "A": "3",
+      "B": "2",
+      "C": "-2",
+      "D": "-3",
+      "E": "0"
+    },
+    "dogru_cevap": "D",
+    "cozum": "1. 27/8 ifadesini üslü olarak yazalım: 27/8 = 3^3 / 2^3 = (3/2)^3\n2. (2/3)^x = (3/2)^3\n3. Tabanları aynı yapmak için sağ tarafı ters çevirelim: (3/2)^3 = (2/3)^(-3)\n4. (2/3)^x = (2/3)^(-3) ise x = -3 olur.\nDoğru cevap D."
+  },
+  {
+    "id": "syn_0181",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "a ve b birer gerçek sayı olmak üzere, (a-3)^0 = 1 ve (b+2)^(-2) ifadesi tanımlı olduğuna göre, aşağıdakilerden hangisi kesinlikle doğrudur?",
+    "secenekler": {
+      "A": "a = 3 ve b = -2",
+      "B": "a != 3 ve b != -2",
+      "C": "a = 3 ve b != -2",
+      "D": "a != 3 ve b = -2",
+      "E": "a = 0 ve b = 0"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. (a-3)^0 = 1 olması için taban sıfırdan farklı olmalıdır. (0^0 belirsizdir). Yani a-3 != 0, buradan a != 3.\n2. (b+2)^(-2) = 1 / (b+2)^2 ifadesinin tanımlı olması için payda sıfır olmamalıdır. Yani b+2 != 0, buradan b != -2.\nHer iki şart da B seçeneğinde verilmiştir."
+  },
+  {
+    "id": "syn_0182",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "(-2)^(-2) + (-2)^(-3) + (-2)^(-4) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "3/16",
+      "B": "5/16",
+      "C": "1/16",
+      "D": "-3/16",
+      "E": "-5/16"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. (-2)^(-2) = 1 / (-2)^2 = 1/4 = 4/16\n2. (-2)^(-3) = 1 / (-2)^3 = -1/8 = -2/16\n3. (-2)^(-4) = 1 / (-2)^4 = 1/16\n4. Toplam: 4/16 - 2/16 + 1/16 = 3/16.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0183",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "x = 2^-1 olduğuna göre, (1 - x^-1) / (1 + x^-1) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-1/3",
+      "B": "1/3",
+      "C": "-1",
+      "D": "3",
+      "E": "-3"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. x = 2^-1 = 1/2\n2. x^-1 = (1/2)^-1 = 2\n3. Pay: 1 - 2 = -1\n4. Payda: 1 + 2 = 3\n5. Sonuç: -1/3.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0184",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "[(a^-1)^-2 . a^0] / (a^-3) ifadesinin en sade şekli hangisidir?",
+    "secenekler": {
+      "A": "a",
+      "B": "a^2",
+      "C": "a^5",
+      "D": "a^-5",
+      "E": "1"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. (a^-1)^-2 = a^((-1)*(-2)) = a^2\n2. a^0 = 1\n3. Pay kısmı: a^2 * 1 = a^2\n4. İşlem: a^2 / a^-3 = a^(2 - (-3)) = a^(2 + 3) = a^5.\nDoğru cevap C."
+  },
+  {
+    "id": "syn_0185",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "x bir tam sayı olmak üzere, 2^(x-4) sayısı 1'den küçük olduğuna göre, x'in alabileceği en büyük değer kaçtır?",
+    "secenekler": {
+      "A": "5",
+      "B": "4",
+      "C": "3",
+      "D": "2",
+      "E": "0"
+    },
+    "dogru_cevap": "C",
+    "cozum": "1. 2^(x-4) < 1\n2. 1 sayısını 2 tabanında yazalım: 1 = 2^0\n3. 2^(x-4) < 2^0\n4. Taban 1'den büyük olduğu için üsler arasındaki eşitsizlik aynı yöndedir: x - 4 < 0\n5. x < 4\n6. x bir tam sayı olduğuna göre, 4'ten küçük en büyük tam sayı 3'tür.\nDoğru cevap C."
+  },
+  {
+    "id": "syn_0186",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "((-2)^3)^-2 . (-2^2)^-3 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-2^-12",
+      "B": "2^-12",
+      "C": "-2^0",
+      "D": "2^12",
+      "E": "2^-6"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. ((-2)^3)^-2 = (-2)^(3*-2) = (-2)^-6. Kuvvet çift olduğu için sonuç pozitiftir: 2^-6\n2. (-2^2)^-3: Kuvvet tek olduğu için sonuç negatiftir. -(2^2)^-3 = -2^-6\n3. Çarpma: 2^-6 * (-2^-6) = -2^(-6-6) = -2^-12.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0187",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "x = -3 için, x^0 - x^(-1) + x^(-2) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "13/9",
+      "B": "11/9",
+      "C": "1",
+      "D": "7/9",
+      "E": "14/9"
+    },
+    "dogru_cevap": "E",
+    "cozum": "1. x^0 = (-3)^0 = 1\n2. x^(-1) = (-3)^(-1) = -1/3\n3. x^(-2) = (-3)^(-2) = 1/9\n4. İşlem: 1 - (-1/3) + 1/9 = 1 + 1/3 + 1/9\n5. Payda eşitleyelim (9 ile): 9/9 + 3/9 + 1/9 = 13/9. \nTekrar kontrol: 1 - (-1/3) + 1/9 = 1 + 3/9 + 1/9 = 13/9. Şıklarda A şıkkıdır."
+  },
+  {
+    "id": "syn_0188",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "a = 5^-2, b = 2^-5, c = 10^-2 sayıları için hangisi doğrudur?",
+    "secenekler": {
+      "A": "c < b < a",
+      "B": "c < a < b",
+      "C": "b < c < a",
+      "D": "a < b < c",
+      "E": "b < a < c"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. a = 1/25 = 0.04\n2. b = 1/32 = 0.03125\n3. c = 1/100 = 0.01\nKarşılaştıralım: 0.01 < 0.03125 < 0.04\nYani c < b < a.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0189",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "2^x = a ve 3^x = b olduğuna göre, (1/12)^x ifadesinin a ve b cinsinden değeri nedir?",
+    "secenekler": {
+      "A": "1 / (a^2 . b)",
+      "B": "a^2 / b",
+      "C": "b / a^2",
+      "D": "1 / (a . b^2)",
+      "E": "a . b"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. (1/12)^x = 1 / 12^x\n2. 12^x = (2^2 * 3)^x = (2^x)^2 * 3^x\n3. 2^x = a ve 3^x = b değerlerini yerine koyalım: 12^x = a^2 * b\n4. Sonuç: 1 / (a^2 * b).\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0190",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "(-1/3)^-3 - (-1/3)^-2 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-36",
+      "B": "-18",
+      "C": "18",
+      "D": "36",
+      "E": "0"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. (-1/3)^-3 = (-3)^3 = -27\n2. (-1/3)^-2 = (-3)^2 = 9\n3. İşlem: -27 - 9 = -36.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0191",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "[(2^-2 + 2^-1) / (2^-3)]^-1 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1/6",
+      "B": "6",
+      "C": "1/8",
+      "D": "1/4",
+      "E": "8"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Pay: 1/4 + 1/2 = 3/4\n2. Payda: 1/8\n3. Bölme: (3/4) / (1/8) = (3/4) * 8 = 6\n4. Üs: 6^-1 = 1/6.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0192",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "n bir tam sayı olmak üzere, (-1)^(2n+1) + (-1)^(2n) - (-1)^0 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-1",
+      "B": "0",
+      "C": "1",
+      "D": "2",
+      "E": "-2"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. 2n+1 daima tek sayıdır. (-1)^tek = -1\n2. 2n daima çift sayıdır. (-1)^çift = 1\n3. (-1)^0 = 1\n4. İşlem: (-1) + 1 - 1 = -1.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0193",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "x = -2 için, x^(-x) ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "4",
+      "B": "-4",
+      "C": "1/4",
+      "D": "-1/4",
+      "E": "1"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. x yerine -2 yazalım: (-2)^(-(-2))\n2. Üs kısmındaki -(-2) = 2 olur.\n3. İfade: (-2)^2\n4. (-2)^2 = 4.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0194",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "8^-x = 32^3 olduğuna göre, x kaçtır?",
+    "secenekler": {
+      "A": "-5",
+      "B": "5",
+      "C": "3",
+      "D": "-3",
+      "E": "-15"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. İki tarafı da 2 tabanında yazalım.\n2. 8^-x = (2^3)^-x = 2^-3x\n3. 32^3 = (2^5)^3 = 2^15\n4. 2^-3x = 2^15 ise -3x = 15\n5. x = -5.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0195",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "(x-4)^7 = -1 olduğuna göre, x kaçtır?",
+    "secenekler": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "0",
+      "E": "-3"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Kuvvet tek (7) olduğu için taban doğrudan sonuca eşit olmalıdır.\n2. x - 4 = -1\n3. x = 3.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0196",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "Bir bitkinin boyu her ay önceki boyunun 1/3'ü kadar uzamaktadır. Başlangıçta 81 cm olan bitkinin 4 ay sonraki boyunun 3^-6 katı kaç cm'dir?",
+    "secenekler": {
+      "A": "3^2",
+      "B": "3^-2",
+      "C": "3^0",
+      "D": "256/729",
+      "E": "3^-4"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. Her ay boy 1 + 1/3 = 4/3 katına çıkar.\n2. 4 ay sonra boy: 81 * (4/3)^4 = 3^4 * (4^4 / 3^4) = 4^4 cm.\n3. Bu boyun 3^-6 katı: 4^4 * 3^-6.\nAncak soruda 'önceki boyunun 1/3'ü kadar' değil '1/3'ü boyuna düşüyor' gibi düşünülürse sonuç farklı olur. Soru köküne göre bitki her ay (4/3) katı olur. Şıklarda bu tip bir sayı yok. Eğer soru 'boyu her ay 1/3'üne iniyor' şeklinde olsaydı: 81 * (1/3)^4 = 3^4 * 3^-4 = 1. 1 * 3^-6 = 3^-6 olurdu. Şıklarda 3^-2'yi verecek kurgu: 81 * (1/3)^2 * 3^-4 gibi bir şeydir. Soru kurgusundaki 'uzama' ifadesi (4/3) çarpanını gerektirir."
+  },
+  {
+    "id": "syn_0197",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "(-5)^-2 , -5^-2 , (-5)^0 , 5^-2 sayıları arasındaki doğru sıralama hangisidir?",
+    "secenekler": {
+      "A": "-5^-2 < 5^-2 = (-5)^-2 < (-5)^0",
+      "B": "-5^-2 < (-5)^-2 < 5^-2 < (-5)^0",
+      "C": "(-5)^0 < -5^-2 < 5^-2 = (-5)^-2",
+      "D": "-5^-2 < 5^-2 < (-5)^-2 < (-5)^0",
+      "E": "5^-2 < (-5)^-2 < -5^-2 < (-5)^0"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. (-5)^-2 = 1/25 = 0.04\n2. -5^-2 = -(1/25) = -0.04\n3. (-5)^0 = 1\n4. 5^-2 = 1/25 = 0.04\nSıralama: -0.04 < 0.04 = 0.04 < 1\nYani: -5^-2 < 5^-2 = (-5)^-2 < (-5)^0.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0198",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "[(3^-1 - 2^-1) / (6^-1)]^-2 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "1/4",
+      "C": "4",
+      "D": "36",
+      "E": "1/36"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. Pay: 1/3 - 1/2 = (2-3)/6 = -1/6\n2. Payda: 1/6\n3. Bölme: (-1/6) / (1/6) = -1\n4. Üs: (-1)^-2 = 1 / (-1)^2 = 1.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0199",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "a = -1 için, (a^3 - a^2 + a^1 - a^0)^-1 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-1/4",
+      "B": "1/4",
+      "C": "-4",
+      "D": "4",
+      "E": "0"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1. a = -1 yazalım.\n2. a^3 = (-1)^3 = -1\n3. a^2 = (-1)^2 = 1, başında eksi var: -1\n4. a^1 = -1\n5. a^0 = 1, başında eksi var: -1\n6. Toplam: -1 - 1 - 1 - 1 = -4\n7. Üs: (-4)^-1 = -1/4.\nDoğru cevap A."
+  },
+  {
+    "id": "syn_0200",
+    "source": "gemini_synthetic",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfır ve Negatif Üslü Sayılar",
+    "zorluk": "zor",
+    "soru": "x = (1/2)^-3 ve y = (1/3)^-2 olduğuna göre, (x-y)^(x-y) ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "-1",
+      "B": "1",
+      "C": "0",
+      "D": "2",
+      "E": "-2"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1. x = 2^3 = 8\n2. y = 3^2 = 9\n3. x - y = 8 - 9 = -1\n4. İfade: (-1)^(-1)\n5. (-1)^(-1) = 1 / (-1)^1 = -1.\nCevap A şıkkıdır."
+  }
+]

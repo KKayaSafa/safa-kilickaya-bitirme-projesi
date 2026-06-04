@@ -1,0 +1,952 @@
+[
+  {
+    "id": "batch_004_001",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayıların Tanımı ve Gösterimi",
+    "zorluk": "kolay",
+    "soru": "Bir bakteri türü her saat sonunda sayısını 2 katına çıkarmaktadır. Başlangıçta 1 bakteri olduğuna göre, 5 saatin sonunda toplam kaç bakteri olur? Bu durum üslü ifade olarak nasıl gösterilir?",
+    "secenekler": {
+      "A": "2^4",
+      "B": "5^2",
+      "C": "2^5",
+      "D": "5*2",
+      "E": "2+5"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Her saat iki katına çıkma durumu 2 üssü olarak ifade edilir. 5 saatin sonunda 2^5 bakteri olur."
+  },
+  {
+    "id": "batch_004_002",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Pozitif Tam Sayı Kuvvetler",
+    "zorluk": "kolay",
+    "soru": "Bir kenarı 3 birim olan bir küpün hacmi kaç birimküptür? Bu hacmi üslü ifade olarak gösteriniz.",
+    "secenekler": {
+      "A": "3^2",
+      "B": "3*3",
+      "C": "3^3",
+      "D": "9",
+      "E": "27^1"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Küpün hacmi bir kenarının küpü alınarak bulunur, yani 3^3."
+  },
+  {
+    "id": "batch_004_003",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "kolay",
+    "soru": "2^-3 ifadesinin değeri aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "-8",
+      "B": "1/8",
+      "C": "-6",
+      "D": "1/6",
+      "E": "8"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Negatif üs, tabanın çarpmaya göre tersini alıp üssü pozitif yapar. Yani 2^-3 = 1/(2^3) = 1/8."
+  },
+  {
+    "id": "batch_004_004",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfırıncı Kuvvet",
+    "zorluk": "kolay",
+    "soru": "Sıfırdan farklı her sayının sıfırıncı kuvveti 1'e eşittir. Buna göre, (5^2 - 3^2)^0 ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "0",
+      "B": "1",
+      "C": "16",
+      "D": "25",
+      "E": "9"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Parantez içindeki ifade sıfırdan farklı olduğu için, sıfırıncı kuvveti 1'dir. (25-9)^0 = 16^0 = 1."
+  },
+  {
+    "id": "batch_004_005",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Parantezli Üslü İfadeler",
+    "zorluk": "kolay",
+    "soru": "(-2)^3 ifadesinin değeri aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "8",
+      "B": "-8",
+      "C": "6",
+      "D": "-6",
+      "E": "1/8"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Negatif bir sayının tek kuvveti negatif, çift kuvveti pozitiftir. (-2)^3 = (-2)*(-2)*(-2) = -8."
+  },
+  {
+    "id": "batch_004_006",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "orta",
+    "soru": "Bir depoda her biri 2^4 kg ağırlığında olan 2^3 adet kutu bulunmaktadır. Bu depodaki toplam ağırlık kaç kg'dır?",
+    "secenekler": {
+      "A": "2^7",
+      "B": "2^12",
+      "C": "4^7",
+      "D": "2^1",
+      "E": "2^16"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Toplam ağırlık, kutu sayısı ile bir kutunun ağırlığının çarpımıdır. 2^3 * 2^4 = 2^(3+4) = 2^7."
+  },
+  {
+    "id": "batch_004_007",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "orta",
+    "soru": "Bir bilgisayarın hard diskinde 3^7 MB'lık bir alan bulunmaktadır. Bu alana her biri 3^2 MB yer kaplayan kaç adet dosya kaydedilebilir?",
+    "secenekler": {
+      "A": "3^9",
+      "B": "3^5",
+      "C": "3^14",
+      "D": "3^2",
+      "E": "3^4"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Toplam alan, bir dosyanın kapladığı alana bölünerek dosya sayısı bulunur. 3^7 / 3^2 = 3^(7-2) = 3^5."
+  },
+  {
+    "id": "batch_004_008",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "Bir laboratuvarda yapılan deneyde, bir hücre kültürü her 20 dakikada bir 4 katına çıkmaktadır. Başlangıçta 2^3 adet hücre olduğuna göre, 1 saat 40 dakika sonra kaç adet hücre olur?",
+    "secenekler": {
+      "A": "2^13",
+      "B": "2^15",
+      "C": "4^5",
+      "D": "2^18",
+      "E": "4^8"
+    },
+    "dogru_cevap": "A",
+    "cozum": "1 saat 40 dakika = 100 dakikadır. Her 20 dakikada bir 4 katına çıktığına göre, 100/20 = 5 kez çoğalır. Başlangıç 2^3, çoğalma 4^5 = (2^2)^5 = 2^10. Toplam 2^3 * 2^10 = 2^13."
+  },
+  {
+    "id": "batch_004_009",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "kolay",
+    "soru": "Bir fabrikanın üretim hattında, her biri 5^2 gram ağırlığında olan 5^3 adet ürün paketlenmektedir. Bu ürünlerin toplam ağırlığı kaç gramdır?",
+    "secenekler": {
+      "A": "5^5",
+      "B": "5^6",
+      "C": "25^5",
+      "D": "5^1",
+      "E": "5^23"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Toplam ağırlık, ürün adedi ile bir ürünün ağırlığının çarpımıdır. 5^3 * 5^2 = 5^(3+2) = 5^5."
+  },
+  {
+    "id": "batch_004_010",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Parantezli Üslü İfadeler",
+    "zorluk": "orta",
+    "soru": "Bir oyunun puanlama sisteminde, oyuncu her doğru cevap için (2^3)^2 puan kazanmaktadır. 3 doğru cevap veren bir oyuncu toplam kaç puan kazanır?",
+    "secenekler": {
+      "A": "2^6",
+      "B": "2^12",
+      "C": "3 * 2^6",
+      "D": "3 * 2^5",
+      "E": "2^9"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Bir doğru cevap (2^3)^2 = 2^(3*2) = 2^6 puandır. 3 doğru cevap için 3 * 2^6 puan kazanılır."
+  },
+  {
+    "id": "batch_004_011",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "orta",
+    "soru": "Bir dijital fotoğrafın boyutu 1/4^2 MB'tır. Bu fotoğrafın boyutunu üslü ifade kullanarak nasıl gösteririz?",
+    "secenekler": {
+      "A": "4^2",
+      "B": "4^-2",
+      "C": "2^-4",
+      "D": "1/16",
+      "E": "2^4"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1/4^2 ifadesi, negatif üs kuralına göre 4^-2 olarak yazılabilir."
+  },
+  {
+    "id": "batch_004_012",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "Bir şehirdeki su deposunun kapasitesi 10^6 litredir. Depoya her gün 2 * 10^4 litre su eklenmekte ve 10^4 litre su tüketilmektedir. Başlangıçta depo boş olduğuna göre, depo kaç gün sonra dolar?",
+    "secenekler": {
+      "A": "10^1",
+      "B": "10^2",
+      "C": "10^3",
+      "D": "10^4",
+      "E": "10^5"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Günlük net su artışı 2*10^4 - 10^4 = 10^4 litredir. Depo kapasitesi 10^6 litre olduğuna göre, 10^6 / 10^4 = 10^2 gün sonra dolar."
+  },
+  {
+    "id": "batch_004_013",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfırıncı Kuvvet",
+    "zorluk": "kolay",
+    "soru": "Bir matematik yarışmasında, bir soruyu boş bırakan yarışmacıya (7^2 - 48)^0 puan verilmektedir. Bu durumda boş bırakılan bir soru için kaç puan alınır?",
+    "secenekler": {
+      "A": "0",
+      "B": "1",
+      "C": "7",
+      "D": "49",
+      "E": "-1"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Parantez içindeki ifade 7^2 - 48 = 49 - 48 = 1'dir. Sıfırdan farklı her sayının sıfırıncı kuvveti 1 olduğu için, 1^0 = 1 puan alınır."
+  },
+  {
+    "id": "batch_004_014",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "orta",
+    "soru": "Bir kağıt katlama sanatında, bir kağıt her katlandığında kalınlığı 2 katına çıkmaktadır. Başlangıçtaki kalınlığı 2^-2 mm olan bir kağıt, 5 kez katlandığında kaç mm kalınlığında olur?",
+    "secenekler": {
+      "A": "2^3",
+      "B": "2^5",
+      "C": "2^7",
+      "D": "2^-7",
+      "E": "2^-10"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Başlangıç kalınlığı 2^-2 mm'dir. 5 kez katlandığında 2^5 kat artar. Son kalınlık 2^-2 * 2^5 = 2^(-2+5) = 2^3 mm olur."
+  },
+  {
+    "id": "batch_004_015",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "Bir bahçede 3^4 adet gül fidanı bulunmaktadır. Her fidanın 3^2 adet dalı ve her dalın üzerinde 3 adet gül açtığı varsayılırsa, bahçedeki toplam gül sayısı kaçtır?",
+    "secenekler": {
+      "A": "3^6",
+      "B": "3^7",
+      "C": "3^8",
+      "D": "3^9",
+      "E": "3^10"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Toplam gül sayısı = (fidan sayısı) * (dal sayısı) * (gül sayısı) = 3^4 * 3^2 * 3^1 = 3^(4+2+1) = 3^7."
+  },
+  {
+    "id": "batch_004_016",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Pozitif Tam Sayı Kuvvetler",
+    "zorluk": "kolay",
+    "soru": "Bir bilgisayar oyunu, her seviyede kazanılan puanı bir önceki seviyenin 4 katı olarak hesaplamaktadır. İlk seviyede 4 puan kazanıldığına göre, 3. seviyede kaç puan kazanılır? Bu puanı üslü ifade olarak gösteriniz.",
+    "secenekler": {
+      "A": "4^2",
+      "B": "4^3",
+      "C": "4^4",
+      "D": "16",
+      "E": "64"
+    },
+    "dogru_cevap": "B",
+    "cozum": "İlk seviye 4^1 puan. 2. seviye 4^2 puan. 3. seviye 4^3 puan kazanılır."
+  },
+  {
+    "id": "batch_004_017",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "orta",
+    "soru": "Bir mikroskop, nesneleri 10^3 kat büyütmektedir. Gerçek boyutu 10^-5 metre olan bir hücre, mikroskop altında kaç metre olarak görünür?",
+    "secenekler": {
+      "A": "10^-8",
+      "B": "10^-2",
+      "C": "10^2",
+      "D": "10^8",
+      "E": "10^-15"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Görünen boyut = Gerçek boyut * Büyütme oranı = 10^-5 * 10^3 = 10^(-5+3) = 10^-2 metre."
+  },
+  {
+    "id": "batch_004_018",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "zor",
+    "soru": "Bir mühendis, bir binanın temelini oluştururken 8^3 adet tuğla kullanmıştır. Her bir tuğlanın ağırlığı 4^2 gram olduğuna göre, kullanılan toplam tuğla ağırlığı kaç gramdır? (Cevabı 2'nin kuvveti olarak veriniz.)",
+    "secenekler": {
+      "A": "2^13",
+      "B": "2^15",
+      "C": "2^18",
+      "D": "2^20",
+      "E": "2^24"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Tuğla sayısı 8^3 = (2^3)^3 = 2^9. Bir tuğlanın ağırlığı 4^2 = (2^2)^2 = 2^4. Toplam ağırlık = 2^9 * 2^4 = 2^(9+4) = 2^13 gram."
+  },
+  {
+    "id": "batch_004_019",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Parantezli Üslü İfadeler",
+    "zorluk": "kolay",
+    "soru": "Bir oyunun puanlama sisteminde, her doğru cevap için (-3)^2 puan kazanılmaktadır. 2 doğru cevap veren bir oyuncu toplam kaç puan kazanır?",
+    "secenekler": {
+      "A": "-9",
+      "B": "9",
+      "C": "-18",
+      "D": "18",
+      "E": "6"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Bir doğru cevap (-3)^2 = 9 puandır. 2 doğru cevap için 2 * 9 = 18 puan kazanılır."
+  },
+  {
+    "id": "batch_004_020",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "orta",
+    "soru": "Bir depoda 2^8 adet elma bulunmaktadır. Bu elmaların yarısı satılmış, kalanların yarısı da çürümüştür. Geriye kaç sağlam elma kalmıştır?",
+    "secenekler": {
+      "A": "2^5",
+      "B": "2^6",
+      "C": "2^7",
+      "D": "2^8",
+      "E": "2^4"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Elmaların yarısı satılınca 2^8 / 2^1 = 2^7 elma kalır. Kalanların yarısı çürüyünce 2^7 / 2^1 = 2^6 sağlam elma kalır."
+  },
+  {
+    "id": "batch_004_021",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "Bir şehirdeki nüfus, her 10 yılda bir 3 katına çıkmaktadır. Bugün nüfus 3^5 kişi olduğuna göre, 30 yıl sonra bu şehirdeki nüfus kaç kişi olur?",
+    "secenekler": {
+      "A": "3^8",
+      "B": "3^10",
+      "C": "3^14",
+      "D": "3^15",
+      "E": "3^18"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Her 10 yılda bir 3 katına çıktığına göre, 30 yıl sonra (30/10) = 3 kez 3 katına çıkar. Yani 3^3 kat artar. Başlangıç nüfusu 3^5 olduğuna göre, 3^5 * 3^3 = 3^(5+3) = 3^8 kişi olur."
+  },
+  {
+    "id": "batch_004_022",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayıların Tanımı ve Gösterimi",
+    "zorluk": "kolay",
+    "soru": "5 * 5 * 5 * 5 * 5 * 5 işleminin üslü gösterimi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "5^5",
+      "B": "6^5",
+      "C": "5^6",
+      "D": "30",
+      "E": "5*6"
+    },
+    "dogru_cevap": "C",
+    "cozum": "5 sayısının kendisiyle 6 kez çarpılması 5^6 olarak gösterilir."
+  },
+  {
+    "id": "batch_004_023",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "orta",
+    "soru": "Bir bilgisayar programı, her adımda bir önceki adımın sonucunu 2^2 ile çarpmaktadır. Program başlangıçta 2^5 değeriyle başlıyorsa, 3 adım sonra sonuç kaç olur?",
+    "secenekler": {
+      "A": "2^7",
+      "B": "2^9",
+      "C": "2^11",
+      "D": "2^13",
+      "E": "2^15"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Başlangıç 2^5. 1. adımda 2^5 * 2^2 = 2^7. 2. adımda 2^7 * 2^2 = 2^9. 3. adımda 2^9 * 2^2 = 2^11."
+  },
+  {
+    "id": "batch_004_024",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "zor",
+    "soru": "Bir mikrobun boyutu 5^-4 mm'dir. Bu mikrobun boyutu, 1 mm'nin kaçta kaçıdır?",
+    "secenekler": {
+      "A": "1/5^4",
+      "B": "5^4",
+      "C": "1/5^-4",
+      "D": "-5^4",
+      "E": "1/20"
+    },
+    "dogru_cevap": "A",
+    "cozum": "5^-4 = 1/(5^4) olduğundan, mikrobun boyutu 1 mm'nin 1/5^4'ü kadardır."
+  },
+  {
+    "id": "batch_004_025",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfırıncı Kuvvet",
+    "zorluk": "kolay",
+    "soru": "Bir matematik problemini çözerken, bir öğrenci (100 - 10^2)^0 ifadesiyle karşılaşıyor. Bu ifadenin doğru değeri kaçtır?",
+    "secenekler": {
+      "A": "0",
+      "B": "1",
+      "C": "10",
+      "D": "100",
+      "E": "Tanımsız"
+    },
+    "dogru_cevap": "E",
+    "cozum": "Parantez içindeki ifade 100 - 10^2 = 100 - 100 = 0'dır. 0^0 ifadesi tanımsızdır."
+  },
+  {
+    "id": "batch_004_026",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Parantezli Üslü İfadeler",
+    "zorluk": "orta",
+    "soru": "Bir kare şeklindeki arazinin bir kenar uzunluğu (2^3)^2 metredir. Bu arazinin alanı kaç metrekaredir?",
+    "secenekler": {
+      "A": "2^6",
+      "B": "2^8",
+      "C": "2^10",
+      "D": "2^12",
+      "E": "2^18"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Bir kenar uzunluğu (2^3)^2 = 2^6 metredir. Karenin alanı (kenar)^2 olduğundan, (2^6)^2 = 2^(6*2) = 2^12 metrekaredir."
+  },
+  {
+    "id": "batch_004_027",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "Bir su arıtma tesisinde, her aşamada suyun içindeki zararlı maddelerin 2/3'ü temizlenmektedir. Başlangıçta 3^6 birim zararlı madde içeren su, 2 aşamadan geçtikten sonra kaç birim zararlı madde içerir?",
+    "secenekler": {
+      "A": "3^4",
+      "B": "3^3",
+      "C": "3^2",
+      "D": "3^1",
+      "E": "3^0"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Her aşamada 2/3'ü temizlenirse, 1/3'ü kalır. İki aşama sonunda (1/3) * (1/3) = 1/9'u kalır. Başlangıçtaki 3^6 birim zararlı maddenin 1/9'u 3^6 * (1/3^2) = 3^(6-2) = 3^4 birim kalır."
+  },
+  {
+    "id": "batch_004_028",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "kolay",
+    "soru": "Bir bahçedeki çiçeklerin boyu 10^-1 cm'dir. Bu boyutu ondalık sayı olarak ifade ediniz.",
+    "secenekler": {
+      "A": "10",
+      "B": "1",
+      "C": "0.1",
+      "D": "0.01",
+      "E": "-10"
+    },
+    "dogru_cevap": "C",
+    "cozum": "10^-1 ifadesi 1/10 anlamına gelir ve ondalık olarak 0.1'e eşittir."
+  },
+  {
+    "id": "batch_004_029",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "orta",
+    "soru": "Bir depoda 3^5 adet koli bulunmaktadır. Her kolinin içinde 3^2 adet ürün olduğuna göre, toplam ürün sayısı kaçtır? Bu ürünler 3^3'erli gruplara ayrılırsa kaç grup oluşur?",
+    "secenekler": {
+      "A": "3^4",
+      "B": "3^5",
+      "C": "3^6",
+      "D": "3^7",
+      "E": "3^8"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Toplam ürün sayısı 3^5 * 3^2 = 3^7'dir. Bu ürünler 3^3'erli gruplara ayrılırsa 3^7 / 3^3 = 3^(7-3) = 3^4 grup oluşur."
+  },
+  {
+    "id": "batch_004_030",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "Bir gezegenin yüzey alanı 4^6 birimkaredir. Bu gezegenin yarısı su ile kaplı olduğuna göre, karasal alan kaç birimkaredir? (Cevabı 2'nin kuvveti olarak veriniz.)",
+    "secenekler": {
+      "A": "2^9",
+      "B": "2^10",
+      "C": "2^11",
+      "D": "2^12",
+      "E": "2^13"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Gezegenin yüzey alanı 4^6 = (2^2)^6 = 2^12 birimkaredir. Yarısı su ile kaplı olduğuna göre, karasal alan 2^12 / 2^1 = 2^11 birimkaredir."
+  },
+  {
+    "id": "batch_004_031",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Pozitif Tam Sayı Kuvvetler",
+    "zorluk": "kolay",
+    "soru": "Bir kenarı 2 birim olan bir karenin alanı kaç birimkaredir? Bu alanı üslü ifade olarak gösteriniz.",
+    "secenekler": {
+      "A": "2^1",
+      "B": "2^2",
+      "C": "4^1",
+      "D": "2*2",
+      "E": "2^3"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Karenin alanı kenar uzunluğunun karesi alınarak bulunur, yani 2^2."
+  },
+  {
+    "id": "batch_004_032",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "orta",
+    "soru": "Bir depoda 5^4 adet kutu bulunmaktadır. Her kutunun içinde 5^2 adet kalem olduğuna göre, toplam kalem sayısı kaçtır? Bu kalemler 5^3'erli paketlere ayrılırsa kaç paket oluşur?",
+    "secenekler": {
+      "A": "5^3",
+      "B": "5^4",
+      "C": "5^5",
+      "D": "5^6",
+      "E": "5^7"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Toplam kalem sayısı 5^4 * 5^2 = 5^6'dır. Bu kalemler 5^3'erli paketlere ayrılırsa 5^6 / 5^3 = 5^(6-3) = 5^3 paket oluşur."
+  },
+  {
+    "id": "batch_004_033",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "Bir ormanda 2^10 adet ağaç bulunmaktadır. Her yıl bu ağaçların yarısı kesilmekte, yerine kesilen ağaç sayısının 3 katı kadar yeni fidan dikilmektedir. 1 yıl sonra ormandaki ağaç sayısı kaç olur?",
+    "secenekler": {
+      "A": "2^10",
+      "B": "2^11",
+      "C": "2^12",
+      "D": "2^13",
+      "E": "2^14"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Başlangıçta 2^10 ağaç vardır. Yarısı kesilince 2^10 / 2^1 = 2^9 ağaç kalır. Kesilen ağaç sayısı 2^9'dur. Yerine 3 katı kadar, yani 3 * 2^9 fidan dikilir. Toplam ağaç sayısı 2^9 + 3 * 2^9 = 4 * 2^9 = 2^2 * 2^9 = 2^11 olur."
+  },
+  {
+    "id": "batch_004_034",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayıların Tanımı ve Gösterimi",
+    "zorluk": "kolay",
+    "soru": "Bir zarın 6 yüzü vardır. Bir kişi zarı 3 kez attığında gelebilecek tüm farklı sonuçların sayısı üslü ifade olarak nasıl gösterilir?",
+    "secenekler": {
+      "A": "3^6",
+      "B": "6^3",
+      "C": "6*3",
+      "D": "3+6",
+      "E": "18"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Her atışta 6 farklı sonuç gelebileceği için, 3 atışta 6*6*6 = 6^3 farklı sonuç gelir."
+  },
+  {
+    "id": "batch_004_035",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Parantezli Üslü İfadeler",
+    "zorluk": "orta",
+    "soru": "Bir oyunun puanlama sisteminde, oyuncu her doğru cevap için (-5)^2 puan kazanmaktadır. 4 doğru cevap veren bir oyuncu toplam kaç puan kazanır?",
+    "secenekler": {
+      "A": "-100",
+      "B": "100",
+      "C": "-20",
+      "D": "20",
+      "E": "25"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Bir doğru cevap (-5)^2 = 25 puandır. 4 doğru cevap için 4 * 25 = 100 puan kazanılır."
+  },
+  {
+    "id": "batch_004_036",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "zor",
+    "soru": "Bir bilim insanı, bir maddenin sıcaklığını her 10 dakikada bir 3 katına çıkarmaktadır. Başlangıçta sıcaklık 3^-2 °C olduğuna göre, 30 dakika sonra sıcaklık kaç °C olur?",
+    "secenekler": {
+      "A": "3^1",
+      "B": "3^2",
+      "C": "3^3",
+      "D": "3^4",
+      "E": "3^5"
+    },
+    "dogru_cevap": "A",
+    "cozum": "30 dakika, 3 kez 10 dakikalık periyot demektir. Her periyotta 3 katına çıktığı için 3^3 kat artar. Son sıcaklık 3^-2 * 3^3 = 3^(-2+3) = 3^1 °C olur."
+  },
+  {
+    "id": "batch_004_037",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "kolay",
+    "soru": "Bir cetvel üzerindeki en küçük birim 10^-2 metredir. Bu uzunluk kaç santimetredir?",
+    "secenekler": {
+      "A": "100",
+      "B": "10",
+      "C": "1",
+      "D": "0.1",
+      "E": "0.01"
+    },
+    "dogru_cevap": "C",
+    "cozum": "10^-2 metre = 1/100 metre. 1 metre = 100 cm olduğu için, (1/100) * 100 cm = 1 cm'dir."
+  },
+  {
+    "id": "batch_004_038",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "orta",
+    "soru": "Bir depoda 2^6 adet kutu vardır. Her kutunun içinde 4^1 adet top bulunmaktadır. Toplam top sayısı, 2^3'erli gruplara ayrılırsa kaç grup oluşur?",
+    "secenekler": {
+      "A": "2^5",
+      "B": "2^6",
+      "C": "2^7",
+      "D": "2^8",
+      "E": "2^9"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Toplam top sayısı 2^6 * 4^1 = 2^6 * 2^2 = 2^8'dir. Bu toplar 2^3'erli gruplara ayrılırsa 2^8 / 2^3 = 2^(8-3) = 2^5 grup oluşur."
+  },
+  {
+    "id": "batch_004_039",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "İfadesinin değeri kaçtır? (2^5 * 4^3) / 8^2",
+    "secenekler": {
+      "A": "2^4",
+      "B": "2^5",
+      "C": "2^6",
+      "D": "2^7",
+      "E": "2^8"
+    },
+    "dogru_cevap": "B",
+    "cozum": "(2^5 * 4^3) / 8^2 = (2^5 * (2^2)^3) / (2^3)^2 = (2^5 * 2^6) / 2^6 = 2^(5+6-6) = 2^5."
+  },
+  {
+    "id": "batch_004_040",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayıların Tanımı ve Gösterimi",
+    "zorluk": "kolay",
+    "soru": "Bir ağacın boyu her yıl 2 katına çıkmaktadır. Başlangıçta 1 metre olan ağaç, 4 yıl sonra kaç metre boyunda olur? Bu durumu üslü ifade olarak gösteriniz.",
+    "secenekler": {
+      "A": "4^2",
+      "B": "2^4",
+      "C": "2*4",
+      "D": "8",
+      "E": "16^1"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Her yıl 2 katına çıktığı için, 4 yıl sonra 2^4 kat artar. Başlangıç 1 metre olduğu için 1 * 2^4 = 2^4 metre olur."
+  },
+  {
+    "id": "batch_004_041",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "orta",
+    "soru": "Bir bilimsel deneyde, bir parçacığın kütlesi 3^-2 gram olarak ölçülmüştür. Bu kütlenin değeri aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "-9",
+      "B": "1/9",
+      "C": "-6",
+      "D": "1/6",
+      "E": "9"
+    },
+    "dogru_cevap": "B",
+    "cozum": "3^-2 ifadesi 1/(3^2) anlamına gelir, bu da 1/9'a eşittir."
+  },
+  {
+    "id": "batch_004_042",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "kolay",
+    "soru": "Bir cismin kütlesi 1/1000 gram olarak ölçülmüştür. Bu kütleyi 10 tabanında üslü ifade olarak gösteriniz.",
+    "secenekler": {
+      "A": "10^3",
+      "B": "10^-3",
+      "C": "10^-2",
+      "D": "10^2",
+      "E": "1/10^2"
+    },
+    "dogru_cevap": "B",
+    "cozum": "1/1000 = 1/10^3 = 10^-3 olarak ifade edilir."
+  },
+  {
+    "id": "batch_004_043",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayıların Tanımı ve Gösterimi",
+    "zorluk": "kolay",
+    "soru": "Bir oyunun her seviyesi bir önceki seviyenin 3 katı puan vermektedir. İlk seviye 3 puan verdiğine göre, 4. seviyede kazanılan puanı üslü olarak ifade ediniz.",
+    "secenekler": {
+      "A": "3^3",
+      "B": "3^4",
+      "C": "4^3",
+      "D": "3*4",
+      "E": "9"
+    },
+    "dogru_cevap": "B",
+    "cozum": "İlk seviye 3^1, ikinci 3^2, üçüncü 3^3, dördüncü 3^4 puan verir."
+  },
+  {
+    "id": "batch_004_044",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfırıncı Kuvvet",
+    "zorluk": "kolay",
+    "soru": "Bir matematiksel ifade olan ((-1)^2 + 2^1 - 1)^0 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "0",
+      "B": "1",
+      "C": "-1",
+      "D": "2",
+      "E": "Tanımsız"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Parantez içindeki ifade ((-1)^2 + 2^1 - 1) = (1 + 2 - 1) = 2'dir. Sıfırdan farklı bir sayının sıfırıncı kuvveti 1'e eşittir."
+  },
+  {
+    "id": "batch_004_045",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "orta",
+    "soru": "Bir bahçede 3^4 adet çiçek bulunmaktadır. Bu çiçeklerin 1/3'ü kırmızı, kalanların 2/3'ü ise beyazdır. Geriye kalan çiçekler sarı olduğuna göre, sarı çiçek sayısı kaçtır?",
+    "secenekler": {
+      "A": "3^2",
+      "B": "3^3",
+      "C": "2 * 3^2",
+      "D": "4 * 3^2",
+      "E": "3^4"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Kırmızı çiçekler 3^4 / 3 = 3^3'tür. Kalan çiçekler 3^4 - 3^3 = 3^3 * (3-1) = 2 * 3^3'tür. Beyaz çiçekler kalanların 2/3'ü olduğu için (2 * 3^3) * (2/3) = 4 * 3^2'dir. Sarı çiçekler 2 * 3^3 - 4 * 3^2 = 6 * 3^2 - 4 * 3^2 = 2 * 3^2'dir."
+  },
+  {
+    "id": "batch_004_046",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Parantezli Üslü İfadeler",
+    "zorluk": "orta",
+    "soru": "Bir oyunun her turunda kazanılan puan ((-2)^2)^3 olarak hesaplanmaktadır. 2 tur oynayan bir oyuncu toplam kaç puan kazanır?",
+    "secenekler": {
+      "A": "2^6",
+      "B": "2^7",
+      "C": "2^12",
+      "D": "2^13",
+      "E": "2^18"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Bir turda kazanılan puan ((-2)^2)^3 = (4)^3 = (2^2)^3 = 2^6'dır. 2 turda 2 * 2^6 = 2^7 puan kazanılır."
+  },
+  {
+    "id": "batch_004_047",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "orta",
+    "soru": "Bir depoda 4^3 adet kutu bulunmaktadır. Her kutunun içinde 2^2 adet kalem olduğuna göre, toplam kalem sayısı kaçtır? (Cevabı 2'nin kuvveti olarak veriniz.)",
+    "secenekler": {
+      "A": "2^6",
+      "B": "2^7",
+      "C": "2^8",
+      "D": "2^9",
+      "E": "2^10"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Kutu sayısı 4^3 = (2^2)^3 = 2^6'dır. Her kutuda 2^2 kalem olduğuna göre, toplam kalem sayısı 2^6 * 2^2 = 2^8'dir."
+  },
+  {
+    "id": "batch_004_048",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "İfadesinin değeri kaçtır? (3^7 * 9^-2) / 27^1",
+    "secenekler": {
+      "A": "3^-1",
+      "B": "3^0",
+      "C": "3^1",
+      "D": "3^2",
+      "E": "3^3"
+    },
+    "dogru_cevap": "B",
+    "cozum": "(3^7 * 9^-2) / 27^1 = (3^7 * (3^2)^-2) / 3^3 = (3^7 * 3^-4) / 3^3 = 3^(7-4-3) = 3^0 = 1."
+  },
+  {
+    "id": "batch_004_049",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "Bir bilgisayarın işlemcisi saniyede 10^9 işlem yapabilmektedir. Bu işlemci, 10^12 işlemi kaç saniyede tamamlar? (Cevabı 10'un kuvveti olarak veriniz.)",
+    "secenekler": {
+      "A": "10^1",
+      "B": "10^2",
+      "C": "10^3",
+      "D": "10^4",
+      "E": "10^5"
+    },
+    "dogru_cevap": "C",
+    "cozum": "İşlem süresi = Toplam işlem / Saniyedeki işlem sayısı = 10^12 / 10^9 = 10^(12-9) = 10^3 saniye."
+  },
+  {
+    "id": "batch_004_050",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "Bir depoda 2^10 adet ürün bulunmaktadır. Bu ürünlerin yarısı satılmış, kalanların yarısı ise bağışlanmıştır. Geriye kalan ürün sayısı kaçtır?",
+    "secenekler": {
+      "A": "2^6",
+      "B": "2^7",
+      "C": "2^8",
+      "D": "2^9",
+      "E": "2^10"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Ürünlerin yarısı satılınca 2^10 / 2^1 = 2^9 ürün kalır. Kalanların yarısı bağışlanınca 2^9 / 2^1 = 2^8 ürün kalır."
+  }
+]

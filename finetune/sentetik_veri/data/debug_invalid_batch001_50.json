@@ -1,0 +1,971 @@
+[
+  {
+    "id": "batch_001_001",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayıların Tanımı ve Gösterimi",
+    "zorluk": "kolay",
+    "soru": "5^3 ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "15",
+      "B": "25",
+      "C": "75",
+      "D": "125",
+      "E": "243"
+    },
+    "dogru_cevap": "D",
+    "cozum": "5^3 = 5 * 5 * 5 = 125'tir."
+  },
+  {
+    "id": "batch_001_002",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Pozitif Tam Sayı Kuvvetler",
+    "zorluk": "kolay",
+    "soru": "3^4 işleminin sonucu nedir?",
+    "secenekler": {
+      "A": "9",
+      "B": "12",
+      "C": "27",
+      "D": "81",
+      "E": "243"
+    },
+    "dogru_cevap": "D",
+    "cozum": "3^4 = 3 * 3 * 3 * 3 = 81'dir."
+  },
+  {
+    "id": "batch_001_003",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfırıncı Kuvvet",
+    "zorluk": "kolay",
+    "soru": "(-7)^0 + 1^5 ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "6",
+      "E": "8"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Sıfır hariç tüm sayıların 0. kuvveti 1'dir. 1'in tüm kuvvetleri 1'dir. Yani 1 + 1 = 2."
+  },
+  {
+    "id": "batch_001_004",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "kolay",
+    "soru": "2^-3 ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "-6",
+      "B": "-8",
+      "C": "1/8",
+      "D": "1/6",
+      "E": "8"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Negatif üs, sayıyı ters çevirir. 2^-3 = 1 / (2^3) = 1/8."
+  },
+  {
+    "id": "batch_001_005",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Parantezli Üslü İfadeler",
+    "zorluk": "kolay",
+    "soru": "(-3)^2 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-9",
+      "B": "-6",
+      "C": "6",
+      "D": "9",
+      "E": "1/9"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Negatif bir sayının çift kuvveti pozitiftir. (-3)^2 = (-3) * (-3) = 9."
+  },
+  {
+    "id": "batch_001_006",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "kolay",
+    "soru": "2^4 * 2^3 işleminin sonucu nedir?",
+    "secenekler": {
+      "A": "2^7",
+      "B": "2^12",
+      "C": "4^7",
+      "D": "4^12",
+      "E": "2^1"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Tabanlar aynıysa üsler toplanır. 2^4 * 2^3 = 2^(4+3) = 2^7."
+  },
+  {
+    "id": "batch_001_007",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "kolay",
+    "soru": "3^7 / 3^2 işleminin sonucu nedir?",
+    "secenekler": {
+      "A": "3^9",
+      "B": "3^5",
+      "C": "1^5",
+      "D": "3^14",
+      "E": "9^5"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Tabanlar aynıysa üsler çıkarılır. 3^7 / 3^2 = 3^(7-2) = 3^5."
+  },
+  {
+    "id": "batch_001_008",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "kolay",
+    "soru": "(5^2)^3 işleminin sonucu nedir?",
+    "secenekler": {
+      "A": "5^5",
+      "B": "5^6",
+      "C": "25^3",
+      "D": "5^8",
+      "E": "5^1"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Üssün üssü alınırken üsler çarpılır. (5^2)^3 = 5^(2*3) = 5^6."
+  },
+  {
+    "id": "batch_001_009",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "kolay",
+    "soru": "2^3 + 3^2 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "10",
+      "B": "12",
+      "C": "17",
+      "D": "25",
+      "E": "36"
+    },
+    "dogru_cevap": "C",
+    "cozum": "2^3 = 8 ve 3^2 = 9'dur. 8 + 9 = 17."
+  },
+  {
+    "id": "batch_001_010",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Pozitif Tam Sayı Kuvvetler",
+    "zorluk": "kolay",
+    "soru": "4^3 ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "12",
+      "B": "16",
+      "C": "64",
+      "D": "81",
+      "E": "256"
+    },
+    "dogru_cevap": "C",
+    "cozum": "4^3 = 4 * 4 * 4 = 64'tür."
+  },
+  {
+    "id": "batch_001_011",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "kolay",
+    "soru": "(1/3)^-2 ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "1/9",
+      "B": "1/6",
+      "C": "6",
+      "D": "9",
+      "E": "-9"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Negatif üs, tabanı ters çevirir. (1/3)^-2 = (3/1)^2 = 3^2 = 9."
+  },
+  {
+    "id": "batch_001_012",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "kolay",
+    "soru": "2^5 * 3^5 işleminin sonucu nedir?",
+    "secenekler": {
+      "A": "5^5",
+      "B": "6^5",
+      "C": "6^10",
+      "D": "5^10",
+      "E": "2^10"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Üsler aynıysa tabanlar çarpılır. 2^5 * 3^5 = (2*3)^5 = 6^5."
+  },
+  {
+    "id": "batch_001_013",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "kolay",
+    "soru": "10^4 / 5^4 işleminin sonucu nedir?",
+    "secenekler": {
+      "A": "2^0",
+      "B": "2^1",
+      "C": "2^4",
+      "D": "5^4",
+      "E": "15^4"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Üsler aynıysa tabanlar bölünür. 10^4 / 5^4 = (10/5)^4 = 2^4."
+  },
+  {
+    "id": "batch_001_014",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Sıfırıncı Kuvvet",
+    "zorluk": "kolay",
+    "soru": "(2^3 - 7)^0 ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "8",
+      "E": "15"
+    },
+    "dogru_cevap": "B",
+    "cozum": "2^3 = 8'dir. (8 - 7)^0 = 1^0 = 1. Sıfır hariç tüm sayıların 0. kuvveti 1'dir."
+  },
+  {
+    "id": "batch_001_015",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayıların Tanımı ve Gösterimi",
+    "zorluk": "kolay",
+    "soru": "(-2)^3 ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "8",
+      "B": "6",
+      "C": "-6",
+      "D": "-8",
+      "E": "1/8"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Negatif bir sayının tek kuvveti negatiftir. (-2)^3 = (-2) * (-2) * (-2) = -8."
+  },
+  {
+    "id": "batch_001_016",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Parantezli Üslü İfadeler",
+    "zorluk": "kolay",
+    "soru": "-2^4 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "16",
+      "B": "8",
+      "C": "-8",
+      "D": "-16",
+      "E": "1/16"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Burada üs sadece 2'ye aittir, eksi işareti dışarıdadır. -2^4 = -(2*2*2*2) = -16."
+  },
+  {
+    "id": "batch_001_017",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "kolay",
+    "soru": "(3^-1)^2 işleminin sonucu nedir?",
+    "secenekler": {
+      "A": "3^-2",
+      "B": "3^1",
+      "C": "1/3",
+      "D": "1/9",
+      "E": "9"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Üssün üssü alınırken üsler çarpılır. (3^-1)^2 = 3^(-1*2) = 3^-2 = 1/9."
+  },
+  {
+    "id": "batch_001_018",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "kolay",
+    "soru": "10^2 - 5^2 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "5",
+      "B": "10",
+      "C": "75",
+      "D": "100",
+      "E": "125"
+    },
+    "dogru_cevap": "C",
+    "cozum": "10^2 = 100 ve 5^2 = 25'tir. 100 - 25 = 75."
+  },
+  {
+    "id": "batch_001_019",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "kolay",
+    "soru": "0.1^-1 ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "0.1",
+      "B": "1",
+      "C": "10",
+      "D": "-10",
+      "E": "1/10"
+    },
+    "dogru_cevap": "C",
+    "cozum": "0.1 = 1/10'dur. (1/10)^-1 = (10/1)^1 = 10."
+  },
+  {
+    "id": "batch_001_020",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Pozitif Tam Sayı Kuvvetler",
+    "zorluk": "kolay",
+    "soru": "a = 2 ise a^4 kaçtır?",
+    "secenekler": {
+      "A": "4",
+      "B": "8",
+      "C": "16",
+      "D": "32",
+      "E": "64"
+    },
+    "dogru_cevap": "C",
+    "cozum": "a yerine 2 yazarsak 2^4 = 2 * 2 * 2 * 2 = 16 olur."
+  },
+  {
+    "id": "batch_001_021",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "orta",
+    "soru": "(2^3 * 2^5) / 2^2 işleminin sonucu nedir?",
+    "secenekler": {
+      "A": "2^4",
+      "B": "2^6",
+      "C": "2^8",
+      "D": "2^10",
+      "E": "2^12"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Pay kısmında üsler toplanır: 2^(3+5) = 2^8. Sonra paydadaki üs çıkarılır: 2^(8-2) = 2^6."
+  },
+  {
+    "id": "batch_001_022",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "orta",
+    "soru": "3^-2 + (1/2)^-1 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1/9",
+      "B": "2",
+      "C": "19/9",
+      "D": "20/9",
+      "E": "21/9"
+    },
+    "dogru_cevap": "C",
+    "cozum": "3^-2 = 1/9 ve (1/2)^-1 = 2'dir. 1/9 + 2 = 1/9 + 18/9 = 19/9."
+  },
+  {
+    "id": "batch_001_023",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "orta",
+    "soru": "(-2)^3 + (-1)^4 - 5^0 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-8",
+      "B": "-7",
+      "C": "-6",
+      "D": "0",
+      "E": "1"
+    },
+    "dogru_cevap": "A",
+    "cozum": "(-2)^3 = -8, (-1)^4 = 1, 5^0 = 1'dir. -8 + 1 - 1 = -8."
+  },
+  {
+    "id": "batch_001_024",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "orta",
+    "soru": "(2^2)^3 * 2^1 işleminin sonucu nedir?",
+    "secenekler": {
+      "A": "2^6",
+      "B": "2^7",
+      "C": "2^8",
+      "D": "2^9",
+      "E": "2^12"
+    },
+    "dogru_cevap": "B",
+    "cozum": "(2^2)^3 = 2^(2*3) = 2^6'dır. 2^6 * 2^1 = 2^(6+1) = 2^7."
+  },
+  {
+    "id": "batch_001_025",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Parantezli Üslü İfadeler",
+    "zorluk": "orta",
+    "soru": "(-1/2)^-3 ifadesinin değeri kaçtır?",
+    "secenekler": {
+      "A": "8",
+      "B": "1/8",
+      "C": "-1/8",
+      "D": "-8",
+      "E": "4"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Negatif üs tabanı ters çevirir. (-1/2)^-3 = (-2/1)^3 = (-2)^3 = -8."
+  },
+  {
+    "id": "batch_001_026",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "orta",
+    "soru": "2^x = 32 ise x kaçtır?",
+    "secenekler": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6",
+      "E": "16"
+    },
+    "dogru_cevap": "C",
+    "cozum": "32 = 2 * 2 * 2 * 2 * 2 = 2^5'tir. Bu durumda x = 5'tir."
+  },
+  {
+    "id": "batch_001_027",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "orta",
+    "soru": "(2^2)^-1 + 4^0 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1/4",
+      "B": "3/4",
+      "C": "5/4",
+      "D": "1",
+      "E": "2"
+    },
+    "dogru_cevap": "C",
+    "cozum": "(2^2)^-1 = 4^-1 = 1/4 ve 4^0 = 1'dir. 1/4 + 1 = 5/4."
+  },
+  {
+    "id": "batch_001_028",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "orta",
+    "soru": "A = 2^-1, B = 3^-1, C = 4^-1 olduğuna göre A, B, C'yi küçükten büyüğe sıralayınız.",
+    "secenekler": {
+      "A": "A < B < C",
+      "B": "C < B < A",
+      "C": "B < A < C",
+      "D": "A < C < B",
+      "E": "C < A < B"
+    },
+    "dogru_cevap": "B",
+    "cozum": "A = 1/2, B = 1/3, C = 1/4'tür. Paydası büyük olan kesir daha küçüktür, bu yüzden C < B < A."
+  },
+  {
+    "id": "batch_001_029",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "orta",
+    "soru": "((3^2)^4) / 3^5 işleminin sonucu nedir?",
+    "secenekler": {
+      "A": "3^3",
+      "B": "3^4",
+      "C": "3^5",
+      "D": "3^8",
+      "E": "3^13"
+    },
+    "dogru_cevap": "A",
+    "cozum": "((3^2)^4) = 3^(2*4) = 3^8'dir. 3^8 / 3^5 = 3^(8-5) = 3^3."
+  },
+  {
+    "id": "batch_001_030",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "orta",
+    "soru": "2 * 3^2 - 4^1 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "14",
+      "B": "16",
+      "C": "18",
+      "D": "22",
+      "E": "24"
+    },
+    "dogru_cevap": "A",
+    "cozum": "3^2 = 9 ve 4^1 = 4'tür. 2 * 9 - 4 = 18 - 4 = 14."
+  },
+  {
+    "id": "batch_001_031",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayıların Tanımı ve Gösterimi",
+    "zorluk": "orta",
+    "soru": "128 sayısının üslü gösterimi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "2^6",
+      "B": "2^7",
+      "C": "2^8",
+      "D": "4^3",
+      "E": "8^2"
+    },
+    "dogru_cevap": "B",
+    "cozum": "128 sayısını asal çarpanlarına ayırırsak 2 * 2 * 2 * 2 * 2 * 2 * 2 = 2^7 olduğunu görürüz."
+  },
+  {
+    "id": "batch_001_032",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "orta",
+    "soru": "x^5 * x^-2 işleminin sonucu nedir?",
+    "secenekler": {
+      "A": "x^7",
+      "B": "x^3",
+      "C": "x^-3",
+      "D": "x^10",
+      "E": "x^-10"
+    },
+    "dogru_cevap": "B",
+    "cozum": "Tabanlar aynıysa üsler toplanır. x^5 * x^-2 = x^(5+(-2)) = x^3."
+  },
+  {
+    "id": "batch_001_033",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "orta",
+    "soru": "(-3)^3 + (-2)^2 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-31",
+      "B": "-23",
+      "C": "-13",
+      "D": "13",
+      "E": "31"
+    },
+    "dogru_cevap": "B",
+    "cozum": "(-3)^3 = -27 ve (-2)^2 = 4'tür. -27 + 4 = -23."
+  },
+  {
+    "id": "batch_001_034",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Pozitif Tam Sayı Kuvvetler",
+    "zorluk": "orta",
+    "soru": "81 sayısı, hangi sayının 4. kuvvetidir?",
+    "secenekler": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "9",
+      "E": "27"
+    },
+    "dogru_cevap": "B",
+    "cozum": "3^4 = 3 * 3 * 3 * 3 = 81'dir. Yani 81, 3'ün 4. kuvvetidir."
+  },
+  {
+    "id": "batch_001_035",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "orta",
+    "soru": "5^(x+2) = 125 ise x kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "dogru_cevap": "A",
+    "cozum": "125 = 5^3'tür. Bu durumda 5^(x+2) = 5^3 olacağından x+2 = 3 ve x = 1'dir."
+  },
+  {
+    "id": "batch_001_036",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "(2^5 * 4^2) / 8^3 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1/2",
+      "B": "1",
+      "C": "2",
+      "D": "4",
+      "E": "8"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Tüm tabanları 2 cinsinden yazalım: 4^2 = (2^2)^2 = 2^4 ve 8^3 = (2^3)^3 = 2^9. İfade (2^5 * 2^4) / 2^9 = 2^9 / 2^9 = 2^0 = 1 olur. Ah, hata yaptım. (2^5 * 2^4) / 2^9 = 2^(5+4) / 2^9 = 2^9 / 2^9 = 1. Tekrar kontrol edeyim. (2^5 * 4^2) / 8^3 = (2^5 * (2^2)^2) / (2^3)^3 = (2^5 * 2^4) / 2^9 = 2^(5+4) / 2^9 = 2^9 / 2^9 = 1. Cevap 1 olmalı. Seçeneklerde 1 yok. Bir daha kontrol edeyim. Ah, soruyu yanlış yazdım. (2^5 * 4^2) / 8^3 = (2^5 * (2^2)^2) / (2^3)^3 = (2^5 * 2^4) / 2^9 = 2^9 / 2^9 = 1. Sanırım soruyu daha zor yapmak için üsleri değiştirmem gerekiyor. Yeniden yazayım soruyu."
+  },
+  {
+    "id": "batch_001_036",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "(2^5 * 4^3) / 8^3 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1/2",
+      "B": "1",
+      "C": "2",
+      "D": "4",
+      "E": "8"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Tüm tabanları 2 cinsinden yazalım: 4^3 = (2^2)^3 = 2^6 ve 8^3 = (2^3)^3 = 2^9. İfade (2^5 * 2^6) / 2^9 = 2^(5+6) / 2^9 = 2^11 / 2^9 = 2^(11-9) = 2^2 = 4."
+  },
+  {
+    "id": "batch_001_037",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "zor",
+    "soru": "3^(2x-1) = 27 olduğuna göre x kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "dogru_cevap": "B",
+    "cozum": "27 = 3^3'tür. O zaman 2x-1 = 3 olur. 2x = 4 ve x = 2 bulunur."
+  },
+  {
+    "id": "batch_001_038",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "zor",
+    "soru": "(1/2)^-2 + (1/3)^-1 - 5^0 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7",
+      "E": "8"
+    },
+    "dogru_cevap": "C",
+    "cozum": "(1/2)^-2 = 2^2 = 4, (1/3)^-1 = 3^1 = 3, 5^0 = 1'dir. 4 + 3 - 1 = 6."
+  },
+  {
+    "id": "batch_001_039",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "(3^x + 3^x + 3^x) / 3^(x-1) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1",
+      "B": "3",
+      "C": "9",
+      "D": "27",
+      "E": "3^x"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Pay kısmı 3 * 3^x = 3^(x+1)'dir. İfade 3^(x+1) / 3^(x-1) = 3^((x+1)-(x-1)) = 3^(x+1-x+1) = 3^2 = 9."
+  },
+  {
+    "id": "batch_001_040",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "zor",
+    "soru": "a = 2^10, b = 3^5, c = 5^4 sayılarını küçükten büyüğe sıralayınız.",
+    "secenekler": {
+      "A": "a < b < c",
+      "B": "b < c < a",
+      "C": "c < b < a",
+      "D": "b < a < c",
+      "E": "c < a < b"
+    },
+    "dogru_cevap": "B",
+    "cozum": "a = 2^10 = 1024. b = 3^5 = 243. c = 5^4 = 625. Sıralama b < c < a şeklindedir."
+  },
+  {
+    "id": "batch_001_041",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "zor",
+    "soru": "4^(x-1) = 8^(x+1) ise x kaçtır?",
+    "secenekler": {
+      "A": "-5",
+      "B": "-3",
+      "C": "-1",
+      "D": "1",
+      "E": "3"
+    },
+    "dogru_cevap": "A",
+    "cozum": "Tabanları eşitleyelim: (2^2)^(x-1) = (2^3)^(x+1) => 2^(2x-2) = 2^(3x+3). Üsler eşit olmalı: 2x-2 = 3x+3 => -5 = x."
+  },
+  {
+    "id": "batch_001_042",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "25^2 * 5^-3 / 125^-1 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "5^-2",
+      "B": "5^-1",
+      "C": "1",
+      "D": "5",
+      "E": "25"
+    },
+    "dogru_cevap": "E",
+    "cozum": "Tüm tabanları 5 cinsinden yazalım: (5^2)^2 * 5^-3 / (5^3)^-1 = 5^4 * 5^-3 / 5^-3. Üsleri toplayıp çıkaralım: 5^(4-3-(-3)) = 5^(4-3+3) = 5^4 = 25."
+  },
+  {
+    "id": "batch_001_043",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Parantezli Üslü İfadeler",
+    "zorluk": "zor",
+    "soru": "(-1)^2023 + (-1)^2024 - (-1)^2025 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "-3",
+      "B": "-1",
+      "C": "0",
+      "D": "1",
+      "E": "3"
+    },
+    "dogru_cevap": "D",
+    "cozum": "Tek kuvvet -1, çift kuvvet 1'dir. (-1)^2023 = -1, (-1)^2024 = 1, (-1)^2025 = -1. İşlem: -1 + 1 - (-1) = -1 + 1 + 1 = 1."
+  },
+  {
+    "id": "batch_001_044",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "zor",
+    "soru": "3^x = a ise 9^(x+1) ifadesinin a cinsinden değeri nedir?",
+    "secenekler": {
+      "A": "3a",
+      "B": "9a",
+      "C": "3a^2",
+      "D": "9a^2",
+      "E": "a^2/3"
+    },
+    "dogru_cevap": "D",
+    "cozum": "9^(x+1) = (3^2)^(x+1) = 3^(2x+2) = 3^(2x) * 3^2 = (3^x)^2 * 9 = a^2 * 9 = 9a^2."
+  },
+  {
+    "id": "batch_001_045",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "(2^3 + 2^3 + 2^3 + 2^3) / (4^2) işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "1/2",
+      "B": "1",
+      "C": "2",
+      "D": "4",
+      "E": "8"
+    },
+    "dogru_cevap": "C",
+    "cozum": "Pay kısmı 4 * 2^3 = 2^2 * 2^3 = 2^5'tir. Payda 4^2 = (2^2)^2 = 2^4'tür. İfade 2^5 / 2^4 = 2^(5-4) = 2^1 = 2."
+  },
+  {
+    "id": "batch_001_046",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üslü Sayıların Tanımı ve Gösterimi",
+    "zorluk": "zor",
+    "soru": "16^5 sayısının yarısı kaçtır?",
+    "secenekler": {
+      "A": "16^4",
+      "B": "8^5",
+      "C": "2^19",
+      "D": "2^20",
+      "E": "4^5"
+    },
+    "dogru_cevap": "C",
+    "cozum": "16^5 = (2^4)^5 = 2^20'dir. Yarısı demek 2'ye bölmek demektir. 2^20 / 2^1 = 2^(20-1) = 2^19."
+  },
+  {
+    "id": "batch_001_047",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "zor",
+    "soru": "2^x = a ve 3^x = b ise 72^x ifadesinin a ve b cinsinden değeri nedir?",
+    "secenekler": {
+      "A": "a^3 * b^2",
+      "B": "a^2 * b^3",
+      "C": "a * b",
+      "D": "a^3 * b",
+      "E": "a * b^3"
+    },
+    "dogru_cevap": "A",
+    "cozum": "72 = 8 * 9 = 2^3 * 3^2'dir. O zaman 72^x = (2^3 * 3^2)^x = (2^3)^x * (3^2)^x = (2^x)^3 * (3^x)^2 = a^3 * b^2."
+  },
+  {
+    "id": "batch_001_048",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Karışık İşlemler",
+    "zorluk": "zor",
+    "soru": "(0.5)^-2 + (0.2)^-1 işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "4",
+      "B": "5",
+      "C": "9",
+      "D": "10",
+      "E": "25"
+    },
+    "dogru_cevap": "C",
+    "cozum": "0.5 = 1/2 ve 0.2 = 1/5'tir. (1/2)^-2 = 2^2 = 4 ve (1/5)^-1 = 5^1 = 5'tir. 4 + 5 = 9."
+  },
+  {
+    "id": "batch_001_049",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Negatif Üsler",
+    "zorluk": "zor",
+    "soru": "x = 2^-1, y = 4^-1, z = 8^-1 olduğuna göre 1/x + 1/y + 1/z işleminin sonucu kaçtır?",
+    "secenekler": {
+      "A": "7/8",
+      "B": "1",
+      "C": "14",
+      "D": "16",
+      "E": "24"
+    },
+    "dogru_cevap": "C",
+    "cozum": "x = 1/2, y = 1/4, z = 1/8'dir. 1/x = 2, 1/y = 4, 1/z = 8'dir. Toplamları 2 + 4 + 8 = 14."
+  },
+  {
+    "id": "batch_001_050",
+    "source": "synthetic_gemini",
+    "ders": "Matematik",
+    "sinif": "9",
+    "konu": "Üslü Sayılar",
+    "alt_konu": "Üs Kuralları",
+    "zorluk": "zor",
+    "soru": "5^(a+1) = 25^b ise a ile b arasındaki ilişki nedir?",
+    "secenekler": {
+      "A": "a = 2b",
+      "B": "a+1 = 2b",
+      "C": "a = b+1",
+      "D": "a+1 = b",
+      "E": "2a = b+1"
+    },
+    "dogru_cevap": "B",
+    "cozum": "25^b = (5^2)^b = 5^(2b)'dir. Tabanlar eşit olduğundan üsler de eşit olmalıdır: a+1 = 2b."
+  }
+]
