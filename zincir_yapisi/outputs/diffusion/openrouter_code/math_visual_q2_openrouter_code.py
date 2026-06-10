@@ -8,20 +8,46 @@ OUTPUT_PATH = 'C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_proje
 Path(OUTPUT_PATH).parent.mkdir(parents=True, exist_ok=True)
 
 import matplotlib.pyplot as plt
+import matplotlib.patches as patches
 
 fig, ax = plt.subplots(figsize=(10, 10))
 
-ax.text(0.5, 0.8, 'Kum Taneleri', fontsize=24, ha='center', va='center')
-ax.text(0.5, 0.7, '800...0 (64 basamaklı)', fontsize=20, ha='center', va='center')
+# Terazi tabanı
+ax.add_patch(patches.Rectangle((0.2, 0.2), 0.6, 0.05, color='gray'))
 
-ax.text(0.5, 0.5, 'Yıldız Sayısı', fontsize=24, ha='center', va='center')
-ax.text(0.5, 0.4, '10...0 (23 basamaklı)', fontsize=20, ha='center', va='center')
+# Terazi direği
+ax.add_patch(patches.Rectangle((0.48, 0.25), 0.04, 0.4, color='gray'))
+
+# Terazi kolu
+ax.add_patch(patches.Rectangle((0.2, 0.63), 0.6, 0.02, color='darkgray'))
+
+# Sol kefe ipi
+ax.plot([0.3, 0.3], [0.63, 0.5], color='black', linestyle='-')
+ax.plot([0.35, 0.35], [0.63, 0.5], color='black', linestyle='-')
+
+# Sol kefe
+ax.add_patch(patches.Rectangle((0.28, 0.45), 0.1, 0.05, color='lightgray'))
+
+# Sağ kefe ipi
+ax.plot([0.65, 0.65], [0.63, 0.5], color='black', linestyle='-')
+ax.plot([0.7, 0.7], [0.63, 0.5], color='black', linestyle='-')
+
+# Sağ kefe
+ax.add_patch(patches.Rectangle((0.63, 0.45), 0.1, 0.05, color='lightgray'))
+
+# Sol ağırlık
+ax.add_patch(patches.Circle((0.315, 0.475), 0.03, color='darkred'))
+ax.text(0.315, 0.475, '$3^2$', color='white', ha='center', va='center', fontsize=16)
+
+# Sağ ağırlık
+ax.add_patch(patches.Circle((0.665, 0.475), 0.03, color='darkblue'))
+ax.text(0.665, 0.475, '$9^x$', color='white', ha='center', va='center', fontsize=16)
 
 ax.set_xlim(0, 1)
 ax.set_ylim(0, 1)
+ax.set_aspect('equal')
 ax.axis('off')
 
-plt.tight_layout()
 fig.savefig(OUTPUT_PATH, dpi=160, bbox_inches="tight")
 
 try:

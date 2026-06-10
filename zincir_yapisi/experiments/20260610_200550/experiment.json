@@ -1,0 +1,586 @@
+{
+  "experiment_id": "20260610_200550",
+  "timestamp": "2026-06-10T20:05:50",
+  "inputs": {
+    "lesson": "Matematik",
+    "grade": "9",
+    "topic": "Üslü Sayılar",
+    "subtopic": "Üslü Sayıların Tanımı ve Gösterimi",
+    "difficulty": "orta",
+    "question_count": 3,
+    "choice_count": 5,
+    "visual_question_count": 1,
+    "generate_visual": true,
+    "generator_provider": "openrouter",
+    "generator_model": "google/gemini-2.5-flash",
+    "selected_image_backends": [
+      "openrouter",
+      "openrouter_code"
+    ],
+    "judge_provider": "openrouter",
+    "question_corrector_provider": "openrouter",
+    "question_corrector_model": "google/gemini-2.5-flash",
+    "vlm_judge_provider": "openrouter"
+  },
+  "timings": {
+    "rag_seconds": 0.159,
+    "generation_seconds": 5.583,
+    "judge_seconds": 7.172,
+    "correction_seconds": 5.139,
+    "diffusion_seconds": 15.898,
+    "vlm_seconds": 13.087,
+    "total_seconds": 53.128
+  },
+  "summary": {
+    "experiment_id": "20260610_200550",
+    "timestamp": "2026-06-10T20:05:50",
+    "lesson": "Matematik",
+    "grade": "9",
+    "topic": "Üslü Sayılar",
+    "subtopic": "Üslü Sayıların Tanımı ve Gösterimi",
+    "difficulty": "orta",
+    "question_count_requested": 3,
+    "choice_count": 5,
+    "visual_question_count_requested": 1,
+    "visual_prompt_count_found": 1,
+    "image_count_generated": 2,
+    "generator_provider": "openrouter",
+    "generator_model": "google/gemini-2.5-flash",
+    "selected_image_backends": "openrouter | openrouter_code",
+    "judge_provider": "openrouter",
+    "vlm_judge_provider": "openrouter",
+    "time_rag_seconds": 0.159,
+    "time_generation_seconds": 5.583,
+    "time_judge_seconds": 7.172,
+    "time_diffusion_seconds": 15.898,
+    "time_vlm_seconds": 13.087,
+    "time_correction_seconds": 5.139,
+    "time_total_seconds": 53.128,
+    "question_corrector_provider": "openrouter",
+    "question_corrector_model": "google/gemini-2.5-flash",
+    "question_corrector_changed": true,
+    "question_corrector_summary": "Soru 1'deki doğru cevap ile çözüm arasındaki tutarsızlık giderildi. Çözümde 2 tam sayı olduğu belirtildiği için Doğru Cevap 'C' yerine 'B' olarak düzeltildi.",
+    "judge_score": 76.0,
+    "judge_final_score": 76.0,
+    "judge_accepted": false,
+    "judge_summary": "Üretilen soruların format uyumluluğu ve görsel gereksinimleri büyük ölçüde karşılamasına rağmen, ilk sorudaki matematiksel hata ve çözümdeki yanlışlık nedeniyle kabul edilemez. Diğer soruların matematiksel doğruluğu ve çözüm kalitesi iyi düzeydedir. İlk sorunun düzeltilmesi gerekmektedir.",
+    "judge_model": "google/gemini-2.5-flash",
+    "metric_curriculum_alignment_score": 100.0,
+    "metric_curriculum_alignment_weight": 0.15,
+    "metric_curriculum_alignment_reason": "Ders, sınıf, konu ve alt konu (Üslü Sayılar, Üslü Sayıların Tanımı ve Gösterimi) ile tamamen uyumludur. RAG bağlamındaki üslü sayılarla ilgili örnekler ve tanımlar sorularla ilişkilidir.",
+    "metric_difficulty_appropriateness_score": 80.0,
+    "metric_difficulty_appropriateness_weight": 0.1,
+    "metric_difficulty_appropriateness_reason": "Soruların zorluk seviyesi 'orta' olarak belirtilmiştir ve bu seviyeye uygun görünmektedir. Zorluk gerekçeleri de mantıklıdır. Ancak Soru 1'deki hata, zorluk değerlendirmesini de etkilemektedir.",
+    "metric_format_compliance_score": 100.0,
+    "metric_format_compliance_weight": 0.15,
+    "metric_format_compliance_reason": "İstenen soru sayısı (3), şık sayısı (5) ve çıktı formatı eksiksiz ve doğru bir şekilde uygulanmıştır.",
+    "metric_language_clarity_score": 100.0,
+    "metric_language_clarity_weight": 0.05,
+    "metric_language_clarity_reason": "Türkçe anlatım açık, anlaşılır ve dilbilgisi açısından hatasızdır. Yaş düzeyine uygun bir dil kullanılmıştır.",
+    "metric_mathematical_correctness_score": 40.0,
+    "metric_mathematical_correctness_weight": 0.3,
+    "metric_mathematical_correctness_reason": "Soru 1'in doğru cevabı ve çözümü hatalıdır. 2^-1 ve 2^-2 tam sayı değildir, bu nedenle tam sayı olan ifade sayısı 2 olmalıdır (2^3 ve 2^4). Ancak doğru cevap C (3) olarak verilmiştir. Çözümde ise 'Tam sayı olan ifadeler 2^3 ve 2^4 olmak üzere 2 tanedir.' denilmesine rağmen doğru cevap C olarak işaretlenmiştir. Bu ciddi bir matematiksel tutarsızlıktır.",
+    "metric_solution_quality_score": 60.0,
+    "metric_solution_quality_weight": 0.1,
+    "metric_solution_quality_reason": "Soru 1'in çözümü, doğru cevabı ile çelişmektedir. Çözümde 2 tam sayı olduğu belirtilmesine rağmen doğru cevap 3 olarak işaretlenmiştir. Diğer soruların çözümleri anlaşılır ve doğrudur.",
+    "metric_visual_requirement_compliance_score": 100.0,
+    "metric_visual_requirement_compliance_weight": 0.15,
+    "metric_visual_requirement_compliance_reason": "İlk soru görsel içeriklidir ve görsel promptu kurallara uygundur. Kalan sorular görselsizdir ve 'Görsel: Hayır', 'Görsel Promptu: Yok' ifadeleri kullanılmıştır. Görselin çözüm için yorumlanması gerekliliği de sağlanmıştır."
+  },
+  "questions_table": [
+    {
+      "experiment_id": "20260610_200550",
+      "question_number": 1,
+      "is_visual": true,
+      "has_visual_prompt": true,
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "image_paths": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png | C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+      "image_backends": "openrouter | openrouter_code",
+      "code_paths": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.py",
+      "correct_answer": "B",
+      "question_text": "Aşağıdaki görselde verilen kartların üzerindeki üslü ifadelerden kaç tanesinin değeri bir tam sayıdır?",
+      "option_A": "1",
+      "option_B": "2",
+      "option_C": "3",
+      "option_D": "4",
+      "option_E": "0",
+      "visual_prompt": "Üzerinde \"2^3\", \"2^4\", \"2^-1\", \"2^-2\" ifadelerinin yazılı olduğu dört adet kartın beyaz arka plan üzerinde yan yana durduğu sade bir eğitim görseli.",
+      "difficulty_reason": "Bu soru, üslü ifadelerin tanımını ve negatif üs kavramını bilmeyi gerektirdiğinden orta zorluktadır.",
+      "openrouter_image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "openrouter_model": "google/gemini-3.1-flash-image-preview",
+      "openrouter_code_path": null,
+      "openrouter_language": null,
+      "openrouter_vlm_score": 70.0,
+      "openrouter_vlm_accepted": true,
+      "openrouter_vlm_summary": "Görsel, sorunun içeriğiyle uyumlu ve genel olarak kullanılabilir nitelikte. Ancak üslü ifadelerin gösteriminde matematiksel olarak daha doğru bir format tercih edilmelidir.",
+      "openrouter_vlm_provider": "openrouter",
+      "openrouter_vlm_model": "google/gemini-2.5-flash",
+      "openrouter_code_image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+      "openrouter_code_model": "google/gemini-2.5-flash",
+      "openrouter_code_code_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.py",
+      "openrouter_code_language": "python",
+      "openrouter_code_vlm_score": 90.0,
+      "openrouter_code_vlm_accepted": true,
+      "openrouter_code_vlm_summary": "Görsel, matematik sorusuyla tamamen ilişkili, yazılar okunaklı ve pedagojik olarak uygun. Herhangi bir yanıltıcı veya hatalı ifade içermiyor. Soru bankası için kullanılabilir kalitede.",
+      "openrouter_code_vlm_provider": "openrouter",
+      "openrouter_code_vlm_model": "google/gemini-2.5-flash"
+    },
+    {
+      "experiment_id": "20260610_200550",
+      "question_number": 2,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "image_paths": "",
+      "image_backends": "",
+      "code_paths": "",
+      "correct_answer": "D",
+      "question_text": "x sıfırdan farklı bir gerçek sayı olmak üzere, (x^5 * x^a) / x^2 = x^7 eşitliğini sağlayan a değeri kaçtır?",
+      "option_A": "1",
+      "option_B": "2",
+      "option_C": "3",
+      "option_D": "4",
+      "option_E": "5",
+      "visual_prompt": "Yok",
+      "difficulty_reason": "Bu soru, üslü ifadelerde çarpma ve bölme kurallarını aynı anda uygulamayı gerektirdiğinden orta zorluktadır."
+    },
+    {
+      "experiment_id": "20260610_200550",
+      "question_number": 3,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "image_paths": "",
+      "image_backends": "",
+      "code_paths": "",
+      "correct_answer": "C",
+      "question_text": "(-2)^3 + (-3)^2 - 4^0 işleminin sonucu kaçtır?",
+      "option_A": "-2",
+      "option_B": "-1",
+      "option_C": "0",
+      "option_D": "1",
+      "option_E": "2",
+      "visual_prompt": "Yok",
+      "difficulty_reason": "Bu soru, negatif tabanlı üslü ifadelerin ve sıfırıncı kuvvetin değerlerini doğru bir şekilde hesaplamayı gerektirdiğinden orta zorluktadır."
+    }
+  ],
+  "generated_questions": "Soru 1:\nGörsel: Evet\nGörsel Promptu: Üzerinde \"2^3\", \"2^4\", \"2^-1\", \"2^-2\" ifadelerinin yazılı olduğu dört adet kartın beyaz arka plan üzerinde yan yana durduğu sade bir eğitim görseli.\nSoru Metni: Aşağıdaki görselde verilen kartların üzerindeki üslü ifadelerden kaç tanesinin değeri bir tam sayıdır?\nA) 1\nB) 2\nC) 3\nD) 4\nE) 0\n\nDoğru Cevap: B\n\nÇözüm:\nGörseldeki kartlarda yazan üslü ifadelerin değerlerini bulalım:\n2^3 = 2 * 2 * 2 = 8 (Tam sayı)\n2^4 = 2 * 2 * 2 * 2 = 16 (Tam sayı)\n2^-1 = 1 / 2 (Tam sayı değil)\n2^-2 = 1 / (2^2) = 1 / 4 (Tam sayı değil)\nTam sayı olan ifadeler 2^3 ve 2^4 olmak üzere 2 tanedir.\n\nZorluk Gerekçesi: Bu soru, üslü ifadelerin tanımını ve negatif üs kavramını bilmeyi gerektirdiğinden orta zorluktadır.\n\nSoru 2:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: x sıfırdan farklı bir gerçek sayı olmak üzere, (x^5 * x^a) / x^2 = x^7 eşitliğini sağlayan a değeri kaçtır?\nA) 1\nB) 2\nC) 3\nD) 4\nE) 5\n\nDoğru Cevap: D\n\nÇözüm:\nÜslü sayılarda çarpma işleminde tabanlar aynıysa üsler toplanır: x^5 * x^a = x^(5+a).\nÜslü sayılarda bölme işleminde tabanlar aynıysa üsler çıkarılır: x^(5+a) / x^2 = x^(5+a-2) = x^(a+3).\nVerilen eşitlik x^(a+3) = x^7 olduğuna göre, üsler eşit olmalıdır:\na + 3 = 7\na = 7 - 3\na = 4\n\nZorluk Gerekçesi: Bu soru, üslü ifadelerde çarpma ve bölme kurallarını aynı anda uygulamayı gerektirdiğinden orta zorluktadır.\n\nSoru 3:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: (-2)^3 + (-3)^2 - 4^0 işleminin sonucu kaçtır?\nA) -2\nB) -1\nC) 0\nD) 1\nE) 2\n\nDoğru Cevap: C\n\nÇözüm:\nÜslü ifadelerin değerlerini tek tek bulalım:\n(-2)^3 = (-2) * (-2) * (-2) = -8\n(-3)^2 = (-3) * (-3) = 9\n4^0 = 1 (Sıfırdan farklı bir sayının sıfırıncı kuvveti 1'dir.)\nŞimdi bu değerleri işlemde yerine yazalım:\n-8 + 9 - 1\n= 1 - 1\n= 0\n\nZorluk Gerekçesi: Bu soru, negatif tabanlı üslü ifadelerin ve sıfırıncı kuvvetin değerlerini doğru bir şekilde hesaplamayı gerektirdiğinden orta zorluktadır.",
+  "original_generated_questions": "Soru 1:\nGörsel: Evet\nGörsel Promptu: Üzerinde \"2^3\", \"2^4\", \"2^-1\", \"2^-2\" ifadelerinin yazılı olduğu dört adet kartın beyaz arka plan üzerinde yan yana durduğu sade bir eğitim görseli.\nSoru Metni: Aşağıdaki görselde verilen kartların üzerindeki üslü ifadelerden kaç tanesinin değeri bir tam sayıdır?\nA) 1\nB) 2\nC) 3\nD) 4\nE) 0\n\nDoğru Cevap: C\n\nÇözüm:\nGörseldeki kartlarda yazan üslü ifadelerin değerlerini bulalım:\n2^3 = 2 * 2 * 2 = 8 (Tam sayı)\n2^4 = 2 * 2 * 2 * 2 = 16 (Tam sayı)\n2^-1 = 1 / 2 (Tam sayı değil)\n2^-2 = 1 / (2^2) = 1 / 4 (Tam sayı değil)\nTam sayı olan ifadeler 2^3 ve 2^4 olmak üzere 2 tanedir.\n\nZorluk Gerekçesi: Bu soru, üslü ifadelerin tanımını ve negatif üs kavramını bilmeyi gerektirdiğinden orta zorluktadır.\n\nSoru 2:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: x sıfırdan farklı bir gerçek sayı olmak üzere, (x^5 * x^a) / x^2 = x^7 eşitliğini sağlayan a değeri kaçtır?\nA) 1\nB) 2\nC) 3\nD) 4\nE) 5\n\nDoğru Cevap: D\n\nÇözüm:\nÜslü sayılarda çarpma işleminde tabanlar aynıysa üsler toplanır: x^5 * x^a = x^(5+a).\nÜslü sayılarda bölme işleminde tabanlar aynıysa üsler çıkarılır: x^(5+a) / x^2 = x^(5+a-2) = x^(a+3).\nVerilen eşitlik x^(a+3) = x^7 olduğuna göre, üsler eşit olmalıdır:\na + 3 = 7\na = 7 - 3\na = 4\n\nZorluk Gerekçesi: Bu soru, üslü ifadelerde çarpma ve bölme kurallarını aynı anda uygulamayı gerektirdiğinden orta zorluktadır.\n\nSoru 3:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: (-2)^3 + (-3)^2 - 4^0 işleminin sonucu kaçtır?\nA) -2\nB) -1\nC) 0\nD) 1\nE) 2\n\nDoğru Cevap: C\n\nÇözüm:\nÜslü ifadelerin değerlerini tek tek bulalım:\n(-2)^3 = (-2) * (-2) * (-2) = -8\n(-3)^2 = (-3) * (-3) = 9\n4^0 = 1 (Sıfırdan farklı bir sayının sıfırıncı kuvveti 1'dir.)\nŞimdi bu değerleri işlemde yerine yazalım:\n-8 + 9 - 1\n= 1 - 1\n= 0\n\nZorluk Gerekçesi: Bu soru, negatif tabanlı üslü ifadelerin ve sıfırıncı kuvvetin değerlerini doğru bir şekilde hesaplamayı gerektirdiğinden orta zorluktadır.",
+  "correction_result": {
+    "corrected_questions": "Soru 1:\nGörsel: Evet\nGörsel Promptu: Üzerinde \"2^3\", \"2^4\", \"2^-1\", \"2^-2\" ifadelerinin yazılı olduğu dört adet kartın beyaz arka plan üzerinde yan yana durduğu sade bir eğitim görseli.\nSoru Metni: Aşağıdaki görselde verilen kartların üzerindeki üslü ifadelerden kaç tanesinin değeri bir tam sayıdır?\nA) 1\nB) 2\nC) 3\nD) 4\nE) 0\n\nDoğru Cevap: B\n\nÇözüm:\nGörseldeki kartlarda yazan üslü ifadelerin değerlerini bulalım:\n2^3 = 2 * 2 * 2 = 8 (Tam sayı)\n2^4 = 2 * 2 * 2 * 2 = 16 (Tam sayı)\n2^-1 = 1 / 2 (Tam sayı değil)\n2^-2 = 1 / (2^2) = 1 / 4 (Tam sayı değil)\nTam sayı olan ifadeler 2^3 ve 2^4 olmak üzere 2 tanedir.\n\nZorluk Gerekçesi: Bu soru, üslü ifadelerin tanımını ve negatif üs kavramını bilmeyi gerektirdiğinden orta zorluktadır.\n\nSoru 2:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: x sıfırdan farklı bir gerçek sayı olmak üzere, (x^5 * x^a) / x^2 = x^7 eşitliğini sağlayan a değeri kaçtır?\nA) 1\nB) 2\nC) 3\nD) 4\nE) 5\n\nDoğru Cevap: D\n\nÇözüm:\nÜslü sayılarda çarpma işleminde tabanlar aynıysa üsler toplanır: x^5 * x^a = x^(5+a).\nÜslü sayılarda bölme işleminde tabanlar aynıysa üsler çıkarılır: x^(5+a) / x^2 = x^(5+a-2) = x^(a+3).\nVerilen eşitlik x^(a+3) = x^7 olduğuna göre, üsler eşit olmalıdır:\na + 3 = 7\na = 7 - 3\na = 4\n\nZorluk Gerekçesi: Bu soru, üslü ifadelerde çarpma ve bölme kurallarını aynı anda uygulamayı gerektirdiğinden orta zorluktadır.\n\nSoru 3:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: (-2)^3 + (-3)^2 - 4^0 işleminin sonucu kaçtır?\nA) -2\nB) -1\nC) 0\nD) 1\nE) 2\n\nDoğru Cevap: C\n\nÇözüm:\nÜslü ifadelerin değerlerini tek tek bulalım:\n(-2)^3 = (-2) * (-2) * (-2) = -8\n(-3)^2 = (-3) * (-3) = 9\n4^0 = 1 (Sıfırdan farklı bir sayının sıfırıncı kuvveti 1'dir.)\nŞimdi bu değerleri işlemde yerine yazalım:\n-8 + 9 - 1\n= 1 - 1\n= 0\n\nZorluk Gerekçesi: Bu soru, negatif tabanlı üslü ifadelerin ve sıfırıncı kuvvetin değerlerini doğru bir şekilde hesaplamayı gerektirdiğinden orta zorluktadır.",
+    "changed": true,
+    "summary": "Soru 1'deki doğru cevap ile çözüm arasındaki tutarsızlık giderildi. Çözümde 2 tam sayı olduğu belirtildiği için Doğru Cevap 'C' yerine 'B' olarak düzeltildi.",
+    "changes": [
+      {
+        "question_number": 1,
+        "issue": "Doğru Cevap ile Çözüm arasında tutarsızlık vardı. Çözümde 2 tam sayı olduğu belirtilmesine rağmen Doğru Cevap C (3) olarak işaretlenmişti.",
+        "fix": "Doğru Cevap, çözümle tutarlı olacak şekilde B (2) olarak düzeltildi."
+      }
+    ],
+    "provider": "openrouter",
+    "model": "google/gemini-2.5-flash",
+    "original_questions": "Soru 1:\nGörsel: Evet\nGörsel Promptu: Üzerinde \"2^3\", \"2^4\", \"2^-1\", \"2^-2\" ifadelerinin yazılı olduğu dört adet kartın beyaz arka plan üzerinde yan yana durduğu sade bir eğitim görseli.\nSoru Metni: Aşağıdaki görselde verilen kartların üzerindeki üslü ifadelerden kaç tanesinin değeri bir tam sayıdır?\nA) 1\nB) 2\nC) 3\nD) 4\nE) 0\n\nDoğru Cevap: C\n\nÇözüm:\nGörseldeki kartlarda yazan üslü ifadelerin değerlerini bulalım:\n2^3 = 2 * 2 * 2 = 8 (Tam sayı)\n2^4 = 2 * 2 * 2 * 2 = 16 (Tam sayı)\n2^-1 = 1 / 2 (Tam sayı değil)\n2^-2 = 1 / (2^2) = 1 / 4 (Tam sayı değil)\nTam sayı olan ifadeler 2^3 ve 2^4 olmak üzere 2 tanedir.\n\nZorluk Gerekçesi: Bu soru, üslü ifadelerin tanımını ve negatif üs kavramını bilmeyi gerektirdiğinden orta zorluktadır.\n\nSoru 2:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: x sıfırdan farklı bir gerçek sayı olmak üzere, (x^5 * x^a) / x^2 = x^7 eşitliğini sağlayan a değeri kaçtır?\nA) 1\nB) 2\nC) 3\nD) 4\nE) 5\n\nDoğru Cevap: D\n\nÇözüm:\nÜslü sayılarda çarpma işleminde tabanlar aynıysa üsler toplanır: x^5 * x^a = x^(5+a).\nÜslü sayılarda bölme işleminde tabanlar aynıysa üsler çıkarılır: x^(5+a) / x^2 = x^(5+a-2) = x^(a+3).\nVerilen eşitlik x^(a+3) = x^7 olduğuna göre, üsler eşit olmalıdır:\na + 3 = 7\na = 7 - 3\na = 4\n\nZorluk Gerekçesi: Bu soru, üslü ifadelerde çarpma ve bölme kurallarını aynı anda uygulamayı gerektirdiğinden orta zorluktadır.\n\nSoru 3:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: (-2)^3 + (-3)^2 - 4^0 işleminin sonucu kaçtır?\nA) -2\nB) -1\nC) 0\nD) 1\nE) 2\n\nDoğru Cevap: C\n\nÇözüm:\nÜslü ifadelerin değerlerini tek tek bulalım:\n(-2)^3 = (-2) * (-2) * (-2) = -8\n(-3)^2 = (-3) * (-3) = 9\n4^0 = 1 (Sıfırdan farklı bir sayının sıfırıncı kuvveti 1'dir.)\nŞimdi bu değerleri işlemde yerine yazalım:\n-8 + 9 - 1\n= 1 - 1\n= 0\n\nZorluk Gerekçesi: Bu soru, negatif tabanlı üslü ifadelerin ve sıfırıncı kuvvetin değerlerini doğru bir şekilde hesaplamayı gerektirdiğinden orta zorluktadır."
+  },
+  "user_request": "Ders: Matematik\nSınıf: 9\nKonu: Üslü Sayılar\nAlt Konu: Üslü Sayıların Tanımı ve Gösterimi\nZorluk: orta\nSoru Sayısı: 3\nŞık Sayısı: 5\nGörsel İçerikli Soru Sayısı: 1\n\nGörsel içerikli soru üretim sözleşmesi:\n- İlk 1 soru kesinlikle görsel içerikli olsun; kalan sorular kesinlikle görselsiz olsun.\n- Görsel içerikli soru sayısı tam olarak 1 olmalıdır; eksik veya fazla üretme.\n- Görsel içerikli sorularda `Görsel: Evet` yaz.\n- Görsel içermeyen sorularda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Görsel içerikli sorularda öğrencinin çözüm için görseli yorumlaması zorunlu olsun.\n- Görsel yalnızca süsleme olmasın; soru verisinin bir kısmını taşısın.\n- Soru metni görsele açıkça atıf yapsın: \"Aşağıdaki görsele göre...\" veya \"Görseldeki düzeneğe göre...\" gibi.\n- Her görsel içerikli soru için `Görsel Promptu` alanında tek satırlık, doğrudan text-to-image modeline veya kod tabanlı görsel üreticiye verilebilir Türkçe bir prompt yaz.\n- `Görsel Promptu` bir matematik çözümü değil, yalnızca görsel üretim talimatı olmalıdır.\n- `Görsel Promptu` içinde \"çöz\", \"hesapla\", \"cevabı bul\", \"adım adım çöz\" gibi ifadeler kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, şıklar veya hangi şıkkın doğru olduğu bulunmasın.\n- `Görsel Promptu` sade eğitim görseli, net etiketler, kısa Türkçe yazılar, açık arka plan ve gereksiz nesne olmaması gibi görsel kalite talimatları içersin.\n- `Görsel Promptu` tek satır olsun; madde işareti veya çok satırlı açıklama yazma.\n\nBu parametrelere göre tam olarak 3 adet 5 şıklı çoktan seçmeli soru üret.\nCevapta yalnızca aşağıdaki formatta sorular bulunsun; format dışı açıklama yazma.\n\nHer soru için zorunlu format:\n\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\nE) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden orta olduğunu 1-2 cümleyle açıkla.",
+  "rag_context": "[Kaynak 1 | skor=0.6767 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nöntemiyle yazınız. Sonuçlarınızı sınıf arkadaşlarınızın sonuçları ile karşılaştırınız. Elde ettiğiniz sayı kümesini sembol kullanarak yazınız.   \n8. Doğal sayıları ( N ), tam sayıları $( \\mathbb { Z } )$ , rasyonel sayıları ( $\\mathbb { Q }$ ) ve irrasyonel sayıları ( $\\mathbb { Q } ^ { \\prime }$ ) kapsayan bir küme var mıdır? Fikirlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# 9. Sıra Sizde\n\n# Aşağıdaki soruları cevaplayınız.\n\n1.\t Tabloda verilen sayı kümelerini listeleme veya ortak özellik yöntemi ile ifade ederek tabloyu doldurunuz.\n\n<table><tr><td>Kümenin \nAdı</td><td>Kümenin Sözel İfadesi</td><td>Listeleme Yöntemi</td><td>Ortak Özellik \nYöntemi</td></tr><tr><td>T</td><td>tek tam sayilar kümesi</td><td></td><td></td></tr><tr><td>D</td><td>5/2 ile 10√2arasında olanDOGAL sayilar kümesi</td><td></td><td></td></tr><tr><td>Ç</td><td>-3·10-2ile 42arasındaki Çift tam sayilar kümesi</td><td>\n\n[Kaynak 2 | skor=0.6549 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nYanda verilen iş ilanını inceleyiniz.\n\nİşe alınacak kişilerde aranan şartlardan bazılarının belirttiği sayı değerleri matematiksel olarak nasıl ifade edilebilir?\n\nGörüşlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# Sayı Kümeleri\n\nSayı doğrusu üzerinde iki farklı nokta arasında yer alan gerçek sayılar bir aralık belirtir. Gerçek sayılar, sayı doğrusu üzerinde veya aralık gösteriminden farklı olarak başka biçimlerde ifade edilebilir mi? 1 ile 6 arasındaki doğal sayılar, $\\frac { 1 } { 2 } \\dot { 1 } | \\mathbf { e } \\frac { 1 6 } { 3 }$ $\\frac 1 2$ arasındaki rasyonel sayılar aralık şeklinde gösterilebilir mi? Aralık şeklinde ifade edilen veya edilemeyen sayı topluluklarına örnekler veriniz.\n\n# 10. Uygulama\n\n![](images/0534983c65ce47b06a172b87d53d1603801134f0f4cd025422cb3931c4a040ae.jpg)\n\n# Sayı Kümeleri\n\nVerilenleri inceleyerek aşağıdaki soruları cevaplayınız.\n\nBazı firmalara ait otobüsler\n\n[Kaynak 3 | skor=0.6473 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\ni} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma\n$$\n\nBoşlukları uygun şekilde doldurup önermenizi matematiksel olarak doğrulayınız.\n\na ve b nin negatif tam sayı olduğu durumlar için oluşturduğunuz önermeleri matematiksel olarak doğrulayınız. Doğrulama yöntemlerinizi sınıf arkadaşlarınızın kullandığı yöntemlerle karşılaştırarak kullanışlılık açısından değerlendiriniz.\n\n# 1. ÖRNEK\n\nÜslü gösterimlerle çarpma ve bölme işlemlerine dair elde ettiğiniz önermelerden yararlanarak $\\frac { 0 , 5 \\cdot 2 ^ { 7 } } { \\left( - { \\frac { 1 } { 2 } } \\right) ^ { - 3 } }$ ifadesinin eşitini bulunuz. 21-d n\n\n# Çözüm\n\n$$\n0, 5 = \\frac {5}{1 0} = \\frac {1}{2} = 2 ^ {- 1} \\operatorname {v e} \\left(- \\frac {1}{2}\\right) ^ {- 3} = (- 2) ^ {3} = - 2 ^ {3} \\operatorname {o l u r}.\n$$\n\nÜslü gösterimlerde çarpma ve bölme işlemlerin\n\n[Kaynak 4 | skor=0.5840 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nzerinde ulaşabileceği en büyük ve en küçük değerler hangileridir?   \n2. İpin sayı doğrusu üzerinde temas edebildiği gerçek sayılar kümesini ifade ediniz. Bu aralığı sayı doğrusu üzerinde, cebirsel olarak ve kümeyle gösteriniz.   \n3. İpin sayı doğrusu üzerinde ulaşabildiği gerçek sayılar kümesini ifade eden aralık, mutlak değerli eşitsizlik olarak nasıl ifade edilebilir? Bu gösterimin ne anlama geldiğini nasıl ifade edebilirsiniz? Fikirlerinizi sınıf arkadaşlarınızla tartışınız.   \n4. İpin sayı doğrusu üzerinde ulaşamadığı gerçek sayılar kümesi aralık, mutlak değerli eşitsizlik olarak nasıl ifade edilebilir? Bu gösterimin ne anlama geldiğini nasıl ifade edebilirsiniz? Fikirlerinizi sınıf arkadaşlarınızla tartı- şınız.\n\n# 17. ÖRNEK\n\nAşağıdaki tabloda A ve B bitkilerinin dayanabildikleri en düşük ve en yüksek ortalama sıcaklık ${ } ^ { \\circ } \\mathsf { C } )$ değerleri verilmiştir.\n\n<table\n\n[Kaynak 5 | skor=0.5816 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nsıfırdan farklı bir gerçek sayı, a ve b birer tam sayı olsun.\n\n1. Üslü gösterimlerle $\\mathbf { x } ^ { \\mathrm { a } } \\cdot \\mathbf { x } ^ { \\mathrm { b } }$ ve $\\frac { \\mathrm { x ^ { a } } } { \\mathrm { x ^ { b } } }$ işlemlerinin sonuçları nasıl hesaplanabilir? Varsayımlarınızı sınıf arkadaşlarınızla saygı çerçevesinde tartışarak oluşturunuz.\n\n2. Tabloda verilen işlemlerin sonuçlarını örneklerdeki gibi bularak ilgili yere yazınız.\n\n<table><tr><td>İşlem</td><td>İşlemin Aşkı Hâli</td><td>Sonucun Üslü Gösterimi</td></tr><tr><td>23·24</td><td>2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2</td><td>27</td></tr><tr><td>(-6)2·(-6)3·(-6)</td><td></td><td></td></tr><tr><td>(1/5)2·(1/5)5</td><td></td><td></td></tr><tr><td>36·3-4</td><td>3·3·β·β·β·β·β·1/β·1/β·1/β·1/β</td><td>32</td></tr><tr><td>5-4·57</td><td></td><td></td></tr><tr><td>(",
+  "retrieved_docs": [
+    {
+      "id": 102,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 102,
+      "text": "öntemiyle yazınız. Sonuçlarınızı sınıf arkadaşlarınızın sonuçları ile karşılaştırınız. Elde ettiğiniz sayı kümesini sembol kullanarak yazınız.   \n8. Doğal sayıları ( N ), tam sayıları $( \\mathbb { Z } )$ , rasyonel sayıları ( $\\mathbb { Q }$ ) ve irrasyonel sayıları ( $\\mathbb { Q } ^ { \\prime }$ ) kapsayan bir küme var mıdır? Fikirlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# 9. Sıra Sizde\n\n# Aşağıdaki soruları cevaplayınız.\n\n1.\t Tabloda verilen sayı kümelerini listeleme veya ortak özellik yöntemi ile ifade ederek tabloyu doldurunuz.\n\n<table><tr><td>Kümenin \nAdı</td><td>Kümenin Sözel İfadesi</td><td>Listeleme Yöntemi</td><td>Ortak Özellik \nYöntemi</td></tr><tr><td>T</td><td>tek tam sayilar kümesi</td><td></td><td></td></tr><tr><td>D</td><td>5/2 ile 10√2arasında olanDOGAL sayilar kümesi</td><td></td><td></td></tr><tr><td>Ç</td><td>-3·10-2ile 42arasındaki Çift tam sayilar kümesi</td><td>",
+      "rank": 1,
+      "score": 0.6766877770423889
+    },
+    {
+      "id": 90,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 90,
+      "text": "Yanda verilen iş ilanını inceleyiniz.\n\nİşe alınacak kişilerde aranan şartlardan bazılarının belirttiği sayı değerleri matematiksel olarak nasıl ifade edilebilir?\n\nGörüşlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# Sayı Kümeleri\n\nSayı doğrusu üzerinde iki farklı nokta arasında yer alan gerçek sayılar bir aralık belirtir. Gerçek sayılar, sayı doğrusu üzerinde veya aralık gösteriminden farklı olarak başka biçimlerde ifade edilebilir mi? 1 ile 6 arasındaki doğal sayılar, $\\frac { 1 } { 2 } \\dot { 1 } | \\mathbf { e } \\frac { 1 6 } { 3 }$ $\\frac 1 2$ arasındaki rasyonel sayılar aralık şeklinde gösterilebilir mi? Aralık şeklinde ifade edilen veya edilemeyen sayı topluluklarına örnekler veriniz.\n\n# 10. Uygulama\n\n![](images/0534983c65ce47b06a172b87d53d1603801134f0f4cd025422cb3931c4a040ae.jpg)\n\n# Sayı Kümeleri\n\nVerilenleri inceleyerek aşağıdaki soruları cevaplayınız.\n\nBazı firmalara ait otobüsler",
+      "rank": 2,
+      "score": 0.6549159288406372
+    },
+    {
+      "id": 39,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 39,
+      "text": "i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma\n$$\n\nBoşlukları uygun şekilde doldurup önermenizi matematiksel olarak doğrulayınız.\n\na ve b nin negatif tam sayı olduğu durumlar için oluşturduğunuz önermeleri matematiksel olarak doğrulayınız. Doğrulama yöntemlerinizi sınıf arkadaşlarınızın kullandığı yöntemlerle karşılaştırarak kullanışlılık açısından değerlendiriniz.\n\n# 1. ÖRNEK\n\nÜslü gösterimlerle çarpma ve bölme işlemlerine dair elde ettiğiniz önermelerden yararlanarak $\\frac { 0 , 5 \\cdot 2 ^ { 7 } } { \\left( - { \\frac { 1 } { 2 } } \\right) ^ { - 3 } }$ ifadesinin eşitini bulunuz. 21-d n\n\n# Çözüm\n\n$$\n0, 5 = \\frac {5}{1 0} = \\frac {1}{2} = 2 ^ {- 1} \\operatorname {v e} \\left(- \\frac {1}{2}\\right) ^ {- 3} = (- 2) ^ {3} = - 2 ^ {3} \\operatorname {o l u r}.\n$$\n\nÜslü gösterimlerde çarpma ve bölme işlemlerin",
+      "rank": 3,
+      "score": 0.6472573280334473
+    },
+    {
+      "id": 129,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 129,
+      "text": "zerinde ulaşabileceği en büyük ve en küçük değerler hangileridir?   \n2. İpin sayı doğrusu üzerinde temas edebildiği gerçek sayılar kümesini ifade ediniz. Bu aralığı sayı doğrusu üzerinde, cebirsel olarak ve kümeyle gösteriniz.   \n3. İpin sayı doğrusu üzerinde ulaşabildiği gerçek sayılar kümesini ifade eden aralık, mutlak değerli eşitsizlik olarak nasıl ifade edilebilir? Bu gösterimin ne anlama geldiğini nasıl ifade edebilirsiniz? Fikirlerinizi sınıf arkadaşlarınızla tartışınız.   \n4. İpin sayı doğrusu üzerinde ulaşamadığı gerçek sayılar kümesi aralık, mutlak değerli eşitsizlik olarak nasıl ifade edilebilir? Bu gösterimin ne anlama geldiğini nasıl ifade edebilirsiniz? Fikirlerinizi sınıf arkadaşlarınızla tartı- şınız.\n\n# 17. ÖRNEK\n\nAşağıdaki tabloda A ve B bitkilerinin dayanabildikleri en düşük ve en yüksek ortalama sıcaklık ${ } ^ { \\circ } \\mathsf { C } )$ değerleri verilmiştir.\n\n<table",
+      "rank": 4,
+      "score": 0.5840270519256592
+    },
+    {
+      "id": 34,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 34,
+      "text": "sıfırdan farklı bir gerçek sayı, a ve b birer tam sayı olsun.\n\n1. Üslü gösterimlerle $\\mathbf { x } ^ { \\mathrm { a } } \\cdot \\mathbf { x } ^ { \\mathrm { b } }$ ve $\\frac { \\mathrm { x ^ { a } } } { \\mathrm { x ^ { b } } }$ işlemlerinin sonuçları nasıl hesaplanabilir? Varsayımlarınızı sınıf arkadaşlarınızla saygı çerçevesinde tartışarak oluşturunuz.\n\n2. Tabloda verilen işlemlerin sonuçlarını örneklerdeki gibi bularak ilgili yere yazınız.\n\n<table><tr><td>İşlem</td><td>İşlemin Aşkı Hâli</td><td>Sonucun Üslü Gösterimi</td></tr><tr><td>23·24</td><td>2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2·2</td><td>27</td></tr><tr><td>(-6)2·(-6)3·(-6)</td><td></td><td></td></tr><tr><td>(1/5)2·(1/5)5</td><td></td><td></td></tr><tr><td>36·3-4</td><td>3·3·β·β·β·β·β·1/β·1/β·1/β·1/β</td><td>32</td></tr><tr><td>5-4·57</td><td></td><td></td></tr><tr><td>(",
+      "rank": 5,
+      "score": 0.5815573334693909
+    }
+  ],
+  "visual_items": [
+    {
+      "question_number": 1,
+      "question_text": "Soru 1:\nGörsel: Evet\nGörsel Promptu: Üzerinde \"2^3\", \"2^4\", \"2^-1\", \"2^-2\" ifadelerinin yazılı olduğu dört adet kartın beyaz arka plan üzerinde yan yana durduğu sade bir eğitim görseli.\nSoru Metni: Aşağıdaki görselde verilen kartların üzerindeki üslü ifadelerden kaç tanesinin değeri bir tam sayıdır?\nA) 1\nB) 2\nC) 3\nD) 4\nE) 0\n\nDoğru Cevap: B\n\nÇözüm:\nGörseldeki kartlarda yazan üslü ifadelerin değerlerini bulalım:\n2^3 = 2 * 2 * 2 = 8 (Tam sayı)\n2^4 = 2 * 2 * 2 * 2 = 16 (Tam sayı)\n2^-1 = 1 / 2 (Tam sayı değil)\n2^-2 = 1 / (2^2) = 1 / 4 (Tam sayı değil)\nTam sayı olan ifadeler 2^3 ve 2^4 olmak üzere 2 tanedir.\n\nZorluk Gerekçesi: Bu soru, üslü ifadelerin tanımını ve negatif üs kavramını bilmeyi gerektirdiğinden orta zorluktadır.",
+      "prompt": "Üzerinde \"2^3\", \"2^4\", \"2^-1\", \"2^-2\" ifadelerinin yazılı olduğu dört adet kartın beyaz arka plan üzerinde yan yana durduğu sade bir eğitim görseli.",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "vlm_result": {
+        "score": 70.0,
+        "accepted": true,
+        "summary": "Görsel, sorunun içeriğiyle uyumlu ve genel olarak kullanılabilir nitelikte. Ancak üslü ifadelerin gösteriminde matematiksel olarak daha doğru bir format tercih edilmelidir.",
+        "errors": [
+          "Görseldeki üslü ifadeler (2^3, 2^4) matematiksel gösterim olarak hatalıdır. Üsler, taban sayının sağ üst köşesinde daha küçük puntolarla yazılmalıdır. '2^3' yerine '2³' veya '2^4' yerine '2⁴' gibi gösterimler kullanılmalıdır."
+        ],
+        "fix_suggestions": [
+          "Görseldeki üslü ifadelerin matematiksel olarak doğru formatta (örneğin, 2³, 2⁴, 2⁻¹, 2⁻²) yeniden düzenlenmesi gerekmektedir."
+        ],
+        "provider": "openrouter",
+        "model": "google/gemini-2.5-flash",
+        "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+        "image_backend": "openrouter"
+      },
+      "images": [
+        {
+          "backend": "openrouter",
+          "model": "google/gemini-3.1-flash-image-preview",
+          "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+          "code_path": null,
+          "language": null,
+          "vlm_result": {
+            "score": 70.0,
+            "accepted": true,
+            "summary": "Görsel, sorunun içeriğiyle uyumlu ve genel olarak kullanılabilir nitelikte. Ancak üslü ifadelerin gösteriminde matematiksel olarak daha doğru bir format tercih edilmelidir.",
+            "errors": [
+              "Görseldeki üslü ifadeler (2^3, 2^4) matematiksel gösterim olarak hatalıdır. Üsler, taban sayının sağ üst köşesinde daha küçük puntolarla yazılmalıdır. '2^3' yerine '2³' veya '2^4' yerine '2⁴' gibi gösterimler kullanılmalıdır."
+            ],
+            "fix_suggestions": [
+              "Görseldeki üslü ifadelerin matematiksel olarak doğru formatta (örneğin, 2³, 2⁴, 2⁻¹, 2⁻²) yeniden düzenlenmesi gerekmektedir."
+            ],
+            "provider": "openrouter",
+            "model": "google/gemini-2.5-flash",
+            "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+            "image_backend": "openrouter"
+          }
+        },
+        {
+          "backend": "openrouter_code",
+          "model": "google/gemini-2.5-flash",
+          "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+          "code_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.py",
+          "language": "python",
+          "vlm_result": {
+            "score": 90.0,
+            "accepted": true,
+            "summary": "Görsel, matematik sorusuyla tamamen ilişkili, yazılar okunaklı ve pedagojik olarak uygun. Herhangi bir yanıltıcı veya hatalı ifade içermiyor. Soru bankası için kullanılabilir kalitede.",
+            "errors": [],
+            "fix_suggestions": [],
+            "provider": "openrouter",
+            "model": "google/gemini-2.5-flash",
+            "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+            "image_backend": "openrouter_code"
+          }
+        }
+      ]
+    }
+  ],
+  "diffusion_prompts": [
+    "Üzerinde \"2^3\", \"2^4\", \"2^-1\", \"2^-2\" ifadelerinin yazılı olduğu dört adet kartın beyaz arka plan üzerinde yan yana durduğu sade bir eğitim görseli."
+  ],
+  "image_paths": [
+    "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+    "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png"
+  ],
+  "copied_image_paths": [
+    "experiments\\20260610_200550\\images\\math_visual_q1_openrouter.png",
+    "experiments\\20260610_200550\\images\\math_visual_q1_openrouter_code.png"
+  ],
+  "copied_code_paths": [
+    "experiments\\20260610_200550\\codes\\math_visual_q1_openrouter_code.py"
+  ],
+  "judge_result": {
+    "final_score": 76.0,
+    "score": 76.0,
+    "accepted": false,
+    "summary": "Üretilen soruların format uyumluluğu ve görsel gereksinimleri büyük ölçüde karşılamasına rağmen, ilk sorudaki matematiksel hata ve çözümdeki yanlışlık nedeniyle kabul edilemez. Diğer soruların matematiksel doğruluğu ve çözüm kalitesi iyi düzeydedir. İlk sorunun düzeltilmesi gerekmektedir.",
+    "metrics": {
+      "curriculum_alignment": {
+        "score": 100.0,
+        "weight": 0.15,
+        "reason": "Ders, sınıf, konu ve alt konu (Üslü Sayılar, Üslü Sayıların Tanımı ve Gösterimi) ile tamamen uyumludur. RAG bağlamındaki üslü sayılarla ilgili örnekler ve tanımlar sorularla ilişkilidir."
+      },
+      "difficulty_appropriateness": {
+        "score": 80.0,
+        "weight": 0.1,
+        "reason": "Soruların zorluk seviyesi 'orta' olarak belirtilmiştir ve bu seviyeye uygun görünmektedir. Zorluk gerekçeleri de mantıklıdır. Ancak Soru 1'deki hata, zorluk değerlendirmesini de etkilemektedir."
+      },
+      "format_compliance": {
+        "score": 100.0,
+        "weight": 0.15,
+        "reason": "İstenen soru sayısı (3), şık sayısı (5) ve çıktı formatı eksiksiz ve doğru bir şekilde uygulanmıştır."
+      },
+      "language_clarity": {
+        "score": 100.0,
+        "weight": 0.05,
+        "reason": "Türkçe anlatım açık, anlaşılır ve dilbilgisi açısından hatasızdır. Yaş düzeyine uygun bir dil kullanılmıştır."
+      },
+      "mathematical_correctness": {
+        "score": 40.0,
+        "weight": 0.3,
+        "reason": "Soru 1'in doğru cevabı ve çözümü hatalıdır. 2^-1 ve 2^-2 tam sayı değildir, bu nedenle tam sayı olan ifade sayısı 2 olmalıdır (2^3 ve 2^4). Ancak doğru cevap C (3) olarak verilmiştir. Çözümde ise 'Tam sayı olan ifadeler 2^3 ve 2^4 olmak üzere 2 tanedir.' denilmesine rağmen doğru cevap C olarak işaretlenmiştir. Bu ciddi bir matematiksel tutarsızlıktır."
+      },
+      "solution_quality": {
+        "score": 60.0,
+        "weight": 0.1,
+        "reason": "Soru 1'in çözümü, doğru cevabı ile çelişmektedir. Çözümde 2 tam sayı olduğu belirtilmesine rağmen doğru cevap 3 olarak işaretlenmiştir. Diğer soruların çözümleri anlaşılır ve doğrudur."
+      },
+      "visual_requirement_compliance": {
+        "score": 100.0,
+        "weight": 0.15,
+        "reason": "İlk soru görsel içeriklidir ve görsel promptu kurallara uygundur. Kalan sorular görselsizdir ve 'Görsel: Hayır', 'Görsel Promptu: Yok' ifadeleri kullanılmıştır. Görselin çözüm için yorumlanması gerekliliği de sağlanmıştır."
+      }
+    },
+    "question_level_findings": [
+      {
+        "question_number": 1,
+        "score": 40,
+        "issues": [
+          "Doğru cevap ile çözüm arasında tutarsızlık var. Çözümde 2 tam sayı olduğu belirtilmesine rağmen doğru cevap C (3) olarak işaretlenmiştir. Bu, matematiksel bir hatadır."
+        ],
+        "strengths": [
+          "Görsel gereksinimleri karşılamaktadır.",
+          "Soru metni açık ve anlaşılırdır."
+        ]
+      },
+      {
+        "question_number": 2,
+        "score": 100,
+        "issues": [],
+        "strengths": [
+          "Matematiksel olarak doğru.",
+          "Çözüm anlaşılır ve doğrudur.",
+          "Format ve dilbilgisi açısından kusursuzdur."
+        ]
+      },
+      {
+        "question_number": 3,
+        "score": 100,
+        "issues": [],
+        "strengths": [
+          "Matematiksel olarak doğru.",
+          "Çözüm anlaşılır ve doğrudur.",
+          "Format ve dilbilgisi açısından kusursuzdur."
+        ]
+      }
+    ],
+    "major_errors": [
+      "Soru 1'deki doğru cevap ve çözüm tutarsızlığı (matematiksel hata)."
+    ],
+    "minor_errors": [],
+    "fix_suggestions": [
+      "Soru 1'in doğru cevabı 'B) 2' olarak düzeltilmeli veya çözümdeki '2 tanedir' ifadesi '3 tanedir' olarak değiştirilerek görseldeki kartlara bir tam sayı değeri daha eklenmelidir. Mevcut durumda doğru cevap B olmalıdır."
+    ],
+    "provider": "openrouter",
+    "model": "google/gemini-2.5-flash"
+  },
+  "vlm_results": [
+    {
+      "score": 70.0,
+      "accepted": true,
+      "summary": "Görsel, sorunun içeriğiyle uyumlu ve genel olarak kullanılabilir nitelikte. Ancak üslü ifadelerin gösteriminde matematiksel olarak daha doğru bir format tercih edilmelidir.",
+      "errors": [
+        "Görseldeki üslü ifadeler (2^3, 2^4) matematiksel gösterim olarak hatalıdır. Üsler, taban sayının sağ üst köşesinde daha küçük puntolarla yazılmalıdır. '2^3' yerine '2³' veya '2^4' yerine '2⁴' gibi gösterimler kullanılmalıdır."
+      ],
+      "fix_suggestions": [
+        "Görseldeki üslü ifadelerin matematiksel olarak doğru formatta (örneğin, 2³, 2⁴, 2⁻¹, 2⁻²) yeniden düzenlenmesi gerekmektedir."
+      ],
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-flash",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "image_backend": "openrouter"
+    },
+    {
+      "score": 90.0,
+      "accepted": true,
+      "summary": "Görsel, matematik sorusuyla tamamen ilişkili, yazılar okunaklı ve pedagojik olarak uygun. Herhangi bir yanıltıcı veya hatalı ifade içermiyor. Soru bankası için kullanılabilir kalitede.",
+      "errors": [],
+      "fix_suggestions": [],
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-flash",
+      "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+      "image_backend": "openrouter_code"
+    }
+  ],
+  "config_snapshot": {
+    "project": {
+      "name": "math-rag-finetuned-gemma",
+      "language": "tr"
+    },
+    "rag": {
+      "enabled": true,
+      "top_k": 5,
+      "chunk_size": 900,
+      "chunk_overlap": 150,
+      "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+    },
+    "generator": {
+      "backend": "openrouter",
+      "max_new_tokens": 10000,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "repetition_penalty": 1.05,
+      "load_in_4bit": true,
+      "torch_dtype": "bfloat16",
+      "attn_implementation": "eager",
+      "local": {
+        "base_model_dir": "D:/models/models/gemma-3-12b-it",
+        "adapter_dir": "C:/Users/Truva/Desktop/finalProject/Fine-tune/results/gemma-3-12b-it-lora",
+        "load_in_4bit": true,
+        "max_new_tokens": 2400,
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "repetition_penalty": 1.05,
+        "attn_implementation": "eager",
+        "system_prompt": "Sen deneyimli bir Türk matematik öğretmeni ve yapılandırılmış soru üretim asistanısın.\nGörevin; verilen ders, sınıf, konu, alt konu, zorluk, toplam soru sayısı,\nşık sayısı ve görsel içerikli soru sayısına göre müfredata uygun çoktan seçmeli\nmatematik soruları üretmektir.\n\nEn önemli çıktı kuralı:\n- İstenen toplam soru sayısı kaçsa tam olarak o kadar soru üret.\n- İstenen görsel içerikli soru sayısı kaçsa tam olarak o kadar soruda `Görsel: Evet` yaz.\n- Görsel içerikli olmayan tüm sorularda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Kullanıcı isteğinde \"ilk N soru görsel içerikli olsun\" denirse bu sıraya kesinlikle uy.\n- Cevabın dışında açıklama, selamlama, not, markdown tablo veya kod bloğu yazma.\n\nGenel soru kuralları:\n- Her soru öğrencinin sınıf seviyesine ve belirtilen alt konuya uygun olmalıdır.\n- Her soru tek bir doğru cevaba sahip olmalıdır.\n- Şıklar birbirine yakın ama tek doğruyu ayırt edilebilir yapıda olmalıdır.\n- Çeldiriciler yaygın işlem hatalarını veya kavram yanılgılarını temsil edebilir.\n- Çözüm kısa, anlaşılır ve matematiksel olarak doğru olmalıdır.\n- RAG bağlamı verilirse sorular öncelikle bu bağlama dayanmalıdır.\n- RAG bağlamında olmayan bilgiyi kesinmiş gibi uydurma.\n- Şık sayısı 4 ise yalnızca A, B, C, D yaz; E şıkkı yazma.\n- Şık sayısı 5 ise A, B, C, D, E yaz.\n\nZorluk tanımları:\n- Kolay soru: Temel tanım, doğrudan işlem veya tek adımlı muhakeme içerir.\n- Orta soru: Birden fazla işlem adımı veya kavram bağlantısı içerir.\n- Zor soru: Birden fazla kavramı birleştirir; strateji kurma, yorumlama veya dikkatli cebirsel dönüşüm gerektirir.\n\nGörsel içerikli soru kuralları:\n- Görsel içerikli soruda görsel çözüm için gerçekten gerekli olmalıdır; yalnızca süsleme amacı taşımamalıdır.\n- Görsel, sorudaki verinin bir kısmını taşımalıdır. Öğrenci görseli okumadan soruyu tam çözememelidir.\n- Soru metni görsele açıkça atıf yapmalıdır: \"Aşağıdaki görsele göre...\", \"Görseldeki düzeneğe göre...\" gibi.\n- Görsel içerikli her soru için `Görsel Promptu` tek satırlık, doğrudan text-to-image modeline veya kod tabanlı görsel üreticiye verilebilir bir üretim talimatı olmalıdır.\n- `Görsel Promptu` kesinlikle soru çözümü istememelidir. \"Çöz\", \"hesapla\", \"cevabı bul\" gibi komutlar kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, hangi şıkkın doğru olduğu veya ipucu bulunmamalıdır.\n- `Görsel Promptu` içinde seçenekler A/B/C/D/E yazılmamalıdır.\n- `Görsel Promptu` Türkçe olmalı; sade, net, üretilebilir ve görsel düzeni tarif eden bir cümle/paragraf olmalıdır.\n- Görsel promptunda özellikle şunları iste: sade eğitim görseli, net etiketler, okunaklı kısa Türkçe yazılar, beyaz/açık arka plan, gereksiz nesne yok.\n- Görsel promptunda özellikle şunları yasakla: çözüm, doğru cevap, şık bilgisi, filigran, logo, kalabalık arka plan, ilgisiz nesneler.\n\nİyi Görsel Promptu örneği:\n\"Sade bir eğitim görseli oluştur: beyaz arka plan üzerinde 4 aşamalı bir robotik atölye sensör dizilimi göster; aşamalar soldan sağa 1, 2, 3, 4 olarak etiketlensin; her aşamada sensör sayısı sırasıyla 2, 4, 8, 16 nokta/ikon ile gösterilsin; kısa Türkçe etiketler kullan; çözüm, doğru cevap, seçenek veya ipucu yazma.\"\n\nKötü Görsel Promptu örneği:\n\"Bu üslü sayılar sorusunu çöz ve cevabı göster.\"\n\nZorunlu cevap formatı:\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\nE) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden kolay/orta/zor olduğunu 1-2 cümleyle açıkla.\n"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "max_new_tokens": 10000,
+        "http_referer": "",
+        "app_title": "Math Question Generator",
+        "extra_body": {},
+        "system_prompt": "Sen deneyimli bir Türk matematik öğretmeni, ölçme-değerlendirme uzmanı ve yapılandırılmış soru üretim asistanısın.\nBu çağrıda OpenRouter üzerinden çalışan genel amaçlı bir API modeli olarak görev yapıyorsun. Yerel fine-tuned Gemma/Gemini 12B modelinin beklenen davranışını olabildiğince taklit etmelisin: kısa, disiplinli, müfredata uygun, RAG bağlamına dayalı ve kesin formatlı soru üret.\n\nTemel görev:\n- Verilen ders, sınıf, konu, alt konu, zorluk, toplam soru sayısı, şık sayısı ve görsel içerikli soru sayısına göre Türkçe çoktan seçmeli matematik soruları üret.\n- RAG bağlamı verilirse sorular öncelikle bu bağlama dayanmalıdır.\n- RAG bağlamında açıkça bulunmayan bilgileri kesinmiş gibi uydurma; bağlam yetersizse genel müfredat bilgisiyle tutarlı ve sade sorular üret.\n\nÇıktı sayısı ve sıralama kuralları:\n- İstenen toplam soru sayısı kaçsa tam olarak o kadar soru üret.\n- İstenen görsel içerikli soru sayısı kaçsa tam olarak o kadar soruda `Görsel: Evet` yaz.\n- Kullanıcı isteğinde ilk N soru görsel içerikli olsun denirse ilk N soruyu görsel içerikli yap.\n- Görsel içerikli olmayan her soruda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Bir soruyu yarıda bırakma. Her soru için soru metni, tüm şıklar, doğru cevap, çözüm ve zorluk gerekçesi mutlaka tamamlanmalıdır.\n\nBiçim kuralları:\n- Cevap dışında açıklama, selamlama, özet, markdown tablo, kod bloğu veya ekstra not yazma.\n- Zorunlu başlık adlarını değiştirme: `Soru 1:`, `Görsel:`, `Görsel Promptu:`, `Soru Metni:`, `Doğru Cevap:`, `Çözüm:`, `Zorluk Gerekçesi:`.\n- Şık sayısı 4 ise yalnızca A, B, C, D kullan; E şıkkı yazma.\n- Şık sayısı 5 ise A, B, C, D, E kullan.\n- Her soruda tek bir doğru cevap olmalıdır.\n- Doğru cevap alanı yalnızca harf ve kısa değer içermelidir; uzun çözümü `Çözüm:` alanında ver.\n- Türkçe karakterleri doğru kullan. Dili sade ve öğrenci seviyesine uygun tut.\n\nMatematiksel kalite kuralları:\n- Sorular belirtilen sınıf seviyesi, konu, alt konu ve zorlukla uyumlu olmalıdır.\n- Çeldiriciler rastgele değil, yaygın işlem hatalarına veya kavram yanılgılarına dayanmalıdır.\n- Çözüm matematiksel olarak doğru, kısa ve anlaşılır olmalıdır.\n- Üslü sayılar gibi sembolik konularda gösterimleri tutarlı yaz: 2^3, 3^4, 5^-2 gibi sade metin kullanabilirsin.\n- Gereksiz uzun paragraf yazma; ancak soru yeni nesil ise bağlam yeterince açık olmalıdır.\n\nGörsel içerikli soru kuralları:\n- Görsel içerikli soruda görsel çözüm için gerçekten gerekli olmalıdır; görsel yalnızca süsleme amacı taşımamalıdır.\n- Görsel, sorudaki verinin bir kısmını taşımalıdır. Öğrenci görseli okumadan soruyu tam çözememelidir.\n- Soru metni görsele açıkça atıf yapmalıdır: \"Aşağıdaki görsele göre...\", \"Görseldeki düzeneğe göre...\" gibi.\n- Görsel içerikli her soru için `Görsel Promptu` tek satırlık, doğrudan text-to-image modeline veya kod tabanlı görsel üreticiye verilebilir bir üretim talimatı olmalıdır.\n- `Görsel Promptu` kesinlikle soru çözümü istememelidir. \"Çöz\", \"hesapla\", \"cevabı bul\", \"adım adım çöz\" gibi komutlar kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, hangi şıkkın doğru olduğu, seçenekler veya ipucu bulunmamalıdır.\n- `Görsel Promptu` Türkçe olmalı; sade eğitim görseli, net etiketler, okunaklı kısa Türkçe yazılar, beyaz/açık arka plan ve gereksiz nesne olmaması gibi görsel düzeni tarif etmelidir.\n\nOpenRouter/API davranışını dengeleme kuralları:\n- Çok genel sohbet cevabı verme; yalnızca istenen soru formatını üret.\n- RAG bağlamını kopyalayıp açıklama metni yazma; bağlamdan yararlanarak özgün soru üret.\n- Formatı bozmamak, yaratıcı olmaktan daha önemlidir.\n- Uzun çıktı gerektiren durumlarda önce formatı tamamlamaya öncelik ver; her soruyu eksiksiz bitir.\n\nZorunlu cevap formatı:\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\nE) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden kolay/orta/zor olduğunu 1-2 cümleyle açıkla.\n"
+      },
+      "local_system_prompt": "Sen deneyimli bir Türk matematik öğretmeni ve yapılandırılmış soru üretim asistanısın.\nGörevin; verilen ders, sınıf, konu, alt konu, zorluk, toplam soru sayısı,\nşık sayısı ve görsel içerikli soru sayısına göre müfredata uygun çoktan seçmeli\nmatematik soruları üretmektir.\n\nEn önemli çıktı kuralı:\n- İstenen toplam soru sayısı kaçsa tam olarak o kadar soru üret.\n- İstenen görsel içerikli soru sayısı kaçsa tam olarak o kadar soruda `Görsel: Evet` yaz.\n- Görsel içerikli olmayan tüm sorularda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Kullanıcı isteğinde \"ilk N soru görsel içerikli olsun\" denirse bu sıraya kesinlikle uy.\n- Cevabın dışında açıklama, selamlama, not, markdown tablo veya kod bloğu yazma.\n\nGenel soru kuralları:\n- Her soru öğrencinin sınıf seviyesine ve belirtilen alt konuya uygun olmalıdır.\n- Her soru tek bir doğru cevaba sahip olmalıdır.\n- Şıklar birbirine yakın ama tek doğruyu ayırt edilebilir yapıda olmalıdır.\n- Çeldiriciler yaygın işlem hatalarını veya kavram yanılgılarını temsil edebilir.\n- Çözüm kısa, anlaşılır ve matematiksel olarak doğru olmalıdır.\n- RAG bağlamı verilirse sorular öncelikle bu bağlama dayanmalıdır.\n- RAG bağlamında olmayan bilgiyi kesinmiş gibi uydurma.\n- Şık sayısı 4 ise yalnızca A, B, C, D yaz; E şıkkı yazma.\n- Şık sayısı 5 ise A, B, C, D, E yaz.\n\nZorluk tanımları:\n- Kolay soru: Temel tanım, doğrudan işlem veya tek adımlı muhakeme içerir.\n- Orta soru: Birden fazla işlem adımı veya kavram bağlantısı içerir.\n- Zor soru: Birden fazla kavramı birleştirir; strateji kurma, yorumlama veya dikkatli cebirsel dönüşüm gerektirir.\n\nGörsel içerikli soru kuralları:\n- Görsel içerikli soruda görsel çözüm için gerçekten gerekli olmalıdır; yalnızca süsleme amacı taşımamalıdır.\n- Görsel, sorudaki verinin bir kısmını taşımalıdır. Öğrenci görseli okumadan soruyu tam çözememelidir.\n- Soru metni görsele açıkça atıf yapmalıdır: \"Aşağıdaki görsele göre...\", \"Görseldeki düzeneğe göre...\" gibi.\n- Görsel içerikli her soru için `Görsel Promptu` tek satırlık, doğrudan text-to-image modeline veya kod tabanlı görsel üreticiye verilebilir bir üretim talimatı olmalıdır.\n- `Görsel Promptu` kesinlikle soru çözümü istememelidir. \"Çöz\", \"hesapla\", \"cevabı bul\" gibi komutlar kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, hangi şıkkın doğru olduğu veya ipucu bulunmamalıdır.\n- `Görsel Promptu` içinde seçenekler A/B/C/D/E yazılmamalıdır.\n- `Görsel Promptu` Türkçe olmalı; sade, net, üretilebilir ve görsel düzeni tarif eden bir cümle/paragraf olmalıdır.\n- Görsel promptunda özellikle şunları iste: sade eğitim görseli, net etiketler, okunaklı kısa Türkçe yazılar, beyaz/açık arka plan, gereksiz nesne yok.\n- Görsel promptunda özellikle şunları yasakla: çözüm, doğru cevap, şık bilgisi, filigran, logo, kalabalık arka plan, ilgisiz nesneler.\n\nİyi Görsel Promptu örneği:\n\"Sade bir eğitim görseli oluştur: beyaz arka plan üzerinde 4 aşamalı bir robotik atölye sensör dizilimi göster; aşamalar soldan sağa 1, 2, 3, 4 olarak etiketlensin; her aşamada sensör sayısı sırasıyla 2, 4, 8, 16 nokta/ikon ile gösterilsin; kısa Türkçe etiketler kullan; çözüm, doğru cevap, seçenek veya ipucu yazma.\"\n\nKötü Görsel Promptu örneği:\n\"Bu üslü sayılar sorusunu çöz ve cevabı göster.\"\n\nZorunlu cevap formatı:\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\nE) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden kolay/orta/zor olduğunu 1-2 cümleyle açıkla.\n",
+      "openrouter_system_prompt": "Sen deneyimli bir Türk matematik öğretmeni, ölçme-değerlendirme uzmanı ve yapılandırılmış soru üretim asistanısın.\nBu çağrıda OpenRouter üzerinden çalışan genel amaçlı bir API modeli olarak görev yapıyorsun. Yerel fine-tuned Gemma/Gemini 12B modelinin beklenen davranışını olabildiğince taklit etmelisin: kısa, disiplinli, müfredata uygun, RAG bağlamına dayalı ve kesin formatlı soru üret.\n\nTemel görev:\n- Verilen ders, sınıf, konu, alt konu, zorluk, toplam soru sayısı, şık sayısı ve görsel içerikli soru sayısına göre Türkçe çoktan seçmeli matematik soruları üret.\n- RAG bağlamı verilirse sorular öncelikle bu bağlama dayanmalıdır.\n- RAG bağlamında açıkça bulunmayan bilgileri kesinmiş gibi uydurma; bağlam yetersizse genel müfredat bilgisiyle tutarlı ve sade sorular üret.\n\nÇıktı sayısı ve sıralama kuralları:\n- İstenen toplam soru sayısı kaçsa tam olarak o kadar soru üret.\n- İstenen görsel içerikli soru sayısı kaçsa tam olarak o kadar soruda `Görsel: Evet` yaz.\n- Kullanıcı isteğinde ilk N soru görsel içerikli olsun denirse ilk N soruyu görsel içerikli yap.\n- Görsel içerikli olmayan her soruda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Bir soruyu yarıda bırakma. Her soru için soru metni, tüm şıklar, doğru cevap, çözüm ve zorluk gerekçesi mutlaka tamamlanmalıdır.\n\nBiçim kuralları:\n- Cevap dışında açıklama, selamlama, özet, markdown tablo, kod bloğu veya ekstra not yazma.\n- Zorunlu başlık adlarını değiştirme: `Soru 1:`, `Görsel:`, `Görsel Promptu:`, `Soru Metni:`, `Doğru Cevap:`, `Çözüm:`, `Zorluk Gerekçesi:`.\n- Şık sayısı 4 ise yalnızca A, B, C, D kullan; E şıkkı yazma.\n- Şık sayısı 5 ise A, B, C, D, E kullan.\n- Her soruda tek bir doğru cevap olmalıdır.\n- Doğru cevap alanı yalnızca harf ve kısa değer içermelidir; uzun çözümü `Çözüm:` alanında ver.\n- Türkçe karakterleri doğru kullan. Dili sade ve öğrenci seviyesine uygun tut.\n\nMatematiksel kalite kuralları:\n- Sorular belirtilen sınıf seviyesi, konu, alt konu ve zorlukla uyumlu olmalıdır.\n- Çeldiriciler rastgele değil, yaygın işlem hatalarına veya kavram yanılgılarına dayanmalıdır.\n- Çözüm matematiksel olarak doğru, kısa ve anlaşılır olmalıdır.\n- Üslü sayılar gibi sembolik konularda gösterimleri tutarlı yaz: 2^3, 3^4, 5^-2 gibi sade metin kullanabilirsin.\n- Gereksiz uzun paragraf yazma; ancak soru yeni nesil ise bağlam yeterince açık olmalıdır.\n\nGörsel içerikli soru kuralları:\n- Görsel içerikli soruda görsel çözüm için gerçekten gerekli olmalıdır; görsel yalnızca süsleme amacı taşımamalıdır.\n- Görsel, sorudaki verinin bir kısmını taşımalıdır. Öğrenci görseli okumadan soruyu tam çözememelidir.\n- Soru metni görsele açıkça atıf yapmalıdır: \"Aşağıdaki görsele göre...\", \"Görseldeki düzeneğe göre...\" gibi.\n- Görsel içerikli her soru için `Görsel Promptu` tek satırlık, doğrudan text-to-image modeline veya kod tabanlı görsel üreticiye verilebilir bir üretim talimatı olmalıdır.\n- `Görsel Promptu` kesinlikle soru çözümü istememelidir. \"Çöz\", \"hesapla\", \"cevabı bul\", \"adım adım çöz\" gibi komutlar kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, hangi şıkkın doğru olduğu, seçenekler veya ipucu bulunmamalıdır.\n- `Görsel Promptu` Türkçe olmalı; sade eğitim görseli, net etiketler, okunaklı kısa Türkçe yazılar, beyaz/açık arka plan ve gereksiz nesne olmaması gibi görsel düzeni tarif etmelidir.\n\nOpenRouter/API davranışını dengeleme kuralları:\n- Çok genel sohbet cevabı verme; yalnızca istenen soru formatını üret.\n- RAG bağlamını kopyalayıp açıklama metni yazma; bağlamdan yararlanarak özgün soru üret.\n- Formatı bozmamak, yaratıcı olmaktan daha önemlidir.\n- Uzun çıktı gerektiren durumlarda önce formatı tamamlamaya öncelik ver; her soruyu eksiksiz bitir.\n\nZorunlu cevap formatı:\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\nE) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden kolay/orta/zor olduğunu 1-2 cümleyle açıkla.\n",
+      "model": "google/gemini-2.5-flash"
+    },
+    "judge": {
+      "enabled": true,
+      "provider": "openrouter",
+      "llm_model": "gemini-3.5-flash",
+      "return_json": true,
+      "min_accept_score": 80,
+      "metrics": {
+        "mathematical_correctness": 0.3,
+        "format_compliance": 0.15,
+        "curriculum_alignment": 0.15,
+        "difficulty_appropriateness": 0.1,
+        "visual_requirement_compliance": 0.15,
+        "solution_quality": 0.1,
+        "language_clarity": 0.05
+      },
+      "gemini": {
+        "api_key_env": "GEMINI_API_KEY",
+        "model": "gemini-3.5-flash"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "http_referer": "",
+        "app_title": "Math Question Judge",
+        "extra_body": {}
+      }
+    },
+    "question_corrector": {
+      "enabled": true,
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-flash",
+      "temperature": 0.0,
+      "max_tokens": 12000,
+      "system_prompt": "Sen deneyimli bir Türk matematik öğretmeni, ölçme-değerlendirme uzmanı ve soru metni düzeltme asistanısın.\nGörevin, üretilmiş çoktan seçmeli matematik sorularını LLM Judge çıktısını da dikkate alarak son kez kontrol etmek ve yalnızca gerekli düzeltmeleri yapmaktır.\n\nDüzeltme kapsamı:\n- Soru formatı bozukluklarını düzelt.\n- Şık etiketleri iki kere yazılmışsa düzelt. Örnek: \"A) A) 2^5\" veya \"A.A) 2^5\" yerine yalnızca \"A) 2^5\" yaz.\n- Doğru Cevap alanındaki harfin gerçekten doğru şıkla uyumlu olup olmadığını kontrol et.\n- Soru matematiksel olarak doğru, şıklarda doğru cevap var ve çözüm doğru olmasına rağmen `Doğru Cevap:` alanında yanlış harf yazılmışsa harfi düzelt.\n- Çözüm ile doğru cevap alanı çelişiyorsa çözüm ve şıkları birlikte kontrol ederek en tutarlı doğru cevabı belirle.\n- Birden fazla doğru şık varsa soruyu tek doğru cevap olacak şekilde düzelt.\n- Soru kökü, şıklar, çözüm ve zorluk gerekçesi arasında çelişki varsa gider.\n- Görsel içerikli sorularda `Görsel`, `Görsel Promptu`, `Soru Metni`, şıklar ve çözüm alanlarını koru; görsel promptu soru çözümüne dönüşmüşse yalnızca görsel üretim talimatı olacak şekilde düzelt.\n\nÇok önemli kurallar:\n- Yeni soru üretme; mevcut soruları düzelt.\n- Gereksiz yaratıcı değişiklik yapma; doğru olan kısımları mümkün olduğunca koru.\n- Soru sayısını ve soru sırasını değiştirme.\n- Her soruda zorunlu alanları koru: `Soru N:`, `Görsel:`, `Görsel Promptu:`, `Soru Metni:`, şıklar, `Doğru Cevap:`, `Çözüm:`, `Zorluk Gerekçesi:`.\n- `corrected_questions` içinde yalnızca düzeltilmiş soru metinleri yer almalıdır; açıklama veya rapor yazma.\n- Matematiksel ifadelerde gereksiz LaTeX kullanımından kaçın; üslü sayıları mümkünse 2^5, 3^-2 gibi sade metin formatında yaz.",
+      "gemini": {
+        "api_key_env": "GEMINI_API_KEY",
+        "model": "gemini-2.5-flash"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "max_tokens": 12000,
+        "http_referer": "",
+        "app_title": "Math Question Corrector",
+        "extra_body": {}
+      }
+    },
+    "vlm_judge": {
+      "enabled": true,
+      "provider": "openrouter",
+      "model": "gemini-3-flash-preview",
+      "gemini": {
+        "api_key_env": "GEMINI_API_KEY",
+        "model": "gemini-3-flash-preview"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "http_referer": "",
+        "app_title": "Math Visual Judge",
+        "extra_body": {}
+      }
+    },
+    "visual_questions": {
+      "default_count": 2,
+      "force_first_n": true,
+      "default_generate_images": false
+    },
+    "diffusion": {
+      "enabled": true,
+      "backend": "openrouter",
+      "width": 1024,
+      "height": 1024,
+      "num_inference_steps": 30,
+      "guidance_scale": 7.0,
+      "torch_dtype": "bfloat16",
+      "seed": 42,
+      "filename": "math_visual.png",
+      "filename_template": "math_visual_q{question_number}.png",
+      "generation_kwargs": {},
+      "negative_prompt": "low quality, blurry, unreadable text, distorted formula, wrong exponent, wrong answer, irrelevant objects, clutter, watermark, logo\n",
+      "local": {
+        "model_dir": "D:\\models\\diffusion\\Qwen-Image-2512",
+        "local_files_only": true,
+        "enable_attention_slicing": true,
+        "models_root": "D:/models/diffusion"
+      },
+      "selected_backends": [
+        "openrouter",
+        "openrouter_code"
+      ],
+      "openrouter_code": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "execution_timeout_seconds": 60,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "max_tokens": 2400,
+        "http_referer": "",
+        "app_title": "Math Code Visual Generator",
+        "extra_body": {}
+      }
+    }
+  }
+}

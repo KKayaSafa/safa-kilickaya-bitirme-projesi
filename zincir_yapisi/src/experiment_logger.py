@@ -20,7 +20,10 @@ FIELD_START_RE = re.compile(
     r"(?im)^\s*(Görsel|Gorsel|Görsel\s+Promptu|Gorsel\s+Promptu|Soru\s+Metni|Doğru\s+Cevap|Dogru\s+Cevap|Çözüm|Cozum|Zorluk\s+Gerekçesi|Zorluk\s+Gerekcesi)\s*:"
 )
 
-OPTION_RE = re.compile(r"(?m)^\s*([A-E])\)\s*(.+?)(?=\n\s*[A-E]\)|\n\s*Doğru\s+Cevap\s*:|\n\s*Dogru\s+Cevap\s*:|\Z)", re.DOTALL)
+OPTION_RE = re.compile(
+    r"(?m)^\s*([A-E])\s*[\).:]\s*(.+?)(?=\n\s*[A-E]\s*[\).:]|\n\s*Doğru\s+Cevap\s*:|\n\s*Dogru\s+Cevap\s*:|\Z)",
+    re.DOTALL,
+)
 
 
 DEFAULT_JUDGE_METRICS = {
@@ -102,15 +105,27 @@ def _extract_question_text(block: str) -> str:
         ["Doğru Cevap", "Dogru Cevap", "Çözüm", "Cozum", "Zorluk Gerekçesi", "Zorluk Gerekcesi"],
     )
     # Soru metninden seçenekleri ayır.
-    text = re.split(r"(?m)^\s*A\)\s*", text, maxsplit=1)[0].strip()
+    text = re.split(r"(?m)^\s*A\s*[\).:]\s*", text, maxsplit=1)[0].strip()
     return text
+
+
+def _clean_option_value(value: str) -> str:
+    value = re.sub(r"\s+", " ", (value or "").strip())
+    # HTML tarafında <ol type="A"> zaten A., B. etiketini otomatik basar.
+    # Model bazen değer içinde de A), A. veya A.A) gibi etiket bırakırsa temizle.
+    for _ in range(3):
+        new_value = re.sub(r"^\s*[A-E]\s*[\).:]\s*", "", value).strip()
+        if new_value == value:
+            break
+        value = new_value
+    return value
 
 
 def _extract_options(block: str) -> Dict[str, str]:
     options: Dict[str, str] = {}
     for match in OPTION_RE.finditer(block or ""):
         label = match.group(1).strip()
-        value = re.sub(r"\s+", " ", match.group(2).strip())
+        value = _clean_option_value(match.group(2))
         options[label] = value
     return options
 
@@ -259,8 +274,8 @@ def render_question_page_html(
         q_no = record.get("question_number")
         options = record.get("options") or {}
         option_html = "".join(
-            f"<li><strong>{html.escape(label)})</strong> {html.escape(str(value))}</li>"
-            for label, value in options.items()
+            f"<li>{html.escape(_clean_option_value(str(value)))}</li>"
+            for _label, value in options.items()
         )
         image_html_parts: List[str] = []
         image_records = record.get("image_records") or []
@@ -414,7 +429,12 @@ def build_summary_row(
         "time_judge_seconds": timings.get("judge_seconds"),
         "time_diffusion_seconds": timings.get("diffusion_seconds"),
         "time_vlm_seconds": timings.get("vlm_seconds"),
+        "time_correction_seconds": timings.get("correction_seconds"),
         "time_total_seconds": timings.get("total_seconds"),
+        "question_corrector_provider": inputs.get("question_corrector_provider"),
+        "question_corrector_model": inputs.get("question_corrector_model"),
+        "question_corrector_changed": (result.get("correction_result") or {}).get("changed") if isinstance(result.get("correction_result"), dict) else None,
+        "question_corrector_summary": (result.get("correction_result") or {}).get("summary") if isinstance(result.get("correction_result"), dict) else None,
     }
     row.update(flatten_judge_for_csv(result.get("judge_result")))
     return row
@@ -562,6 +582,8 @@ def save_experiment(
         "summary": summary_row,
         "questions_table": question_rows,
         "generated_questions": result.get("generated_questions"),
+        "original_generated_questions": result.get("original_generated_questions"),
+        "correction_result": result.get("correction_result"),
         "user_request": result.get("user_request"),
         "rag_context": result.get("rag_context"),
         "retrieved_docs": result.get("retrieved_docs"),
@@ -577,6 +599,7 @@ def save_experiment(
             "rag": config.get("rag"),
             "generator": {k: v for k, v in (config.get("generator", {}) or {}).items() if k != "system_prompt"},
             "judge": {k: v for k, v in (config.get("judge", {}) or {}).items() if "key" not in k.lower()},
+            "question_corrector": {k: v for k, v in (config.get("question_corrector", {}) or {}).items() if "key" not in k.lower()},
             "vlm_judge": {k: v for k, v in (config.get("vlm_judge", {}) or {}).items() if "key" not in k.lower()},
             "visual_questions": config.get("visual_questions"),
             "diffusion": {k: v for k, v in (config.get("diffusion", {}) or {}).items() if k not in {"openrouter"}},

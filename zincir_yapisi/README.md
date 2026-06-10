@@ -1016,3 +1016,40 @@ Streamlit arayüzünde **Soru üretici system promptları** bölümü eklendi. B
 OpenRouter için eklenen prompt daha katıdır; genel amaçlı API modelinin local fine-tuned model davranışına yaklaşması için format, RAG kullanımı, görsel promptu, tam soru sayısı ve çıktı disiplini daha ayrıntılı anlatılır.
 
 Ayrıca Streamlit'teki `Generator max tokens` üst sınırı 12.000'den 65.535'e çıkarıldı. OpenRouter üretiminde çoklu ve uzun soru çıktıları için `generator.openrouter.max_new_tokens` değeri config içinde ayrı tutulur.
+
+## Soru Metni Düzeltici Halkası
+
+Bu sürümde LLM Judge sonrasında çalışan yeni bir **Soru Metni Düzeltici** halkası eklenmiştir. Bu halka, soru üretici modelin oluşturduğu soruları LLM Judge çıktısını da dikkate alarak son kez inceler ve yalnızca gerekli düzeltmeleri yapar.
+
+Düzeltici özellikle şu hataları hedefler:
+
+- `Doğru Cevap:` alanındaki harfin yanlış yazılması,
+- çözüm ile doğru cevap alanının çelişmesi,
+- şıklarda birden fazla doğru cevap bulunması,
+- soru formatının bozulması,
+- şık etiketlerinin iki kere yazılması,
+- görsel promptunun çözüm/cevap içermesi,
+- soru kökü, şıklar ve çözüm arasında matematiksel tutarsızlık olması.
+
+Config örneği:
+
+```yaml
+question_corrector:
+  enabled: true
+  provider: openrouter
+  model: google/gemini-2.5-flash
+  temperature: 0.0
+  max_tokens: 12000
+  gemini:
+    api_key_env: GEMINI_API_KEY
+    model: gemini-2.5-flash
+  openrouter:
+    api_key_env: OPENROUTER_API_KEY
+    model: google/gemini-2.5-flash
+```
+
+Streamlit arayüzünde **5) Soru Metni Düzeltici** bölümünden Gemini API veya OpenRouter API seçilebilir. Düzeltici açıksa HTML soru sayfası, experiment JSON/CSV çıktıları ve görsel üretim halkası düzeltilmiş nihai soru metni üzerinden çalışır. Ham soru üretici çıktısı ayrıca experiment JSON içinde `original_generated_questions` alanında saklanır.
+
+## HTML Soru Sayfası Şık Etiketi Düzeltmesi
+
+HTML soru sayfasında şıklar artık hem tarayıcının `<ol type="A">` etiketiyle hem de kodun manuel `A)` etiketiyle iki defa yazdırılmaz. Model çıktısındaki şıklar parse edilirken seçenek değerinin başındaki tekrar eden `A)`, `A.` veya `A.A)` benzeri etiketler de temizlenir. Böylece soru sayfasında `A.A) 2^5` gibi çift etiketli görüntüler oluşmaz.

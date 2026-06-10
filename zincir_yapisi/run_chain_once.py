@@ -154,6 +154,12 @@ def main() -> None:
                 ),
                 "selected_image_backends": pipeline_cfg.get("diffusion", {}).get("selected_backends", []),
                 "judge_provider": pipeline_cfg.get("judge", {}).get("provider"),
+                "question_corrector_provider": pipeline_cfg.get("question_corrector", {}).get("provider"),
+                "question_corrector_model": (
+                    pipeline_cfg.get("question_corrector", {}).get("openrouter", {}).get("model")
+                    if pipeline_cfg.get("question_corrector", {}).get("provider") == "openrouter"
+                    else pipeline_cfg.get("question_corrector", {}).get("gemini", {}).get("model", pipeline_cfg.get("question_corrector", {}).get("model"))
+                ),
                 "vlm_judge_provider": pipeline_cfg.get("vlm_judge", {}).get("provider"),
             },
             timings=result.get("timings", {}),
@@ -166,9 +172,14 @@ def main() -> None:
     print(result["user_request"])
 
     print("\n" + "=" * 100)
-    print("SORU ÜRETİCİ MODEL ÇIKTISI")
+    print("SON SORU ÇIKTISI")
     print("=" * 100)
     print(result["generated_questions"])
+    if result.get("correction_result") is not None:
+        print("\n" + "=" * 100)
+        print("SORU DÜZELTİCİ ÖZETİ")
+        print("=" * 100)
+        print(result.get("correction_result", {}).get("summary"))
 
     print("\n" + "=" * 100)
     print("GÖRSEL PROMPTLARI")

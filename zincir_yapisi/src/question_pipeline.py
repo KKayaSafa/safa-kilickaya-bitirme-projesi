@@ -113,6 +113,7 @@ class QuestionPipeline:
         diffusion_generator=None,
         diffusion_generators=None,
         vlm_judge=None,
+        question_corrector=None,
         config: Optional[Dict[str, Any]] = None,
     ):
         self.retriever = retriever
@@ -126,6 +127,7 @@ class QuestionPipeline:
         else:
             self.diffusion_generators = {}
         self.vlm_judge = vlm_judge
+        self.question_corrector = question_corrector
         self.config = config or {}
 
     def build_user_request(
@@ -237,6 +239,7 @@ Bu sorunun neden {difficulty} olduğunu 1-2 cümleyle açıkla.
             "judge_seconds": None,
             "diffusion_seconds": None,
             "vlm_seconds": None,
+            "correction_seconds": None,
             "total_seconds": None,
         }
 
@@ -274,7 +277,7 @@ Bu sorunun neden {difficulty} olduğunu 1-2 cümleyle açıkla.
         )
         timings["generation_seconds"] = round(time.time() - gen_start, 3)
 
-        visual_items = extract_visual_prompts(generated_questions)
+        original_generated_questions = generated_questions
 
         judge_result = None
         if self.llm_judge is not None:
@@ -285,6 +288,22 @@ Bu sorunun neden {difficulty} olduğunu 1-2 cümleyle açıkla.
                 generated_questions=generated_questions,
             )
             timings["judge_seconds"] = round(time.time() - judge_start, 3)
+
+        correction_result = None
+        if self.question_corrector is not None:
+            correction_start = time.time()
+            correction_result = self.question_corrector.correct(
+                user_request=user_request,
+                rag_context=rag_context,
+                generated_questions=generated_questions,
+                judge_result=judge_result,
+            )
+            corrected_questions = str(correction_result.get("corrected_questions") or "").strip()
+            if corrected_questions:
+                generated_questions = corrected_questions
+            timings["correction_seconds"] = round(time.time() - correction_start, 3)
+
+        visual_items = extract_visual_prompts(generated_questions)
 
         vlm_results: List[Dict[str, Any]] = []
         filename_template = diffusion_cfg.get("filename_template") or diffusion_cfg.get(
@@ -367,6 +386,8 @@ Bu sorunun neden {difficulty} olduğunu 1-2 cümleyle açıkla.
             "rag_context": rag_context,
             "retrieved_docs": retrieved_docs,
             "generated_questions": generated_questions,
+            "original_generated_questions": original_generated_questions,
+            "correction_result": correction_result,
             "judge_result": judge_result,
             "visual_question_count": visual_question_count,
             "visual_items": visual_items,

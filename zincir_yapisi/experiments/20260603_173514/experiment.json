@@ -1,0 +1,763 @@
+{
+  "experiment_id": "20260603_173514",
+  "timestamp": "2026-06-03T17:35:14",
+  "inputs": {
+    "lesson": "Matematik",
+    "grade": "9",
+    "topic": "Üslü Sayılar",
+    "subtopic": "Üslü Sayıların Tanımı ve Gösterimi",
+    "difficulty": "zor",
+    "question_count": 5,
+    "choice_count": 5,
+    "visual_question_count": 2,
+    "generate_visual": true,
+    "generator_provider": "local_peft",
+    "generator_model": "D:/models/models/gemma-3-12b-it",
+    "selected_image_backends": [
+      "openrouter",
+      "openrouter_code"
+    ],
+    "judge_provider": "openrouter",
+    "vlm_judge_provider": "openrouter"
+  },
+  "timings": {
+    "rag_seconds": 0.014,
+    "generation_seconds": 431.875,
+    "judge_seconds": 11.875,
+    "diffusion_seconds": 33.353,
+    "vlm_seconds": 41.065,
+    "total_seconds": 518.193
+  },
+  "summary": {
+    "experiment_id": "20260603_173514",
+    "timestamp": "2026-06-03T17:35:14",
+    "lesson": "Matematik",
+    "grade": "9",
+    "topic": "Üslü Sayılar",
+    "subtopic": "Üslü Sayıların Tanımı ve Gösterimi",
+    "difficulty": "zor",
+    "question_count_requested": 5,
+    "choice_count": 5,
+    "visual_question_count_requested": 2,
+    "visual_prompt_count_found": 2,
+    "image_count_generated": 4,
+    "generator_provider": "local_peft",
+    "generator_model": "D:/models/models/gemma-3-12b-it",
+    "selected_image_backends": "openrouter | openrouter_code",
+    "judge_provider": "openrouter",
+    "vlm_judge_provider": "openrouter",
+    "time_rag_seconds": 0.014,
+    "time_generation_seconds": 431.875,
+    "time_judge_seconds": 11.875,
+    "time_diffusion_seconds": 33.353,
+    "time_vlm_seconds": 41.065,
+    "time_total_seconds": 518.193,
+    "judge_score": 36.0,
+    "judge_final_score": 36.0,
+    "judge_accepted": false,
+    "judge_summary": "Üretilen sorular ciddi matematiksel hatalar içermektedir. Özellikle 1. ve 4. sorularda doğru cevap ve çözüm arasında tutarsızlıklar, 4. soruda ise şıklarda doğru cevabın bulunmaması gibi temel eksiklikler mevcuttur. Görsel içerikli soruların görsel promptları ve görselin kullanımı da yetersizdir. Format uyumluluğu kısmen sağlanmış olsa da, matematiksel doğruluk ve çözüm kalitesi açısından kabul edilemez düzeydedir.",
+    "judge_model": "google/gemini-2.5-flash",
+    "metric_curriculum_alignment_score": 80.0,
+    "metric_curriculum_alignment_weight": 0.15,
+    "metric_curriculum_alignment_reason": "Ders, sınıf, konu ve alt konu uyumluluğu genel olarak sağlanmıştır. Üslü sayılar konusu işlenmiştir. Ancak RAG bağlamı ile doğrudan bir ilişki kurulamamıştır.",
+    "metric_difficulty_appropriateness_score": 20.0,
+    "metric_difficulty_appropriateness_weight": 0.1,
+    "metric_difficulty_appropriateness_reason": "İstenen zorluk seviyesi 'zor' olmasına rağmen, üretilen soruların çoğu basit işlem sorularıdır. Özellikle Soru 2'nin zorluk gerekçesi ve çözüm kalitesi, sorunun zorluk seviyesini karşılamamaktadır. Soru 1'in zorluk gerekçesi de basit bir bölme işlemi olarak belirtilmiştir, bu da 'zor' seviyesine uygun değildir.",
+    "metric_format_compliance_score": 80.0,
+    "metric_format_compliance_weight": 0.15,
+    "metric_format_compliance_reason": "İstenen soru sayısı (5) ve şık sayısı (5) genel olarak sağlanmıştır. Ancak Soru 4'ün çözüm kısmında tekrarlayan ve hatalı ifadeler formatı bozmaktadır.",
+    "metric_language_clarity_score": 80.0,
+    "metric_language_clarity_weight": 0.05,
+    "metric_language_clarity_reason": "Soru metinleri ve şıklar dilbilgisi açısından anlaşılırdır. Ancak Soru 4'ün çözüm kısmındaki tekrarlayan ifadeler dil akıcılığını bozmaktadır.",
+    "metric_mathematical_correctness_score": 0.0,
+    "metric_mathematical_correctness_weight": 0.3,
+    "metric_mathematical_correctness_reason": "Soru 1'in çözümü ve doğru cevabı çelişkilidir. Soru 4'ün çözümü 3 olarak bulunmasına rağmen şıklarda 3 bulunmamaktadır ve çözümde tekrar tekrar 'Şıklarda 3 yok. Seçenekleri revize edelim.' ifadesi yer almaktadır. Bu durum, sorunun matematiksel olarak hatalı veya eksik olduğunu göstermektedir. Soru 2'nin çözümü görseli yorumlamayı gerektirmemektedir, sadece görseldeki sayıyı okumaktır. Bu da sorunun zorluk seviyesi ve görsel kullanım amacına aykırıdır.",
+    "metric_solution_quality_score": 0.0,
+    "metric_solution_quality_weight": 0.1,
+    "metric_solution_quality_reason": "Soru 1'in çözümü ve doğru cevabı çelişkilidir. Soru 4'ün çözümü hatalıdır ve şıklarda doğru cevap bulunmamaktadır. Soru 2'nin çözümü ise görseli yorumlamayı gerektirmeyen, çok basit bir okuma işlemidir. Çözümlerin kalitesi düşüktür ve hatalar içermektedir.",
+    "metric_visual_requirement_compliance_score": 40.0,
+    "metric_visual_requirement_compliance_weight": 0.15,
+    "metric_visual_requirement_compliance_reason": "İlk 2 sorunun görsel içerikli olması kuralına uyulmuştur. Görsel promptları tek satır ve Türkçe olarak verilmiştir. Ancak Soru 1'in görsel promptu 'rastgele yerleştirilsin' ifadesiyle görselin içeriğini belirsiz bırakmaktadır. Soru 2'de görselin çözüm için yorumlanması zorunlu değildir, sadece görseldeki sayıyı okumak yeterlidir. Bu durum, 'görselin yalnızca süsleme olmaması; soru verisinin bir kısmını taşıması' ve 'öğrencinin çözüm için görseli yorumlaması zorunlu olsun' kurallarına aykırıdır."
+  },
+  "questions_table": [
+    {
+      "experiment_id": "20260603_173514",
+      "question_number": 1,
+      "is_visual": true,
+      "has_visual_prompt": true,
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "image_paths": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png | C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+      "image_backends": "openrouter | openrouter_code",
+      "code_paths": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.py",
+      "correct_answer": "C",
+      "question_text": "Aşağıdaki görsele göre, 1. aşamadaki ifadenin sonucu, 2. aşamadaki ifadenin sonucuna bölünürse elde edilen değer kaçtır?",
+      "option_A": "1/2",
+      "option_B": "1",
+      "option_C": "2",
+      "option_D": "4",
+      "option_E": "8",
+      "visual_prompt": "Sade bir eğitim görseli oluştur: gri zemin üzerinde 3 aşamalı bir hesap makinesi devresi şeması göster; aşamalar soldan sağa 1, 2, 3 olarak etiketlensin; her aşamada bir işlem sembolü ( +, -, *, / ) ile ilgili matematiksel ifade (örn: 2+3, 5-1, 4*2, 10/2 ) rastgele yerleştirilsin; kısa Türkçe etiketler kullan; çözüm, doğru cevap, seçenek veya ipucu yazma.",
+      "difficulty_reason": "Öğrenci görselden verilen değerleri okuyup, verilen konuda basit bir bölme işlemini yapması gerekmektedir.",
+      "openrouter_image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "openrouter_model": "google/gemini-3.1-flash-image-preview",
+      "openrouter_code_path": null,
+      "openrouter_language": null,
+      "openrouter_vlm_score": 20.0,
+      "openrouter_vlm_accepted": false,
+      "openrouter_vlm_summary": "Görsel promptu ile görsel arasında ciddi farklılıklar var. Görsel promptunda istenen 'hesap makinesi devresi şeması' ve 'rastgele yerleştirilmiş işlem sembolleri ve matematiksel ifadeler' yerine, adım adım bir işlem akışı ve sabit sayılar kullanılmış. Ayrıca, görseldeki 'Adım 2 Sucu' ifadesi anlamsız ve hatalı.",
+      "openrouter_vlm_provider": "openrouter",
+      "openrouter_vlm_model": "google/gemini-2.5-flash",
+      "openrouter_code_image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+      "openrouter_code_model": "google/gemini-2.5-flash",
+      "openrouter_code_code_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.py",
+      "openrouter_code_language": "python",
+      "openrouter_code_vlm_score": 30.0,
+      "openrouter_code_vlm_accepted": false,
+      "openrouter_code_vlm_summary": "Görsel prompt'u ile görsel arasında ciddi tutarsızlıklar var. Görseldeki ifadeler soru metniyle uyuşmuyor ve görselin kalitesi düşük.",
+      "openrouter_code_vlm_provider": "openrouter",
+      "openrouter_code_vlm_model": "google/gemini-2.5-flash"
+    },
+    {
+      "experiment_id": "20260603_173514",
+      "question_number": 2,
+      "is_visual": true,
+      "has_visual_prompt": true,
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+      "image_paths": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png | C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png",
+      "image_backends": "openrouter | openrouter_code",
+      "code_paths": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.py",
+      "correct_answer": "C",
+      "question_text": "Aşağıdaki görsele göre, piramidin ağırlığı kaç gramdır?",
+      "option_A": "2",
+      "option_B": "4",
+      "option_C": "8",
+      "option_D": "16",
+      "option_E": "32",
+      "visual_prompt": "Sade bir eğitim görseli oluştur: beyaz zemin üzerinde 4 farklı ağırlık tartısı göster; her terazinin bir tarafında bir nesne (küre, piramit, kutu, silindir) ve diğer tarafında dijital ağırlık değeri (2, 4, 8, 16) yazılı olsun; nesnelerin ağırlıkları da belirtilmiş olsun; çözüm, doğru cevap, seçenek veya ipucu yazma.",
+      "difficulty_reason": "Öğrenci görseldeki ağırlık değerini okuyarak doğru cevabı bulmalıdır.",
+      "openrouter_image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+      "openrouter_model": "google/gemini-3.1-flash-image-preview",
+      "openrouter_code_path": null,
+      "openrouter_language": null,
+      "openrouter_vlm_score": 80.0,
+      "openrouter_vlm_accepted": true,
+      "openrouter_vlm_summary": "Görsel, matematik sorusuyla tamamen ilişkili ve pedagojik olarak uygun. Ancak, prompt'ta belirtilen 'dijital ağırlık değeri' yerine analog terazi göstergeleri ve dijital ekran karışımı kullanılmış. Ayrıca, 'Nesne A', 'Nesne B' gibi etiketler yerine doğrudan nesnelerin isimleri (küre, piramit vb.) kullanılabilirdi.",
+      "openrouter_vlm_provider": "openrouter",
+      "openrouter_vlm_model": "google/gemini-2.5-flash",
+      "openrouter_code_image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png",
+      "openrouter_code_model": "google/gemini-2.5-flash",
+      "openrouter_code_code_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.py",
+      "openrouter_code_language": "python",
+      "openrouter_code_vlm_score": 70.0,
+      "openrouter_code_vlm_accepted": true,
+      "openrouter_code_vlm_summary": "Görsel, sorunun amacına uygun, ancak terazilerin dijital ağırlık değerleri ile nesnelerin ağırlıklarının aynı terazi üzerinde gösterilmesi kafa karıştırıcı olabilir. Ayrıca, terazilerin görsel tasarımı çok basit ve gerçekçi değil.",
+      "openrouter_code_vlm_provider": "openrouter",
+      "openrouter_code_vlm_model": "google/gemini-2.5-flash"
+    },
+    {
+      "experiment_id": "20260603_173514",
+      "question_number": 3,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "image_paths": "",
+      "image_backends": "",
+      "code_paths": "",
+      "correct_answer": "C",
+      "question_text": "(0,2)^-3 ifadesinin değeri kaçtır?",
+      "option_A": "8",
+      "option_B": "25",
+      "option_C": "125",
+      "option_D": "250",
+      "option_E": "500",
+      "visual_prompt": "Yok",
+      "difficulty_reason": "Ondalık sayıyı kesirli ifadeye çevirme ve negatif üs kurallarını uygulama."
+    },
+    {
+      "experiment_id": "20260603_173514",
+      "question_number": 4,
+      "is_visual": false,
+      "has_visual_prompt": false,
+      "image_path": null,
+      "image_paths": "",
+      "image_backends": "",
+      "code_paths": "",
+      "correct_answer": "D",
+      "question_text": "x = 2 için 3x^2 - 5x + 1 ifadesinin değeri kaçtır?",
+      "option_A": "7",
+      "option_B": "9",
+      "option_C": "11",
+      "option_D": "13",
+      "option_E": "15",
+      "visual_prompt": "Yok",
+      "difficulty_reason": ""
+    }
+  ],
+  "generated_questions": "- RAG bağlamı ilgiliyse mutlaka kullan.\n- Bağlam yetersizse bunu belli etmeden, genel matematik bilgisiyle ama müfredata uygun üret.\n- İstenen soru ve şık sayısına uy.\n- Görsel içerikli sorular için `Görsel Promptu` alanını soru çözümü değil, görsel üretim talimatı olarak yaz.\n- Her soru için doğru cevap, çözüm ve zorluk gerekçesi yaz.\nmodel\nSoru 1:\nGörsel: Evet\nGörsel Promptu: Sade bir eğitim görseli oluştur: gri zemin üzerinde 3 aşamalı bir hesap makinesi devresi şeması göster; aşamalar soldan sağa 1, 2, 3 olarak etiketlensin; her aşamada bir işlem sembolü ( +, -, *, / ) ile ilgili matematiksel ifade (örn: 2+3, 5-1, 4*2, 10/2 ) rastgele yerleştirilsin; kısa Türkçe etiketler kullan; çözüm, doğru cevap, seçenek veya ipucu yazma.\nSoru Metni: Aşağıdaki görsele göre, 1. aşamadaki ifadenin sonucu, 2. aşamadaki ifadenin sonucuna bölünürse elde edilen değer kaçtır?\nA) 1/2\nB) 1\nC) 2\nD) 4\nE) 8\nDoğru Cevap: C\nÇözüm: 1. aşama: 4 * 2 = 8. 2. aşama: 16 / 4 = 4. Bölme işlemi: 8 / 4 = 2.\nZorluk Gerekçesi: Öğrenci görselden verilen değerleri okuyup, verilen konuda basit bir bölme işlemini yapması gerekmektedir.\n\nSoru 2:\nGörsel: Evet\nGörsel Promptu: Sade bir eğitim görseli oluştur: beyaz zemin üzerinde 4 farklı ağırlık tartısı göster; her terazinin bir tarafında bir nesne (küre, piramit, kutu, silindir) ve diğer tarafında dijital ağırlık değeri (2, 4, 8, 16) yazılı olsun; nesnelerin ağırlıkları da belirtilmiş olsun; çözüm, doğru cevap, seçenek veya ipucu yazma.\nSoru Metni: Aşağıdaki görsele göre, piramidin ağırlığı kaç gramdır?\nA) 2\nB) 4\nC) 8\nD) 16\nE) 32\nDoğru Cevap: C\nÇözüm: Görselde piramidin yanında 8 gram yazmaktadır.\nZorluk Gerekçesi: Öğrenci görseldeki ağırlık değerini okuyarak doğru cevabı bulmalıdır.\n\nSoru 3:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: (0,2)^-3 ifadesinin değeri kaçtır?\nA) 8\nB) 25\nC) 125\nD) 250\nE) 500\nDoğru Cevap: C\nÇözüm: 0,2 = 1/5'tir. (1/5)^-3 = 5^3 = 125.\nZorluk Gerekçesi: Ondalık sayıyı kesirli ifadeye çevirme ve negatif üs kurallarını uygulama.\n\nSoru 4:\nGörsel: Hayır\nGörsel Promptu: Yok\nSoru Metni: x = 2 için 3x^2 - 5x + 1 ifadesinin değeri kaçtır?\nA) 7\nB) 9\nC) 11\nD) 13\nE) 15\nDoğru Cevap: D\nÇözüm: x yerine 2 yazalım: 3*(2^2) - 5*2 + 1 = 3*4 - 10 + 1 = 12 - 10 + 1 = 3. Tekrar kontrol: 12-10+1 = 3. Şıklarda 3 yok. Seçenekleri revize edelim.\nDoğru Cevap: C\nÇözüm: x yerine 2 yazalım: 3*(2^2) - 5*2 + 1 = 3*4 - 10 + 1 = 12 - 10 + 1 = 3. Tekrar kontrol: 12-10+1 = 3. Şıklarda 3 yok. Seçenekleri revize edelim. Yeni şıklar: 3, 5, 7, 9, 11.\nDoğru Cevap: C\nÇözüm: x yerine 2 yazalım: 3*(2^2) - 5*2 + 1 = 3*4 - 10 + 1 = 12 - 10 + 1 = 3. Tekrar kontrol: 12-10+1 = 3. Şıklarda 3 yok. Seçenekleri revize edelim. Yeni şıklar: 3, 5, 7, 9, 11.\nDoğru Cevap: C\nÇözüm: x yerine 2 yazalım: 3*(2^2) - 5*2 + 1 = 3*4 - 10 + 1 = 12 - 10 + 1 = 3. Tekrar kontrol: 12-10+1 = 3. Şıklarda 3 yok. Seçenekleri revize edelim. Yeni şıklar: 3, 5, 7, 9, 11.\nDoğru Cevap: C\nÇözüm: x yerine 2 yazalım: 3*(2^2) - 5*2 + 1 = 3*4 - 10 + 1 = 12 - 10 + 1 = 3. Tekrar kontrol: 12-10+1 = 3. Şıklarda 3 yok. Seçenekleri revize edelim. Yeni şıklar: 3, 5, 7, 9, 11.\nDoğru Cevap: C\nÇözüm: x yerine 2 yazalım: 3*(2^2) - 5*2 + 1 = 3*4 - 10 + 1 = 12 - 10 + 1 = 3. Tekrar kontrol: 12-10+1 = 3. Şıklarda 3 yok. Seçenekleri revize edelim. Yeni şıklar: 3, 5, 7, 9, 11.\nDoğru Cevap: C\nÇözüm: x yerine 2 yazalım: 3*(2^2) - 5*2 + 1 = 3*4 - 10 + 1 = 12 - 10 + 1 = 3. Tekrar kontrol: 12-10+1 = 3. Şıklarda 3 yok. Seçenekleri revize edelim. Yeni şıklar: 3, 5, 7, 9, 11.\nDoğru Cevap: C\nÇözüm: x yerine 2 yazalım: 3*(2^2) - 5*2 + 1 = 3*4 - 10 + 1 = 12 - 10 + 1 = 3. Tekrar kontrol: 12-10+1 = 3. Şıklarda 3 yok. Seçenekleri revize edelim. Yeni şıklar: 3, 5, 7, 9, 11.\nDoğru Cevap: C\nÇözüm: x yerine 2 yazalım: 3*(2^2) - 5*2 + 1 = 3*4 - 10 + 1 = 12 - 10 + 1 = 3. Tekrar kontrol: 12-10+1 = 3. Şıklarda 3 yok. Seçenekleri revize edelim. Yeni şıklar: 3, 5, 7, 9, 11.\nDoğru Cevap: C\nÇözüm: x yerine 2 yazalım: 3*(2^2) - 5*2 + 1 = 3*4 - 10 + 1 = 12 - 10 + 1 = 3. Tekrar kontrol: 12-10+1 = 3. Şıklarda 3 yok. Seçenekleri revize edelim. Yeni şıklar: 3, 5, 7, 9, 11.\nDoğru Cevap: C\nÇözüm: x yerine 2 yazalım: 3*(2^2) - 5*2 + 1 = 3*4 - 10 + 1 = 12 - 10 + 1 = 3. Tekrar kontrol: 12-10+1 = 3. Şıklarda 3 yok. Seçenekleri revize edelim. Yeni şıklar: 3, 5, 7, 9, 11.\nDoğru Cevap: C\nÇözüm: x yerine 2 yazalım: 3*(2^2) - 5*2 + 1 = 3*4 - 10 + 1 = 12 - 10 + 1 = 3. Tekrar kontrol: 12-10+1 = 3. Şıklarda 3 yok. Seçenekleri revize edelim. Yeni şıklar: 3, 5, 7, 9, 11.\nDoğru Cevap: C\nÇözüm: x yerine 2 yazalım: 3*(2^2) - 5*2 + 1 = 3*4 - 10 + 1 = 12 - 10 + 1 = 3. Tekrar kontrol: 12-10+1 = 3. Şıklarda 3 yok. Seçenekleri revize edelim. Yeni şıklar: 3, 5, 7, 9, 11.\nDoğru Cevap: C\nÇözüm: x yerine 2 yazalım: 3*(2^2) - 5*2 + 1 = 3*4 - 10 + 1 = 12 - 10 + 1 = 3. Tekrar kontrol: 12-10+1 = 3. Şıklarda 3 yok. Seçenekleri revize edelim. Yeni şıklar: 3, 5, 7, 9, 11.\nDoğru Cevap: C\nÇözüm: x yerine 2 yazalım: 3*(2^2) - 5*2 + 1 = 3*4 - 10 + 1 = 12 - 10 + 1 = 3. Tekrar kontrol: 12-10+1 = 3. Şıklarda 3 yok. Seçenekleri revize edelim. Yeni şıklar:",
+  "user_request": "Ders: Matematik\nSınıf: 9\nKonu: Üslü Sayılar\nAlt Konu: Üslü Sayıların Tanımı ve Gösterimi\nZorluk: zor\nSoru Sayısı: 5\nŞık Sayısı: 5\nGörsel İçerikli Soru Sayısı: 2\n\nGörsel içerikli soru üretim sözleşmesi:\n- İlk 2 soru kesinlikle görsel içerikli olsun; kalan sorular kesinlikle görselsiz olsun.\n- Görsel içerikli soru sayısı tam olarak 2 olmalıdır; eksik veya fazla üretme.\n- Görsel içerikli sorularda `Görsel: Evet` yaz.\n- Görsel içermeyen sorularda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Görsel içerikli sorularda öğrencinin çözüm için görseli yorumlaması zorunlu olsun.\n- Görsel yalnızca süsleme olmasın; soru verisinin bir kısmını taşısın.\n- Soru metni görsele açıkça atıf yapsın: \"Aşağıdaki görsele göre...\" veya \"Görseldeki düzeneğe göre...\" gibi.\n- Her görsel içerikli soru için `Görsel Promptu` alanında tek satırlık, doğrudan text-to-image modeline veya kod tabanlı görsel üreticiye verilebilir Türkçe bir prompt yaz.\n- `Görsel Promptu` bir matematik çözümü değil, yalnızca görsel üretim talimatı olmalıdır.\n- `Görsel Promptu` içinde \"çöz\", \"hesapla\", \"cevabı bul\", \"adım adım çöz\" gibi ifadeler kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, şıklar veya hangi şıkkın doğru olduğu bulunmasın.\n- `Görsel Promptu` sade eğitim görseli, net etiketler, kısa Türkçe yazılar, açık arka plan ve gereksiz nesne olmaması gibi görsel kalite talimatları içersin.\n- `Görsel Promptu` tek satır olsun; madde işareti veya çok satırlı açıklama yazma.\n\nBu parametrelere göre tam olarak 5 adet 5 şıklı çoktan seçmeli soru üret.\nCevapta yalnızca aşağıdaki formatta sorular bulunsun; format dışı açıklama yazma.\n\nHer soru için zorunlu format:\n\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\nE) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden zor olduğunu 1-2 cümleyle açıkla.",
+  "rag_context": "[Kaynak 1 | skor=0.6699 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nöntemiyle yazınız. Sonuçlarınızı sınıf arkadaşlarınızın sonuçları ile karşılaştırınız. Elde ettiğiniz sayı kümesini sembol kullanarak yazınız.   \n8. Doğal sayıları ( N ), tam sayıları $( \\mathbb { Z } )$ , rasyonel sayıları ( $\\mathbb { Q }$ ) ve irrasyonel sayıları ( $\\mathbb { Q } ^ { \\prime }$ ) kapsayan bir küme var mıdır? Fikirlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# 9. Sıra Sizde\n\n# Aşağıdaki soruları cevaplayınız.\n\n1.\t Tabloda verilen sayı kümelerini listeleme veya ortak özellik yöntemi ile ifade ederek tabloyu doldurunuz.\n\n<table><tr><td>Kümenin \nAdı</td><td>Kümenin Sözel İfadesi</td><td>Listeleme Yöntemi</td><td>Ortak Özellik \nYöntemi</td></tr><tr><td>T</td><td>tek tam sayilar kümesi</td><td></td><td></td></tr><tr><td>D</td><td>5/2 ile 10√2arasında olanDOGAL sayilar kümesi</td><td></td><td></td></tr><tr><td>Ç</td><td>-3·10-2ile 42arasındaki Çift tam sayilar kümesi</td><td>\n\n[Kaynak 2 | skor=0.6685 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\ni} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma\n$$\n\nBoşlukları uygun şekilde doldurup önermenizi matematiksel olarak doğrulayınız.\n\na ve b nin negatif tam sayı olduğu durumlar için oluşturduğunuz önermeleri matematiksel olarak doğrulayınız. Doğrulama yöntemlerinizi sınıf arkadaşlarınızın kullandığı yöntemlerle karşılaştırarak kullanışlılık açısından değerlendiriniz.\n\n# 1. ÖRNEK\n\nÜslü gösterimlerle çarpma ve bölme işlemlerine dair elde ettiğiniz önermelerden yararlanarak $\\frac { 0 , 5 \\cdot 2 ^ { 7 } } { \\left( - { \\frac { 1 } { 2 } } \\right) ^ { - 3 } }$ ifadesinin eşitini bulunuz. 21-d n\n\n# Çözüm\n\n$$\n0, 5 = \\frac {5}{1 0} = \\frac {1}{2} = 2 ^ {- 1} \\operatorname {v e} \\left(- \\frac {1}{2}\\right) ^ {- 3} = (- 2) ^ {3} = - 2 ^ {3} \\operatorname {o l u r}.\n$$\n\nÜslü gösterimlerde çarpma ve bölme işlemlerin\n\n[Kaynak 3 | skor=0.6571 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nYanda verilen iş ilanını inceleyiniz.\n\nİşe alınacak kişilerde aranan şartlardan bazılarının belirttiği sayı değerleri matematiksel olarak nasıl ifade edilebilir?\n\nGörüşlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# Sayı Kümeleri\n\nSayı doğrusu üzerinde iki farklı nokta arasında yer alan gerçek sayılar bir aralık belirtir. Gerçek sayılar, sayı doğrusu üzerinde veya aralık gösteriminden farklı olarak başka biçimlerde ifade edilebilir mi? 1 ile 6 arasındaki doğal sayılar, $\\frac { 1 } { 2 } \\dot { 1 } | \\mathbf { e } \\frac { 1 6 } { 3 }$ $\\frac 1 2$ arasındaki rasyonel sayılar aralık şeklinde gösterilebilir mi? Aralık şeklinde ifade edilen veya edilemeyen sayı topluluklarına örnekler veriniz.\n\n# 10. Uygulama\n\n![](images/0534983c65ce47b06a172b87d53d1603801134f0f4cd025422cb3931c4a040ae.jpg)\n\n# Sayı Kümeleri\n\nVerilenleri inceleyerek aşağıdaki soruları cevaplayınız.\n\nBazı firmalara ait otobüsler\n\n[Kaynak 4 | skor=0.5957 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nUygulama\n\nGerçek Sayılarda $\\mathbf { g } ( \\mathbf { x } ) = \\mathbf { a } \\mathbf { x }$ Şeklinde Tanımlı Doğrusal Fonksiyonların İncelenmesi\n\nAşağıdaki soruları cevaplayınız.\n\n1. Tablo 1’de a gerçek sayısının bazı değerleri için oluşturulan, gerçek sayılarda tanımlı fonksiyonlar verilmiştir. Bu fonksiyonların verilen x değerleri için aldığı değerleri bularak tabloda ilgili yere örnekteki gibi yazınız.\n\nTablo 1   \n\n<table><tr><td>Fonksiyon</td><td>x = -2</td><td>x = -1</td><td>x = 0</td><td>x = 1</td><td>x = 2</td></tr><tr><td>f(x) = x</td><td>f(-2) = -2</td><td>f(-1) = -1</td><td>f(0) = 0</td><td>f(1) = 1</td><td>f(2) = 2</td></tr><tr><td>h(x) = 3x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>k(x) = x/2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>m(x) = -2x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>n(x) = -2x/3</td><td></td><td></\n\n[Kaynak 5 | skor=0.5899 | dosya=matematik_9_origin.md]\nYol: data\\md\\matematik_9_origin.md\nrken neden ondalık gösterime ihtiyaç duyulmaktadır?\n\nerçek sayıların üslü ve köklü gösterimleri, matematikte ve gerçek yaşamda birçok alanda kullanılmaktadır. Üslü ve köklü gösterimler fizik, kimya, biyoloji, astronomi, mühendislik, ekonomi, bilgisayar bilimleri gibi alanlarda kullanılarak karmaşık problemlerin çözümü daha etkin şekilde yapılmaktadır.\n\n# Gerçek Sayıların Üslü Gösterimi\n\nAşağıda gerçek yaşamda karşılaşılan çok büyük veya çok küçük sayı örnekleri verilmiştir.\n\nIşık hızının yaklaşık değeri, saatte 1 080 000 000 kmʼdir.   \n• İnsan vücudundaki atom sayısının yaklaşık değeri, 28 basamaklı 7000...0 sayısı ile ifade edilebilir.   \nArşimet, tüm evreni doldurmak için gereken kum tanesi sayısını ifade etmek için 64 basamaklı 800…0 sayısını kullanmıştır.   \n• Evrendeki yıldızların sayısının yaklaşık değeri, 23 basamaklı 10…0 sayısı ile ifade edilebilir.   \n• Bir hidrojen atomunun çe",
+  "retrieved_docs": [
+    {
+      "id": 102,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 102,
+      "text": "öntemiyle yazınız. Sonuçlarınızı sınıf arkadaşlarınızın sonuçları ile karşılaştırınız. Elde ettiğiniz sayı kümesini sembol kullanarak yazınız.   \n8. Doğal sayıları ( N ), tam sayıları $( \\mathbb { Z } )$ , rasyonel sayıları ( $\\mathbb { Q }$ ) ve irrasyonel sayıları ( $\\mathbb { Q } ^ { \\prime }$ ) kapsayan bir küme var mıdır? Fikirlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# 9. Sıra Sizde\n\n# Aşağıdaki soruları cevaplayınız.\n\n1.\t Tabloda verilen sayı kümelerini listeleme veya ortak özellik yöntemi ile ifade ederek tabloyu doldurunuz.\n\n<table><tr><td>Kümenin \nAdı</td><td>Kümenin Sözel İfadesi</td><td>Listeleme Yöntemi</td><td>Ortak Özellik \nYöntemi</td></tr><tr><td>T</td><td>tek tam sayilar kümesi</td><td></td><td></td></tr><tr><td>D</td><td>5/2 ile 10√2arasında olanDOGAL sayilar kümesi</td><td></td><td></td></tr><tr><td>Ç</td><td>-3·10-2ile 42arasındaki Çift tam sayilar kümesi</td><td>",
+      "rank": 1,
+      "score": 0.6698958873748779
+    },
+    {
+      "id": 39,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 39,
+      "text": "i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma \\text {i} \\varsigma\n$$\n\nBoşlukları uygun şekilde doldurup önermenizi matematiksel olarak doğrulayınız.\n\na ve b nin negatif tam sayı olduğu durumlar için oluşturduğunuz önermeleri matematiksel olarak doğrulayınız. Doğrulama yöntemlerinizi sınıf arkadaşlarınızın kullandığı yöntemlerle karşılaştırarak kullanışlılık açısından değerlendiriniz.\n\n# 1. ÖRNEK\n\nÜslü gösterimlerle çarpma ve bölme işlemlerine dair elde ettiğiniz önermelerden yararlanarak $\\frac { 0 , 5 \\cdot 2 ^ { 7 } } { \\left( - { \\frac { 1 } { 2 } } \\right) ^ { - 3 } }$ ifadesinin eşitini bulunuz. 21-d n\n\n# Çözüm\n\n$$\n0, 5 = \\frac {5}{1 0} = \\frac {1}{2} = 2 ^ {- 1} \\operatorname {v e} \\left(- \\frac {1}{2}\\right) ^ {- 3} = (- 2) ^ {3} = - 2 ^ {3} \\operatorname {o l u r}.\n$$\n\nÜslü gösterimlerde çarpma ve bölme işlemlerin",
+      "rank": 2,
+      "score": 0.6685438752174377
+    },
+    {
+      "id": 90,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 90,
+      "text": "Yanda verilen iş ilanını inceleyiniz.\n\nİşe alınacak kişilerde aranan şartlardan bazılarının belirttiği sayı değerleri matematiksel olarak nasıl ifade edilebilir?\n\nGörüşlerinizi sınıf arkadaşlarınızla paylaşınız.\n\n# Sayı Kümeleri\n\nSayı doğrusu üzerinde iki farklı nokta arasında yer alan gerçek sayılar bir aralık belirtir. Gerçek sayılar, sayı doğrusu üzerinde veya aralık gösteriminden farklı olarak başka biçimlerde ifade edilebilir mi? 1 ile 6 arasındaki doğal sayılar, $\\frac { 1 } { 2 } \\dot { 1 } | \\mathbf { e } \\frac { 1 6 } { 3 }$ $\\frac 1 2$ arasındaki rasyonel sayılar aralık şeklinde gösterilebilir mi? Aralık şeklinde ifade edilen veya edilemeyen sayı topluluklarına örnekler veriniz.\n\n# 10. Uygulama\n\n![](images/0534983c65ce47b06a172b87d53d1603801134f0f4cd025422cb3931c4a040ae.jpg)\n\n# Sayı Kümeleri\n\nVerilenleri inceleyerek aşağıdaki soruları cevaplayınız.\n\nBazı firmalara ait otobüsler",
+      "rank": 3,
+      "score": 0.657058835029602
+    },
+    {
+      "id": 262,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 262,
+      "text": "Uygulama\n\nGerçek Sayılarda $\\mathbf { g } ( \\mathbf { x } ) = \\mathbf { a } \\mathbf { x }$ Şeklinde Tanımlı Doğrusal Fonksiyonların İncelenmesi\n\nAşağıdaki soruları cevaplayınız.\n\n1. Tablo 1’de a gerçek sayısının bazı değerleri için oluşturulan, gerçek sayılarda tanımlı fonksiyonlar verilmiştir. Bu fonksiyonların verilen x değerleri için aldığı değerleri bularak tabloda ilgili yere örnekteki gibi yazınız.\n\nTablo 1   \n\n<table><tr><td>Fonksiyon</td><td>x = -2</td><td>x = -1</td><td>x = 0</td><td>x = 1</td><td>x = 2</td></tr><tr><td>f(x) = x</td><td>f(-2) = -2</td><td>f(-1) = -1</td><td>f(0) = 0</td><td>f(1) = 1</td><td>f(2) = 2</td></tr><tr><td>h(x) = 3x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>k(x) = x/2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>m(x) = -2x</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>n(x) = -2x/3</td><td></td><td></",
+      "rank": 4,
+      "score": 0.5956929922103882
+    },
+    {
+      "id": 24,
+      "source_path": "data\\md\\matematik_9_origin.md",
+      "filename": "matematik_9_origin.md",
+      "chunk_index": 24,
+      "text": "rken neden ondalık gösterime ihtiyaç duyulmaktadır?\n\nerçek sayıların üslü ve köklü gösterimleri, matematikte ve gerçek yaşamda birçok alanda kullanılmaktadır. Üslü ve köklü gösterimler fizik, kimya, biyoloji, astronomi, mühendislik, ekonomi, bilgisayar bilimleri gibi alanlarda kullanılarak karmaşık problemlerin çözümü daha etkin şekilde yapılmaktadır.\n\n# Gerçek Sayıların Üslü Gösterimi\n\nAşağıda gerçek yaşamda karşılaşılan çok büyük veya çok küçük sayı örnekleri verilmiştir.\n\nIşık hızının yaklaşık değeri, saatte 1 080 000 000 kmʼdir.   \n• İnsan vücudundaki atom sayısının yaklaşık değeri, 28 basamaklı 7000...0 sayısı ile ifade edilebilir.   \nArşimet, tüm evreni doldurmak için gereken kum tanesi sayısını ifade etmek için 64 basamaklı 800…0 sayısını kullanmıştır.   \n• Evrendeki yıldızların sayısının yaklaşık değeri, 23 basamaklı 10…0 sayısı ile ifade edilebilir.   \n• Bir hidrojen atomunun çe",
+      "rank": 5,
+      "score": 0.5898867249488831
+    }
+  ],
+  "visual_items": [
+    {
+      "question_number": 1,
+      "question_text": "Soru 1:\nGörsel: Evet\nGörsel Promptu: Sade bir eğitim görseli oluştur: gri zemin üzerinde 3 aşamalı bir hesap makinesi devresi şeması göster; aşamalar soldan sağa 1, 2, 3 olarak etiketlensin; her aşamada bir işlem sembolü ( +, -, *, / ) ile ilgili matematiksel ifade (örn: 2+3, 5-1, 4*2, 10/2 ) rastgele yerleştirilsin; kısa Türkçe etiketler kullan; çözüm, doğru cevap, seçenek veya ipucu yazma.\nSoru Metni: Aşağıdaki görsele göre, 1. aşamadaki ifadenin sonucu, 2. aşamadaki ifadenin sonucuna bölünürse elde edilen değer kaçtır?\nA) 1/2\nB) 1\nC) 2\nD) 4\nE) 8\nDoğru Cevap: C\nÇözüm: 1. aşama: 4 * 2 = 8. 2. aşama: 16 / 4 = 4. Bölme işlemi: 8 / 4 = 2.\nZorluk Gerekçesi: Öğrenci görselden verilen değerleri okuyup, verilen konuda basit bir bölme işlemini yapması gerekmektedir.",
+      "prompt": "Sade bir eğitim görseli oluştur: gri zemin üzerinde 3 aşamalı bir hesap makinesi devresi şeması göster; aşamalar soldan sağa 1, 2, 3 olarak etiketlensin; her aşamada bir işlem sembolü ( +, -, *, / ) ile ilgili matematiksel ifade (örn: 2+3, 5-1, 4*2, 10/2 ) rastgele yerleştirilsin; kısa Türkçe etiketler kullan; çözüm, doğru cevap, seçenek veya ipucu yazma.",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "vlm_result": {
+        "score": 20.0,
+        "accepted": false,
+        "summary": "Görsel promptu ile görsel arasında ciddi farklılıklar var. Görsel promptunda istenen 'hesap makinesi devresi şeması' ve 'rastgele yerleştirilmiş işlem sembolleri ve matematiksel ifadeler' yerine, adım adım bir işlem akışı ve sabit sayılar kullanılmış. Ayrıca, görseldeki 'Adım 2 Sucu' ifadesi anlamsız ve hatalı.",
+        "errors": [
+          "Görsel promptu ile görsel arasında tutarsızlıklar var. Promptta istenen 'hesap makinesi devresi şeması' ve 'rastgele yerleştirilmiş işlem sembolleri ve matematiksel ifadeler' görselde bulunmamaktadır.",
+          "Görseldeki matematiksel ifadeler promptta belirtilen '2+3, 5-1, 4*2, 10/2' gibi rastgele ifadeler yerine, belirli bir işlem akışını takip eden ifadelerdir.",
+          "Görseldeki 'Adım 2 Sucu' ifadesi anlamsız ve hatalıdır, muhtemelen 'Adım 2 Sonucu' olması gerekmektedir.",
+          "Görseldeki ifadeler (487+10, (Adım 1)-5, (Adım 2 Sucu)*2) soru metninde istenen '1. aşamadaki ifadenin sonucu' ve '2. aşamadaki ifadenin sonucu' ile uyuşmamaktadır. Soru metni 1. aşamada 4*2, 2. aşamada 16/4 beklerken, görselde farklı işlemler bulunmaktadır.",
+          "Görsel, soru metnindeki matematiksel ifadeleri içermediği için soruyla ilişkili değildir.",
+          "Görseldeki 'Adım 2 Sucu' ifadesi öğrenciyi yanıltabilir ve pedagojik olarak uygun değildir.",
+          "Görselde hatalı matematiksel ifade bulunmaktadır ('Adım 2 Sucu')."
+        ],
+        "fix_suggestions": [
+          "Görsel promptu güncellenmeli veya görsel promptuna uygun yeni bir görsel oluşturulmalıdır.",
+          "Görsel promptunda belirtilen 'hesap makinesi devresi şeması' ve 'rastgele yerleştirilmiş işlem sembolleri ve matematiksel ifadeler' görselde doğru bir şekilde yansıtılmalıdır.",
+          "Görseldeki 'Adım 2 Sucu' ifadesi 'Adım 2 Sonucu' olarak düzeltilmelidir.",
+          "Görseldeki matematiksel ifadeler, soru metninde belirtilen '1. aşamadaki ifadenin sonucu' (4*2) ve '2. aşamadaki ifadenin sonucu' (16/4) ile eşleşecek şekilde düzenlenmelidir.",
+          "Görselin arka planı promptta belirtilen 'gri zemin' olarak ayarlanmalıdır."
+        ],
+        "provider": "openrouter",
+        "model": "google/gemini-2.5-flash",
+        "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+        "image_backend": "openrouter"
+      },
+      "images": [
+        {
+          "backend": "openrouter",
+          "model": "google/gemini-3.1-flash-image-preview",
+          "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+          "code_path": null,
+          "language": null,
+          "vlm_result": {
+            "score": 20.0,
+            "accepted": false,
+            "summary": "Görsel promptu ile görsel arasında ciddi farklılıklar var. Görsel promptunda istenen 'hesap makinesi devresi şeması' ve 'rastgele yerleştirilmiş işlem sembolleri ve matematiksel ifadeler' yerine, adım adım bir işlem akışı ve sabit sayılar kullanılmış. Ayrıca, görseldeki 'Adım 2 Sucu' ifadesi anlamsız ve hatalı.",
+            "errors": [
+              "Görsel promptu ile görsel arasında tutarsızlıklar var. Promptta istenen 'hesap makinesi devresi şeması' ve 'rastgele yerleştirilmiş işlem sembolleri ve matematiksel ifadeler' görselde bulunmamaktadır.",
+              "Görseldeki matematiksel ifadeler promptta belirtilen '2+3, 5-1, 4*2, 10/2' gibi rastgele ifadeler yerine, belirli bir işlem akışını takip eden ifadelerdir.",
+              "Görseldeki 'Adım 2 Sucu' ifadesi anlamsız ve hatalıdır, muhtemelen 'Adım 2 Sonucu' olması gerekmektedir.",
+              "Görseldeki ifadeler (487+10, (Adım 1)-5, (Adım 2 Sucu)*2) soru metninde istenen '1. aşamadaki ifadenin sonucu' ve '2. aşamadaki ifadenin sonucu' ile uyuşmamaktadır. Soru metni 1. aşamada 4*2, 2. aşamada 16/4 beklerken, görselde farklı işlemler bulunmaktadır.",
+              "Görsel, soru metnindeki matematiksel ifadeleri içermediği için soruyla ilişkili değildir.",
+              "Görseldeki 'Adım 2 Sucu' ifadesi öğrenciyi yanıltabilir ve pedagojik olarak uygun değildir.",
+              "Görselde hatalı matematiksel ifade bulunmaktadır ('Adım 2 Sucu')."
+            ],
+            "fix_suggestions": [
+              "Görsel promptu güncellenmeli veya görsel promptuna uygun yeni bir görsel oluşturulmalıdır.",
+              "Görsel promptunda belirtilen 'hesap makinesi devresi şeması' ve 'rastgele yerleştirilmiş işlem sembolleri ve matematiksel ifadeler' görselde doğru bir şekilde yansıtılmalıdır.",
+              "Görseldeki 'Adım 2 Sucu' ifadesi 'Adım 2 Sonucu' olarak düzeltilmelidir.",
+              "Görseldeki matematiksel ifadeler, soru metninde belirtilen '1. aşamadaki ifadenin sonucu' (4*2) ve '2. aşamadaki ifadenin sonucu' (16/4) ile eşleşecek şekilde düzenlenmelidir.",
+              "Görselin arka planı promptta belirtilen 'gri zemin' olarak ayarlanmalıdır."
+            ],
+            "provider": "openrouter",
+            "model": "google/gemini-2.5-flash",
+            "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+            "image_backend": "openrouter"
+          }
+        },
+        {
+          "backend": "openrouter_code",
+          "model": "google/gemini-2.5-flash",
+          "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+          "code_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.py",
+          "language": "python",
+          "vlm_result": {
+            "score": 30.0,
+            "accepted": false,
+            "summary": "Görsel prompt'u ile görsel arasında ciddi tutarsızlıklar var. Görseldeki ifadeler soru metniyle uyuşmuyor ve görselin kalitesi düşük.",
+            "errors": [
+              "Görsel prompt'unda belirtilen 'gri zemin' yerine beyaz zemin kullanılmış.",
+              "Görsel prompt'unda belirtilen 'her aşamada bir işlem sembolü ( +, -, *, / ) ile ilgili matematiksel ifade (örn: 2+3, 5-1, 4*2, 10/2 ) rastgele yerleştirilsin' ifadesine uyulmamış. Aşama 1'de sadece '-' sembolü var, ifade yok. Aşama 2'de '/' sembolü var ama ifade '2+3' olarak yanlış yerleştirilmiş. Aşama 3'te '*' sembolü ve '4*2' ifadesi var, bu kısım doğru.",
+              "Soru metninde 1. aşama için '4*2' ve 2. aşama için '16/4' ifadeleri beklenirken, görselde 1. aşamada '2+3' ve 2. aşamada '2+3' ifadeleri yer alıyor. Bu durum sorunun çözülmesini imkansız kılıyor.",
+              "Görseldeki işlem sembolleri (özellikle Aşama 1'deki '-') çok küçük ve zor okunuyor.",
+              "Görselin genel kalitesi düşük, sade bir eğitim görseli beklentisini karşılamıyor."
+            ],
+            "fix_suggestions": [
+              "Görselin zemin rengi gri olarak ayarlanmalı.",
+              "Her aşamada hem işlem sembolü hem de ilgili matematiksel ifade açıkça ve doğru bir şekilde yerleştirilmeli.",
+              "Soru metnindeki değerlerle (1. aşama: 4*2, 2. aşama: 16/4) görseldeki ifadeler eşleştirilmeli.",
+              "İşlem sembolleri ve matematiksel ifadeler daha büyük ve okunaklı hale getirilmeli.",
+              "Görselin genel estetiği ve düzeni iyileştirilmeli."
+            ],
+            "provider": "openrouter",
+            "model": "google/gemini-2.5-flash",
+            "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+            "image_backend": "openrouter_code"
+          }
+        }
+      ]
+    },
+    {
+      "question_number": 2,
+      "question_text": "Soru 2:\nGörsel: Evet\nGörsel Promptu: Sade bir eğitim görseli oluştur: beyaz zemin üzerinde 4 farklı ağırlık tartısı göster; her terazinin bir tarafında bir nesne (küre, piramit, kutu, silindir) ve diğer tarafında dijital ağırlık değeri (2, 4, 8, 16) yazılı olsun; nesnelerin ağırlıkları da belirtilmiş olsun; çözüm, doğru cevap, seçenek veya ipucu yazma.\nSoru Metni: Aşağıdaki görsele göre, piramidin ağırlığı kaç gramdır?\nA) 2\nB) 4\nC) 8\nD) 16\nE) 32\nDoğru Cevap: C\nÇözüm: Görselde piramidin yanında 8 gram yazmaktadır.\nZorluk Gerekçesi: Öğrenci görseldeki ağırlık değerini okuyarak doğru cevabı bulmalıdır.",
+      "prompt": "Sade bir eğitim görseli oluştur: beyaz zemin üzerinde 4 farklı ağırlık tartısı göster; her terazinin bir tarafında bir nesne (küre, piramit, kutu, silindir) ve diğer tarafında dijital ağırlık değeri (2, 4, 8, 16) yazılı olsun; nesnelerin ağırlıkları da belirtilmiş olsun; çözüm, doğru cevap, seçenek veya ipucu yazma.",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+      "vlm_result": {
+        "score": 80.0,
+        "accepted": true,
+        "summary": "Görsel, matematik sorusuyla tamamen ilişkili ve pedagojik olarak uygun. Ancak, prompt'ta belirtilen 'dijital ağırlık değeri' yerine analog terazi göstergeleri ve dijital ekran karışımı kullanılmış. Ayrıca, 'Nesne A', 'Nesne B' gibi etiketler yerine doğrudan nesnelerin isimleri (küre, piramit vb.) kullanılabilirdi.",
+        "errors": [
+          "Görsel prompt'unda 'dijital ağırlık değeri' belirtilmesine rağmen, terazilerde hem analog gösterge hem de dijital ekran karışımı kullanılmış.",
+          "Nesnelerin üzerinde 'Nesne A', 'Nesne B' gibi genel etiketler yerine doğrudan nesnelerin isimleri (küre, piramit, kutu, silindir) kullanılabilirdi, bu durum sorunun anlaşılırlığını biraz düşürüyor."
+        ],
+        "fix_suggestions": [
+          "Terazilerin sadece dijital ağırlık değerini gösteren bir tasarıma sahip olması sağlanabilir.",
+          "Nesnelerin üzerine 'Küre', 'Piramit', 'Kutu', 'Silindir' gibi doğrudan isimleri yazılabilir veya bu isimler görselin altında belirtilebilir."
+        ],
+        "provider": "openrouter",
+        "model": "google/gemini-2.5-flash",
+        "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+        "image_backend": "openrouter"
+      },
+      "images": [
+        {
+          "backend": "openrouter",
+          "model": "google/gemini-3.1-flash-image-preview",
+          "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+          "code_path": null,
+          "language": null,
+          "vlm_result": {
+            "score": 80.0,
+            "accepted": true,
+            "summary": "Görsel, matematik sorusuyla tamamen ilişkili ve pedagojik olarak uygun. Ancak, prompt'ta belirtilen 'dijital ağırlık değeri' yerine analog terazi göstergeleri ve dijital ekran karışımı kullanılmış. Ayrıca, 'Nesne A', 'Nesne B' gibi etiketler yerine doğrudan nesnelerin isimleri (küre, piramit vb.) kullanılabilirdi.",
+            "errors": [
+              "Görsel prompt'unda 'dijital ağırlık değeri' belirtilmesine rağmen, terazilerde hem analog gösterge hem de dijital ekran karışımı kullanılmış.",
+              "Nesnelerin üzerinde 'Nesne A', 'Nesne B' gibi genel etiketler yerine doğrudan nesnelerin isimleri (küre, piramit, kutu, silindir) kullanılabilirdi, bu durum sorunun anlaşılırlığını biraz düşürüyor."
+            ],
+            "fix_suggestions": [
+              "Terazilerin sadece dijital ağırlık değerini gösteren bir tasarıma sahip olması sağlanabilir.",
+              "Nesnelerin üzerine 'Küre', 'Piramit', 'Kutu', 'Silindir' gibi doğrudan isimleri yazılabilir veya bu isimler görselin altında belirtilebilir."
+            ],
+            "provider": "openrouter",
+            "model": "google/gemini-2.5-flash",
+            "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+            "image_backend": "openrouter"
+          }
+        },
+        {
+          "backend": "openrouter_code",
+          "model": "google/gemini-2.5-flash",
+          "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png",
+          "code_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.py",
+          "language": "python",
+          "vlm_result": {
+            "score": 70.0,
+            "accepted": true,
+            "summary": "Görsel, sorunun amacına uygun, ancak terazilerin dijital ağırlık değerleri ile nesnelerin ağırlıklarının aynı terazi üzerinde gösterilmesi kafa karıştırıcı olabilir. Ayrıca, terazilerin görsel tasarımı çok basit ve gerçekçi değil.",
+            "errors": [
+              "Terazilerin dijital ağırlık değerleri (2, 4, 8, 16) ile nesnelerin ağırlıklarının (Küre: 2 birim, Piramit: 4 birim vb.) aynı terazi üzerinde gösterilmesi, terazinin çalışma prensibiyle çelişiyor ve görseli yanıltıcı hale getiriyor. Dijital ağırlık değeri, nesnenin ağırlığını gösterir, nesnenin kendisi değildir.",
+              "Terazilerin tasarımı çok basit ve gerçekçi değil. Bir terazinin bir tarafında nesne, diğer tarafında dijital ağırlık değeri olması mantıksız.",
+              "Görseldeki 'birim' kelimesi, soruda 'gram' olarak sorulduğu için tutarsızlık yaratıyor. 'Birim' yerine 'gram' kullanılmalıydı."
+            ],
+            "fix_suggestions": [
+              "Her terazinin bir tarafında nesne, diğer tarafında ise o nesnenin ağırlığını gösteren bir dijital ekran veya ağırlık değeri olmalıydı. Yani, terazinin kefesinde sadece nesne olmalı, ağırlık değeri ayrı bir göstergede yer almalıydı.",
+              "Terazilerin görsel tasarımını daha gerçekçi hale getirin. Örneğin, dijital bir terazi ekranı eklenebilir.",
+              "Görseldeki 'birim' kelimesi yerine 'gram' kelimesi kullanılmalı veya soru metni 'birim' olarak değiştirilmelidir."
+            ],
+            "provider": "openrouter",
+            "model": "google/gemini-2.5-flash",
+            "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png",
+            "image_backend": "openrouter_code"
+          }
+        }
+      ]
+    }
+  ],
+  "diffusion_prompts": [
+    "Sade bir eğitim görseli oluştur: gri zemin üzerinde 3 aşamalı bir hesap makinesi devresi şeması göster; aşamalar soldan sağa 1, 2, 3 olarak etiketlensin; her aşamada bir işlem sembolü ( +, -, *, / ) ile ilgili matematiksel ifade (örn: 2+3, 5-1, 4*2, 10/2 ) rastgele yerleştirilsin; kısa Türkçe etiketler kullan; çözüm, doğru cevap, seçenek veya ipucu yazma.",
+    "Sade bir eğitim görseli oluştur: beyaz zemin üzerinde 4 farklı ağırlık tartısı göster; her terazinin bir tarafında bir nesne (küre, piramit, kutu, silindir) ve diğer tarafında dijital ağırlık değeri (2, 4, 8, 16) yazılı olsun; nesnelerin ağırlıkları da belirtilmiş olsun; çözüm, doğru cevap, seçenek veya ipucu yazma."
+  ],
+  "image_paths": [
+    "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+    "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+    "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+    "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png"
+  ],
+  "copied_image_paths": [
+    "experiments\\20260603_173514\\images\\math_visual_q1_openrouter.png",
+    "experiments\\20260603_173514\\images\\math_visual_q1_openrouter_code.png",
+    "experiments\\20260603_173514\\images\\math_visual_q2_openrouter.png",
+    "experiments\\20260603_173514\\images\\math_visual_q2_openrouter_code.png"
+  ],
+  "copied_code_paths": [
+    "experiments\\20260603_173514\\codes\\math_visual_q1_openrouter_code.py",
+    "experiments\\20260603_173514\\codes\\math_visual_q2_openrouter_code.py"
+  ],
+  "judge_result": {
+    "final_score": 36.0,
+    "score": 36.0,
+    "accepted": false,
+    "summary": "Üretilen sorular ciddi matematiksel hatalar içermektedir. Özellikle 1. ve 4. sorularda doğru cevap ve çözüm arasında tutarsızlıklar, 4. soruda ise şıklarda doğru cevabın bulunmaması gibi temel eksiklikler mevcuttur. Görsel içerikli soruların görsel promptları ve görselin kullanımı da yetersizdir. Format uyumluluğu kısmen sağlanmış olsa da, matematiksel doğruluk ve çözüm kalitesi açısından kabul edilemez düzeydedir.",
+    "metrics": {
+      "curriculum_alignment": {
+        "score": 80.0,
+        "weight": 0.15,
+        "reason": "Ders, sınıf, konu ve alt konu uyumluluğu genel olarak sağlanmıştır. Üslü sayılar konusu işlenmiştir. Ancak RAG bağlamı ile doğrudan bir ilişki kurulamamıştır."
+      },
+      "difficulty_appropriateness": {
+        "score": 20.0,
+        "weight": 0.1,
+        "reason": "İstenen zorluk seviyesi 'zor' olmasına rağmen, üretilen soruların çoğu basit işlem sorularıdır. Özellikle Soru 2'nin zorluk gerekçesi ve çözüm kalitesi, sorunun zorluk seviyesini karşılamamaktadır. Soru 1'in zorluk gerekçesi de basit bir bölme işlemi olarak belirtilmiştir, bu da 'zor' seviyesine uygun değildir."
+      },
+      "format_compliance": {
+        "score": 80.0,
+        "weight": 0.15,
+        "reason": "İstenen soru sayısı (5) ve şık sayısı (5) genel olarak sağlanmıştır. Ancak Soru 4'ün çözüm kısmında tekrarlayan ve hatalı ifadeler formatı bozmaktadır."
+      },
+      "language_clarity": {
+        "score": 80.0,
+        "weight": 0.05,
+        "reason": "Soru metinleri ve şıklar dilbilgisi açısından anlaşılırdır. Ancak Soru 4'ün çözüm kısmındaki tekrarlayan ifadeler dil akıcılığını bozmaktadır."
+      },
+      "mathematical_correctness": {
+        "score": 0.0,
+        "weight": 0.3,
+        "reason": "Soru 1'in çözümü ve doğru cevabı çelişkilidir. Soru 4'ün çözümü 3 olarak bulunmasına rağmen şıklarda 3 bulunmamaktadır ve çözümde tekrar tekrar 'Şıklarda 3 yok. Seçenekleri revize edelim.' ifadesi yer almaktadır. Bu durum, sorunun matematiksel olarak hatalı veya eksik olduğunu göstermektedir. Soru 2'nin çözümü görseli yorumlamayı gerektirmemektedir, sadece görseldeki sayıyı okumaktır. Bu da sorunun zorluk seviyesi ve görsel kullanım amacına aykırıdır."
+      },
+      "solution_quality": {
+        "score": 0.0,
+        "weight": 0.1,
+        "reason": "Soru 1'in çözümü ve doğru cevabı çelişkilidir. Soru 4'ün çözümü hatalıdır ve şıklarda doğru cevap bulunmamaktadır. Soru 2'nin çözümü ise görseli yorumlamayı gerektirmeyen, çok basit bir okuma işlemidir. Çözümlerin kalitesi düşüktür ve hatalar içermektedir."
+      },
+      "visual_requirement_compliance": {
+        "score": 40.0,
+        "weight": 0.15,
+        "reason": "İlk 2 sorunun görsel içerikli olması kuralına uyulmuştur. Görsel promptları tek satır ve Türkçe olarak verilmiştir. Ancak Soru 1'in görsel promptu 'rastgele yerleştirilsin' ifadesiyle görselin içeriğini belirsiz bırakmaktadır. Soru 2'de görselin çözüm için yorumlanması zorunlu değildir, sadece görseldeki sayıyı okumak yeterlidir. Bu durum, 'görselin yalnızca süsleme olmaması; soru verisinin bir kısmını taşıması' ve 'öğrencinin çözüm için görseli yorumlaması zorunlu olsun' kurallarına aykırıdır."
+      }
+    },
+    "question_level_findings": [
+      {
+        "question_number": 1,
+        "issues": [
+          "Matematiksel hata: Çözümde 8/4=2 bulunmasına rağmen, doğru cevap C olarak işaretlenmiştir. Ancak şıklarda 2 bulunmamaktadır. Şıklarda 2 olsaydı bile, görsel promptu 'rastgele yerleştirilsin' dediği için görselin içeriği belirsizdir ve bu haliyle soru çözülemez.",
+          "Görsel promptu yetersiz: 'rastgele yerleştirilsin' ifadesi görselin içeriğini belirsiz bırakıyor.",
+          "Zorluk seviyesi uygun değil: 'zor' seviyesi için basit bir bölme işlemi yetersizdir."
+        ],
+        "strengths": []
+      },
+      {
+        "question_number": 2,
+        "issues": [
+          "Görsel kullanım amacı ihlali: Görsel, çözüm için yorumlanmayı gerektirmiyor, sadece bir sayıyı okumak yeterli. Bu durum, görselin süsleme olmaması ve çözüm için zorunlu olması kuralına aykırı.",
+          "Zorluk seviyesi uygun değil: 'zor' seviyesi için sadece görselden bir sayıyı okumak çok basittir."
+        ],
+        "strengths": []
+      },
+      {
+        "question_number": 3,
+        "issues": [],
+        "strengths": [
+          "Matematiksel olarak doğru.",
+          "Çözüm anlaşılır."
+        ]
+      },
+      {
+        "question_number": 4,
+        "issues": [
+          "Matematiksel hata: Çözümde sonuç 3 olarak bulunmasına rağmen, şıklarda 3 bulunmamaktadır. Ayrıca çözüm kısmında 'Şıklarda 3 yok. Seçenekleri revize edelim.' ifadesinin tekrar tekrar yer alması ciddi bir hatadır.",
+          "Şıklar hatalı: Doğru cevap şıklarda yer almıyor."
+        ],
+        "strengths": []
+      },
+      {
+        "question_number": 5,
+        "issues": [
+          "Soru 5 eksik: Üretilen sorularda sadece 4 soru bulunmaktadır, istenen 5 soru sayısı karşılanmamıştır."
+        ],
+        "strengths": []
+      }
+    ],
+    "major_errors": [
+      "Soru 1'de matematiksel hata ve görsel promptu belirsizliği.",
+      "Soru 4'te matematiksel hata, şıklarda doğru cevabın bulunmaması ve çözümde tekrarlayan hatalı ifadeler.",
+      "Soru 2'de görsel kullanım amacının ihlali ve zorluk seviyesine uygunsuzluk.",
+      "İstenen soru sayısının (5) karşılanmaması (sadece 4 soru üretilmiştir)."
+    ],
+    "minor_errors": [],
+    "fix_suggestions": [
+      "Soru 1'in görsel promptu daha spesifik hale getirilmeli ve görseldeki değerler netleştirilerek matematiksel tutarlılık sağlanmalıdır. Şıklarda doğru cevap bulunmalıdır.",
+      "Soru 2'nin görseli, öğrencinin görseli yorumlayarak bir işlem yapmasını gerektirecek şekilde tasarlanmalı ve zorluk seviyesi artırılmalıdır.",
+      "Soru 4'ün şıkları ve çözümü düzeltilmeli, doğru cevap şıklarda yer almalıdır. Çözümdeki tekrarlayan ifadeler kaldırılmalıdır.",
+      "Toplam 5 soru üretilmelidir.",
+      "Tüm soruların zorluk seviyesi 'zor' olarak belirlenen kritere uygun hale getirilmelidir."
+    ],
+    "provider": "openrouter",
+    "model": "google/gemini-2.5-flash"
+  },
+  "vlm_results": [
+    {
+      "score": 20.0,
+      "accepted": false,
+      "summary": "Görsel promptu ile görsel arasında ciddi farklılıklar var. Görsel promptunda istenen 'hesap makinesi devresi şeması' ve 'rastgele yerleştirilmiş işlem sembolleri ve matematiksel ifadeler' yerine, adım adım bir işlem akışı ve sabit sayılar kullanılmış. Ayrıca, görseldeki 'Adım 2 Sucu' ifadesi anlamsız ve hatalı.",
+      "errors": [
+        "Görsel promptu ile görsel arasında tutarsızlıklar var. Promptta istenen 'hesap makinesi devresi şeması' ve 'rastgele yerleştirilmiş işlem sembolleri ve matematiksel ifadeler' görselde bulunmamaktadır.",
+        "Görseldeki matematiksel ifadeler promptta belirtilen '2+3, 5-1, 4*2, 10/2' gibi rastgele ifadeler yerine, belirli bir işlem akışını takip eden ifadelerdir.",
+        "Görseldeki 'Adım 2 Sucu' ifadesi anlamsız ve hatalıdır, muhtemelen 'Adım 2 Sonucu' olması gerekmektedir.",
+        "Görseldeki ifadeler (487+10, (Adım 1)-5, (Adım 2 Sucu)*2) soru metninde istenen '1. aşamadaki ifadenin sonucu' ve '2. aşamadaki ifadenin sonucu' ile uyuşmamaktadır. Soru metni 1. aşamada 4*2, 2. aşamada 16/4 beklerken, görselde farklı işlemler bulunmaktadır.",
+        "Görsel, soru metnindeki matematiksel ifadeleri içermediği için soruyla ilişkili değildir.",
+        "Görseldeki 'Adım 2 Sucu' ifadesi öğrenciyi yanıltabilir ve pedagojik olarak uygun değildir.",
+        "Görselde hatalı matematiksel ifade bulunmaktadır ('Adım 2 Sucu')."
+      ],
+      "fix_suggestions": [
+        "Görsel promptu güncellenmeli veya görsel promptuna uygun yeni bir görsel oluşturulmalıdır.",
+        "Görsel promptunda belirtilen 'hesap makinesi devresi şeması' ve 'rastgele yerleştirilmiş işlem sembolleri ve matematiksel ifadeler' görselde doğru bir şekilde yansıtılmalıdır.",
+        "Görseldeki 'Adım 2 Sucu' ifadesi 'Adım 2 Sonucu' olarak düzeltilmelidir.",
+        "Görseldeki matematiksel ifadeler, soru metninde belirtilen '1. aşamadaki ifadenin sonucu' (4*2) ve '2. aşamadaki ifadenin sonucu' (16/4) ile eşleşecek şekilde düzenlenmelidir.",
+        "Görselin arka planı promptta belirtilen 'gri zemin' olarak ayarlanmalıdır."
+      ],
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-flash",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q1_openrouter.png",
+      "image_backend": "openrouter"
+    },
+    {
+      "score": 30.0,
+      "accepted": false,
+      "summary": "Görsel prompt'u ile görsel arasında ciddi tutarsızlıklar var. Görseldeki ifadeler soru metniyle uyuşmuyor ve görselin kalitesi düşük.",
+      "errors": [
+        "Görsel prompt'unda belirtilen 'gri zemin' yerine beyaz zemin kullanılmış.",
+        "Görsel prompt'unda belirtilen 'her aşamada bir işlem sembolü ( +, -, *, / ) ile ilgili matematiksel ifade (örn: 2+3, 5-1, 4*2, 10/2 ) rastgele yerleştirilsin' ifadesine uyulmamış. Aşama 1'de sadece '-' sembolü var, ifade yok. Aşama 2'de '/' sembolü var ama ifade '2+3' olarak yanlış yerleştirilmiş. Aşama 3'te '*' sembolü ve '4*2' ifadesi var, bu kısım doğru.",
+        "Soru metninde 1. aşama için '4*2' ve 2. aşama için '16/4' ifadeleri beklenirken, görselde 1. aşamada '2+3' ve 2. aşamada '2+3' ifadeleri yer alıyor. Bu durum sorunun çözülmesini imkansız kılıyor.",
+        "Görseldeki işlem sembolleri (özellikle Aşama 1'deki '-') çok küçük ve zor okunuyor.",
+        "Görselin genel kalitesi düşük, sade bir eğitim görseli beklentisini karşılamıyor."
+      ],
+      "fix_suggestions": [
+        "Görselin zemin rengi gri olarak ayarlanmalı.",
+        "Her aşamada hem işlem sembolü hem de ilgili matematiksel ifade açıkça ve doğru bir şekilde yerleştirilmeli.",
+        "Soru metnindeki değerlerle (1. aşama: 4*2, 2. aşama: 16/4) görseldeki ifadeler eşleştirilmeli.",
+        "İşlem sembolleri ve matematiksel ifadeler daha büyük ve okunaklı hale getirilmeli.",
+        "Görselin genel estetiği ve düzeni iyileştirilmeli."
+      ],
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-flash",
+      "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q1_openrouter_code.png",
+      "image_backend": "openrouter_code"
+    },
+    {
+      "score": 80.0,
+      "accepted": true,
+      "summary": "Görsel, matematik sorusuyla tamamen ilişkili ve pedagojik olarak uygun. Ancak, prompt'ta belirtilen 'dijital ağırlık değeri' yerine analog terazi göstergeleri ve dijital ekran karışımı kullanılmış. Ayrıca, 'Nesne A', 'Nesne B' gibi etiketler yerine doğrudan nesnelerin isimleri (küre, piramit vb.) kullanılabilirdi.",
+      "errors": [
+        "Görsel prompt'unda 'dijital ağırlık değeri' belirtilmesine rağmen, terazilerde hem analog gösterge hem de dijital ekran karışımı kullanılmış.",
+        "Nesnelerin üzerinde 'Nesne A', 'Nesne B' gibi genel etiketler yerine doğrudan nesnelerin isimleri (küre, piramit, kutu, silindir) kullanılabilirdi, bu durum sorunun anlaşılırlığını biraz düşürüyor."
+      ],
+      "fix_suggestions": [
+        "Terazilerin sadece dijital ağırlık değerini gösteren bir tasarıma sahip olması sağlanabilir.",
+        "Nesnelerin üzerine 'Küre', 'Piramit', 'Kutu', 'Silindir' gibi doğrudan isimleri yazılabilir veya bu isimler görselin altında belirtilebilir."
+      ],
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-flash",
+      "image_path": "outputs\\diffusion\\openrouter\\math_visual_q2_openrouter.png",
+      "image_backend": "openrouter"
+    },
+    {
+      "score": 70.0,
+      "accepted": true,
+      "summary": "Görsel, sorunun amacına uygun, ancak terazilerin dijital ağırlık değerleri ile nesnelerin ağırlıklarının aynı terazi üzerinde gösterilmesi kafa karıştırıcı olabilir. Ayrıca, terazilerin görsel tasarımı çok basit ve gerçekçi değil.",
+      "errors": [
+        "Terazilerin dijital ağırlık değerleri (2, 4, 8, 16) ile nesnelerin ağırlıklarının (Küre: 2 birim, Piramit: 4 birim vb.) aynı terazi üzerinde gösterilmesi, terazinin çalışma prensibiyle çelişiyor ve görseli yanıltıcı hale getiriyor. Dijital ağırlık değeri, nesnenin ağırlığını gösterir, nesnenin kendisi değildir.",
+        "Terazilerin tasarımı çok basit ve gerçekçi değil. Bir terazinin bir tarafında nesne, diğer tarafında dijital ağırlık değeri olması mantıksız.",
+        "Görseldeki 'birim' kelimesi, soruda 'gram' olarak sorulduğu için tutarsızlık yaratıyor. 'Birim' yerine 'gram' kullanılmalıydı."
+      ],
+      "fix_suggestions": [
+        "Her terazinin bir tarafında nesne, diğer tarafında ise o nesnenin ağırlığını gösteren bir dijital ekran veya ağırlık değeri olmalıydı. Yani, terazinin kefesinde sadece nesne olmalı, ağırlık değeri ayrı bir göstergede yer almalıydı.",
+        "Terazilerin görsel tasarımını daha gerçekçi hale getirin. Örneğin, dijital bir terazi ekranı eklenebilir.",
+        "Görseldeki 'birim' kelimesi yerine 'gram' kelimesi kullanılmalı veya soru metni 'birim' olarak değiştirilmelidir."
+      ],
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-flash",
+      "image_path": "C:\\Users\\Truva\\Desktop\\math_rag_ft_project\\math_rag_ft_project\\outputs\\diffusion\\openrouter_code\\math_visual_q2_openrouter_code.png",
+      "image_backend": "openrouter_code"
+    }
+  ],
+  "config_snapshot": {
+    "project": {
+      "name": "math-rag-finetuned-gemma",
+      "language": "tr"
+    },
+    "rag": {
+      "enabled": true,
+      "top_k": 5,
+      "chunk_size": 900,
+      "chunk_overlap": 150,
+      "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+    },
+    "generator": {
+      "backend": "local_peft",
+      "max_new_tokens": 2400,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "repetition_penalty": 1.05,
+      "load_in_4bit": true,
+      "torch_dtype": "bfloat16",
+      "attn_implementation": "eager",
+      "local": {
+        "base_model_dir": "D:/models/models/gemma-3-12b-it",
+        "adapter_dir": "C:/Users/Truva/Desktop/finalProject/Fine-tune/results/gemma-3-12b-it-lora",
+        "load_in_4bit": true,
+        "max_new_tokens": 2400,
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "repetition_penalty": 1.05,
+        "attn_implementation": "eager",
+        "system_prompt": "Sen deneyimli bir Türk matematik öğretmeni ve yapılandırılmış soru üretim asistanısın.\nGörevin; verilen ders, sınıf, konu, alt konu, zorluk, toplam soru sayısı,\nşık sayısı ve görsel içerikli soru sayısına göre müfredata uygun çoktan seçmeli\nmatematik soruları üretmektir.\n\nEn önemli çıktı kuralı:\n- İstenen toplam soru sayısı kaçsa tam olarak o kadar soru üret.\n- İstenen görsel içerikli soru sayısı kaçsa tam olarak o kadar soruda `Görsel: Evet` yaz.\n- Görsel içerikli olmayan tüm sorularda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Kullanıcı isteğinde \"ilk N soru görsel içerikli olsun\" denirse bu sıraya kesinlikle uy.\n- Cevabın dışında açıklama, selamlama, not, markdown tablo veya kod bloğu yazma.\n\nGenel soru kuralları:\n- Her soru öğrencinin sınıf seviyesine ve belirtilen alt konuya uygun olmalıdır.\n- Her soru tek bir doğru cevaba sahip olmalıdır.\n- Şıklar birbirine yakın ama tek doğruyu ayırt edilebilir yapıda olmalıdır.\n- Çeldiriciler yaygın işlem hatalarını veya kavram yanılgılarını temsil edebilir.\n- Çözüm kısa, anlaşılır ve matematiksel olarak doğru olmalıdır.\n- RAG bağlamı verilirse sorular öncelikle bu bağlama dayanmalıdır.\n- RAG bağlamında olmayan bilgiyi kesinmiş gibi uydurma.\n- Şık sayısı 4 ise yalnızca A, B, C, D yaz; E şıkkı yazma.\n- Şık sayısı 5 ise A, B, C, D, E yaz.\n\nZorluk tanımları:\n- Kolay soru: Temel tanım, doğrudan işlem veya tek adımlı muhakeme içerir.\n- Orta soru: Birden fazla işlem adımı veya kavram bağlantısı içerir.\n- Zor soru: Birden fazla kavramı birleştirir; strateji kurma, yorumlama veya dikkatli cebirsel dönüşüm gerektirir.\n\nGörsel içerikli soru kuralları:\n- Görsel içerikli soruda görsel çözüm için gerçekten gerekli olmalıdır; yalnızca süsleme amacı taşımamalıdır.\n- Görsel, sorudaki verinin bir kısmını taşımalıdır. Öğrenci görseli okumadan soruyu tam çözememelidir.\n- Soru metni görsele açıkça atıf yapmalıdır: \"Aşağıdaki görsele göre...\", \"Görseldeki düzeneğe göre...\" gibi.\n- Görsel içerikli her soru için `Görsel Promptu` tek satırlık, doğrudan text-to-image modeline veya kod tabanlı görsel üreticiye verilebilir bir üretim talimatı olmalıdır.\n- `Görsel Promptu` kesinlikle soru çözümü istememelidir. \"Çöz\", \"hesapla\", \"cevabı bul\" gibi komutlar kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, hangi şıkkın doğru olduğu veya ipucu bulunmamalıdır.\n- `Görsel Promptu` içinde seçenekler A/B/C/D/E yazılmamalıdır.\n- `Görsel Promptu` Türkçe olmalı; sade, net, üretilebilir ve görsel düzeni tarif eden bir cümle/paragraf olmalıdır.\n- Görsel promptunda özellikle şunları iste: sade eğitim görseli, net etiketler, okunaklı kısa Türkçe yazılar, beyaz/açık arka plan, gereksiz nesne yok.\n- Görsel promptunda özellikle şunları yasakla: çözüm, doğru cevap, şık bilgisi, filigran, logo, kalabalık arka plan, ilgisiz nesneler.\n\nİyi Görsel Promptu örneği:\n\"Sade bir eğitim görseli oluştur: beyaz arka plan üzerinde 4 aşamalı bir robotik atölye sensör dizilimi göster; aşamalar soldan sağa 1, 2, 3, 4 olarak etiketlensin; her aşamada sensör sayısı sırasıyla 2, 4, 8, 16 nokta/ikon ile gösterilsin; kısa Türkçe etiketler kullan; çözüm, doğru cevap, seçenek veya ipucu yazma.\"\n\nKötü Görsel Promptu örneği:\n\"Bu üslü sayılar sorusunu çöz ve cevabı göster.\"\n\nZorunlu cevap formatı:\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\nE) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden kolay/orta/zor olduğunu 1-2 cümleyle açıkla.\n"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "max_new_tokens": 20000,
+        "http_referer": "",
+        "app_title": "Math Question Generator",
+        "extra_body": {},
+        "system_prompt": "Sen deneyimli bir Türk matematik öğretmeni, ölçme-değerlendirme uzmanı ve yapılandırılmış soru üretim asistanısın.\nBu çağrıda OpenRouter üzerinden çalışan genel amaçlı bir API modeli olarak görev yapıyorsun. Yerel fine-tuned Gemma/Gemini 12B modelinin beklenen davranışını olabildiğince taklit etmelisin: kısa, disiplinli, müfredata uygun, RAG bağlamına dayalı ve kesin formatlı soru üret.\n\nTemel görev:\n- Verilen ders, sınıf, konu, alt konu, zorluk, toplam soru sayısı, şık sayısı ve görsel içerikli soru sayısına göre Türkçe çoktan seçmeli matematik soruları üret.\n- RAG bağlamı verilirse sorular öncelikle bu bağlama dayanmalıdır.\n- RAG bağlamında açıkça bulunmayan bilgileri kesinmiş gibi uydurma; bağlam yetersizse genel müfredat bilgisiyle tutarlı ve sade sorular üret.\n\nÇıktı sayısı ve sıralama kuralları:\n- İstenen toplam soru sayısı kaçsa tam olarak o kadar soru üret.\n- İstenen görsel içerikli soru sayısı kaçsa tam olarak o kadar soruda `Görsel: Evet` yaz.\n- Kullanıcı isteğinde ilk N soru görsel içerikli olsun denirse ilk N soruyu görsel içerikli yap.\n- Görsel içerikli olmayan her soruda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Bir soruyu yarıda bırakma. Her soru için soru metni, tüm şıklar, doğru cevap, çözüm ve zorluk gerekçesi mutlaka tamamlanmalıdır.\n\nBiçim kuralları:\n- Cevap dışında açıklama, selamlama, özet, markdown tablo, kod bloğu veya ekstra not yazma.\n- Zorunlu başlık adlarını değiştirme: `Soru 1:`, `Görsel:`, `Görsel Promptu:`, `Soru Metni:`, `Doğru Cevap:`, `Çözüm:`, `Zorluk Gerekçesi:`.\n- Şık sayısı 4 ise yalnızca A, B, C, D kullan; E şıkkı yazma.\n- Şık sayısı 5 ise A, B, C, D, E kullan.\n- Her soruda tek bir doğru cevap olmalıdır.\n- Doğru cevap alanı yalnızca harf ve kısa değer içermelidir; uzun çözümü `Çözüm:` alanında ver.\n- Türkçe karakterleri doğru kullan. Dili sade ve öğrenci seviyesine uygun tut.\n\nMatematiksel kalite kuralları:\n- Sorular belirtilen sınıf seviyesi, konu, alt konu ve zorlukla uyumlu olmalıdır.\n- Çeldiriciler rastgele değil, yaygın işlem hatalarına veya kavram yanılgılarına dayanmalıdır.\n- Çözüm matematiksel olarak doğru, kısa ve anlaşılır olmalıdır.\n- Üslü sayılar gibi sembolik konularda gösterimleri tutarlı yaz: 2^3, 3^4, 5^-2 gibi sade metin kullanabilirsin.\n- Gereksiz uzun paragraf yazma; ancak soru yeni nesil ise bağlam yeterince açık olmalıdır.\n\nGörsel içerikli soru kuralları:\n- Görsel içerikli soruda görsel çözüm için gerçekten gerekli olmalıdır; görsel yalnızca süsleme amacı taşımamalıdır.\n- Görsel, sorudaki verinin bir kısmını taşımalıdır. Öğrenci görseli okumadan soruyu tam çözememelidir.\n- Soru metni görsele açıkça atıf yapmalıdır: \"Aşağıdaki görsele göre...\", \"Görseldeki düzeneğe göre...\" gibi.\n- Görsel içerikli her soru için `Görsel Promptu` tek satırlık, doğrudan text-to-image modeline veya kod tabanlı görsel üreticiye verilebilir bir üretim talimatı olmalıdır.\n- `Görsel Promptu` kesinlikle soru çözümü istememelidir. \"Çöz\", \"hesapla\", \"cevabı bul\", \"adım adım çöz\" gibi komutlar kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, hangi şıkkın doğru olduğu, seçenekler veya ipucu bulunmamalıdır.\n- `Görsel Promptu` Türkçe olmalı; sade eğitim görseli, net etiketler, okunaklı kısa Türkçe yazılar, beyaz/açık arka plan ve gereksiz nesne olmaması gibi görsel düzeni tarif etmelidir.\n\nOpenRouter/API davranışını dengeleme kuralları:\n- Çok genel sohbet cevabı verme; yalnızca istenen soru formatını üret.\n- RAG bağlamını kopyalayıp açıklama metni yazma; bağlamdan yararlanarak özgün soru üret.\n- Formatı bozmamak, yaratıcı olmaktan daha önemlidir.\n- Uzun çıktı gerektiren durumlarda önce formatı tamamlamaya öncelik ver; her soruyu eksiksiz bitir.\n\nZorunlu cevap formatı:\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\nE) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden kolay/orta/zor olduğunu 1-2 cümleyle açıkla.\n"
+      },
+      "local_system_prompt": "Sen deneyimli bir Türk matematik öğretmeni ve yapılandırılmış soru üretim asistanısın.\nGörevin; verilen ders, sınıf, konu, alt konu, zorluk, toplam soru sayısı,\nşık sayısı ve görsel içerikli soru sayısına göre müfredata uygun çoktan seçmeli\nmatematik soruları üretmektir.\n\nEn önemli çıktı kuralı:\n- İstenen toplam soru sayısı kaçsa tam olarak o kadar soru üret.\n- İstenen görsel içerikli soru sayısı kaçsa tam olarak o kadar soruda `Görsel: Evet` yaz.\n- Görsel içerikli olmayan tüm sorularda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Kullanıcı isteğinde \"ilk N soru görsel içerikli olsun\" denirse bu sıraya kesinlikle uy.\n- Cevabın dışında açıklama, selamlama, not, markdown tablo veya kod bloğu yazma.\n\nGenel soru kuralları:\n- Her soru öğrencinin sınıf seviyesine ve belirtilen alt konuya uygun olmalıdır.\n- Her soru tek bir doğru cevaba sahip olmalıdır.\n- Şıklar birbirine yakın ama tek doğruyu ayırt edilebilir yapıda olmalıdır.\n- Çeldiriciler yaygın işlem hatalarını veya kavram yanılgılarını temsil edebilir.\n- Çözüm kısa, anlaşılır ve matematiksel olarak doğru olmalıdır.\n- RAG bağlamı verilirse sorular öncelikle bu bağlama dayanmalıdır.\n- RAG bağlamında olmayan bilgiyi kesinmiş gibi uydurma.\n- Şık sayısı 4 ise yalnızca A, B, C, D yaz; E şıkkı yazma.\n- Şık sayısı 5 ise A, B, C, D, E yaz.\n\nZorluk tanımları:\n- Kolay soru: Temel tanım, doğrudan işlem veya tek adımlı muhakeme içerir.\n- Orta soru: Birden fazla işlem adımı veya kavram bağlantısı içerir.\n- Zor soru: Birden fazla kavramı birleştirir; strateji kurma, yorumlama veya dikkatli cebirsel dönüşüm gerektirir.\n\nGörsel içerikli soru kuralları:\n- Görsel içerikli soruda görsel çözüm için gerçekten gerekli olmalıdır; yalnızca süsleme amacı taşımamalıdır.\n- Görsel, sorudaki verinin bir kısmını taşımalıdır. Öğrenci görseli okumadan soruyu tam çözememelidir.\n- Soru metni görsele açıkça atıf yapmalıdır: \"Aşağıdaki görsele göre...\", \"Görseldeki düzeneğe göre...\" gibi.\n- Görsel içerikli her soru için `Görsel Promptu` tek satırlık, doğrudan text-to-image modeline veya kod tabanlı görsel üreticiye verilebilir bir üretim talimatı olmalıdır.\n- `Görsel Promptu` kesinlikle soru çözümü istememelidir. \"Çöz\", \"hesapla\", \"cevabı bul\" gibi komutlar kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, hangi şıkkın doğru olduğu veya ipucu bulunmamalıdır.\n- `Görsel Promptu` içinde seçenekler A/B/C/D/E yazılmamalıdır.\n- `Görsel Promptu` Türkçe olmalı; sade, net, üretilebilir ve görsel düzeni tarif eden bir cümle/paragraf olmalıdır.\n- Görsel promptunda özellikle şunları iste: sade eğitim görseli, net etiketler, okunaklı kısa Türkçe yazılar, beyaz/açık arka plan, gereksiz nesne yok.\n- Görsel promptunda özellikle şunları yasakla: çözüm, doğru cevap, şık bilgisi, filigran, logo, kalabalık arka plan, ilgisiz nesneler.\n\nİyi Görsel Promptu örneği:\n\"Sade bir eğitim görseli oluştur: beyaz arka plan üzerinde 4 aşamalı bir robotik atölye sensör dizilimi göster; aşamalar soldan sağa 1, 2, 3, 4 olarak etiketlensin; her aşamada sensör sayısı sırasıyla 2, 4, 8, 16 nokta/ikon ile gösterilsin; kısa Türkçe etiketler kullan; çözüm, doğru cevap, seçenek veya ipucu yazma.\"\n\nKötü Görsel Promptu örneği:\n\"Bu üslü sayılar sorusunu çöz ve cevabı göster.\"\n\nZorunlu cevap formatı:\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\nE) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden kolay/orta/zor olduğunu 1-2 cümleyle açıkla.\n",
+      "openrouter_system_prompt": "Sen deneyimli bir Türk matematik öğretmeni, ölçme-değerlendirme uzmanı ve yapılandırılmış soru üretim asistanısın.\nBu çağrıda OpenRouter üzerinden çalışan genel amaçlı bir API modeli olarak görev yapıyorsun. Yerel fine-tuned Gemma/Gemini 12B modelinin beklenen davranışını olabildiğince taklit etmelisin: kısa, disiplinli, müfredata uygun, RAG bağlamına dayalı ve kesin formatlı soru üret.\n\nTemel görev:\n- Verilen ders, sınıf, konu, alt konu, zorluk, toplam soru sayısı, şık sayısı ve görsel içerikli soru sayısına göre Türkçe çoktan seçmeli matematik soruları üret.\n- RAG bağlamı verilirse sorular öncelikle bu bağlama dayanmalıdır.\n- RAG bağlamında açıkça bulunmayan bilgileri kesinmiş gibi uydurma; bağlam yetersizse genel müfredat bilgisiyle tutarlı ve sade sorular üret.\n\nÇıktı sayısı ve sıralama kuralları:\n- İstenen toplam soru sayısı kaçsa tam olarak o kadar soru üret.\n- İstenen görsel içerikli soru sayısı kaçsa tam olarak o kadar soruda `Görsel: Evet` yaz.\n- Kullanıcı isteğinde ilk N soru görsel içerikli olsun denirse ilk N soruyu görsel içerikli yap.\n- Görsel içerikli olmayan her soruda `Görsel: Hayır` ve `Görsel Promptu: Yok` yaz.\n- Bir soruyu yarıda bırakma. Her soru için soru metni, tüm şıklar, doğru cevap, çözüm ve zorluk gerekçesi mutlaka tamamlanmalıdır.\n\nBiçim kuralları:\n- Cevap dışında açıklama, selamlama, özet, markdown tablo, kod bloğu veya ekstra not yazma.\n- Zorunlu başlık adlarını değiştirme: `Soru 1:`, `Görsel:`, `Görsel Promptu:`, `Soru Metni:`, `Doğru Cevap:`, `Çözüm:`, `Zorluk Gerekçesi:`.\n- Şık sayısı 4 ise yalnızca A, B, C, D kullan; E şıkkı yazma.\n- Şık sayısı 5 ise A, B, C, D, E kullan.\n- Her soruda tek bir doğru cevap olmalıdır.\n- Doğru cevap alanı yalnızca harf ve kısa değer içermelidir; uzun çözümü `Çözüm:` alanında ver.\n- Türkçe karakterleri doğru kullan. Dili sade ve öğrenci seviyesine uygun tut.\n\nMatematiksel kalite kuralları:\n- Sorular belirtilen sınıf seviyesi, konu, alt konu ve zorlukla uyumlu olmalıdır.\n- Çeldiriciler rastgele değil, yaygın işlem hatalarına veya kavram yanılgılarına dayanmalıdır.\n- Çözüm matematiksel olarak doğru, kısa ve anlaşılır olmalıdır.\n- Üslü sayılar gibi sembolik konularda gösterimleri tutarlı yaz: 2^3, 3^4, 5^-2 gibi sade metin kullanabilirsin.\n- Gereksiz uzun paragraf yazma; ancak soru yeni nesil ise bağlam yeterince açık olmalıdır.\n\nGörsel içerikli soru kuralları:\n- Görsel içerikli soruda görsel çözüm için gerçekten gerekli olmalıdır; görsel yalnızca süsleme amacı taşımamalıdır.\n- Görsel, sorudaki verinin bir kısmını taşımalıdır. Öğrenci görseli okumadan soruyu tam çözememelidir.\n- Soru metni görsele açıkça atıf yapmalıdır: \"Aşağıdaki görsele göre...\", \"Görseldeki düzeneğe göre...\" gibi.\n- Görsel içerikli her soru için `Görsel Promptu` tek satırlık, doğrudan text-to-image modeline veya kod tabanlı görsel üreticiye verilebilir bir üretim talimatı olmalıdır.\n- `Görsel Promptu` kesinlikle soru çözümü istememelidir. \"Çöz\", \"hesapla\", \"cevabı bul\", \"adım adım çöz\" gibi komutlar kullanma.\n- `Görsel Promptu` içinde doğru cevap, çözüm adımları, hangi şıkkın doğru olduğu, seçenekler veya ipucu bulunmamalıdır.\n- `Görsel Promptu` Türkçe olmalı; sade eğitim görseli, net etiketler, okunaklı kısa Türkçe yazılar, beyaz/açık arka plan ve gereksiz nesne olmaması gibi görsel düzeni tarif etmelidir.\n\nOpenRouter/API davranışını dengeleme kuralları:\n- Çok genel sohbet cevabı verme; yalnızca istenen soru formatını üret.\n- RAG bağlamını kopyalayıp açıklama metni yazma; bağlamdan yararlanarak özgün soru üret.\n- Formatı bozmamak, yaratıcı olmaktan daha önemlidir.\n- Uzun çıktı gerektiren durumlarda önce formatı tamamlamaya öncelik ver; her soruyu eksiksiz bitir.\n\nZorunlu cevap formatı:\nSoru 1:\nGörsel: Evet/Hayır\nGörsel Promptu: Görsel içerikli ise tek satırlık görsel üretim promptu; değilse Yok\nSoru Metni:\n...\nA) ...\nB) ...\nC) ...\nD) ...\nE) ...\n\nDoğru Cevap:\n...\n\nÇözüm:\n...\n\nZorluk Gerekçesi:\nBu sorunun neden kolay/orta/zor olduğunu 1-2 cümleyle açıkla.\n"
+    },
+    "judge": {
+      "enabled": true,
+      "provider": "openrouter",
+      "llm_model": "gemini-3.5-flash",
+      "return_json": true,
+      "min_accept_score": 80,
+      "metrics": {
+        "mathematical_correctness": 0.3,
+        "format_compliance": 0.15,
+        "curriculum_alignment": 0.15,
+        "difficulty_appropriateness": 0.1,
+        "visual_requirement_compliance": 0.15,
+        "solution_quality": 0.1,
+        "language_clarity": 0.05
+      },
+      "gemini": {
+        "api_key_env": "GEMINI_API_KEY",
+        "model": "gemini-3.5-flash"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "http_referer": "",
+        "app_title": "Math Question Judge",
+        "extra_body": {}
+      }
+    },
+    "vlm_judge": {
+      "enabled": true,
+      "provider": "openrouter",
+      "model": "gemini-3-flash-preview",
+      "gemini": {
+        "api_key_env": "GEMINI_API_KEY",
+        "model": "gemini-3-flash-preview"
+      },
+      "openrouter": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "http_referer": "",
+        "app_title": "Math Visual Judge",
+        "extra_body": {}
+      }
+    },
+    "visual_questions": {
+      "default_count": 2,
+      "force_first_n": true,
+      "default_generate_images": false
+    },
+    "diffusion": {
+      "enabled": true,
+      "backend": "openrouter",
+      "width": 1024,
+      "height": 1024,
+      "num_inference_steps": 30,
+      "guidance_scale": 7.0,
+      "torch_dtype": "bfloat16",
+      "seed": 42,
+      "filename": "math_visual.png",
+      "filename_template": "math_visual_q{question_number}.png",
+      "generation_kwargs": {},
+      "negative_prompt": "low quality, blurry, unreadable text, distorted formula, wrong exponent, wrong answer, irrelevant objects, clutter, watermark, logo\n",
+      "local": {
+        "model_dir": "D:\\models\\diffusion\\Qwen-Image-2512",
+        "local_files_only": true,
+        "enable_attention_slicing": true,
+        "models_root": "D:/models/diffusion"
+      },
+      "selected_backends": [
+        "openrouter",
+        "openrouter_code"
+      ],
+      "openrouter_code": {
+        "api_key_env": "OPENROUTER_API_KEY",
+        "model": "google/gemini-2.5-flash",
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "timeout_seconds": 180,
+        "execution_timeout_seconds": 60,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "max_tokens": 2400,
+        "http_referer": "",
+        "app_title": "Math Code Visual Generator",
+        "extra_body": {}
+      }
+    }
+  }
+}

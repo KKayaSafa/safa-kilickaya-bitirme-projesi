@@ -21,6 +21,7 @@ from src.experiment_logger import (
 )
 from src.finetuned_model import build_question_generator
 from src.judge import build_llm_judge
+from src.question_corrector import build_question_corrector
 from src.question_pipeline import (
     build_visual_filename,
     clamp_visual_question_count,
@@ -238,6 +239,11 @@ def load_vlm_judge_cached(config_json: str):
     return build_vlm_judge(json.loads(config_json))
 
 
+@st.cache_resource
+def load_question_corrector_cached(config_json: str):
+    return build_question_corrector(json.loads(config_json))
+
+
 def list_local_diffusion_model_dirs(root_dir: str, current_model_dir: str | None = None):
     """Streamlit seçim kutusu için local diffusion klasörlerini listeler."""
     options = []
@@ -272,6 +278,7 @@ def main():
     gen_cfg = config["generator"]
     judge_cfg = config.get("judge", {})
     diffusion_cfg = config.get("diffusion", {})
+    question_corrector_cfg = config.get("question_corrector", {})
     vlm_cfg = config.get("vlm_judge", {})
     visual_cfg = config.get("visual_questions", {})
     exp_cfg = config.get("experiments", {})
@@ -300,6 +307,10 @@ def main():
     st.sidebar.text(f"Provider: {judge_cfg.get('provider', 'gemini')}")
     st.sidebar.text(f"Model: {judge_cfg.get('llm_model', 'gemini-2.5-flash')}")
     st.sidebar.text(f"API env: {judge_cfg.get('api_key_env', 'GEMINI_API_KEY')}")
+
+    st.sidebar.markdown("### Soru Düzeltici")
+    st.sidebar.text(f"Enabled: {question_corrector_cfg.get('enabled', False)}")
+    st.sidebar.text(f"Provider: {question_corrector_cfg.get('provider', 'openrouter')}")
 
     st.sidebar.markdown("### Diffusion / Görsel")
     st.sidebar.text(f"Enabled: {diffusion_cfg.get('enabled', False)}")
@@ -413,6 +424,11 @@ def main():
     judge_provider_default = str(judge_cfg.get("provider", "gemini")).lower()
     if judge_provider_default not in judge_provider_options:
         judge_provider_default = "gemini"
+
+    question_corrector_provider_options = ["gemini", "openrouter"]
+    question_corrector_provider_default = str(question_corrector_cfg.get("provider", "openrouter")).lower()
+    if question_corrector_provider_default not in question_corrector_provider_options:
+        question_corrector_provider_default = "openrouter"
 
     vlm_provider_options = ["gemini", "openrouter"]
     vlm_provider_default = str(vlm_cfg.get("provider", "gemini")).lower()
@@ -671,6 +687,72 @@ def main():
                     key="vlm_openrouter_env_ui",
                 )
 
+    with st.expander("5) Soru Metni Düzeltici", expanded=False):
+        question_corrector_enabled_ui = st.checkbox(
+            "Soru düzeltici halkasını çalıştır",
+            value=bool(question_corrector_cfg.get("enabled", True)),
+            key="question_corrector_enabled_ui",
+            help=(
+                "LLM Judge çıktısını da kullanarak soru metni, şıklar, doğru cevap harfi, "
+                "çözüm ve format hatalarını son kez düzeltir."
+            ),
+        )
+        question_corrector_provider_ui = st.selectbox(
+            "Soru düzeltici provider",
+            question_corrector_provider_options,
+            index=question_corrector_provider_options.index(question_corrector_provider_default),
+            key="question_corrector_provider_ui",
+        )
+        qc_gemini_cfg = question_corrector_cfg.get("gemini", {}) or {}
+        qc_openrouter_cfg = question_corrector_cfg.get("openrouter", {}) or {}
+        if question_corrector_provider_ui == "gemini":
+            question_corrector_model_ui = st.text_input(
+                "Gemini corrector model",
+                value=qc_gemini_cfg.get("model", question_corrector_cfg.get("model", "gemini-2.5-flash")),
+                key="question_corrector_gemini_model_ui",
+            )
+            question_corrector_api_key_env_ui = st.text_input(
+                "Gemini API env",
+                value=qc_gemini_cfg.get("api_key_env", question_corrector_cfg.get("api_key_env", "GEMINI_API_KEY")),
+                key="question_corrector_gemini_env_ui",
+            )
+        else:
+            question_corrector_model_ui = st.text_input(
+                "OpenRouter corrector model",
+                value=qc_openrouter_cfg.get("model", "google/gemini-2.5-flash"),
+                key="question_corrector_openrouter_model_ui",
+            )
+            question_corrector_api_key_env_ui = st.text_input(
+                "OpenRouter API env",
+                value=qc_openrouter_cfg.get("api_key_env", "OPENROUTER_API_KEY"),
+                key="question_corrector_openrouter_env_ui",
+            )
+        question_corrector_max_tokens_ui = st.number_input(
+            "Corrector max tokens",
+            min_value=1024,
+            max_value=65535,
+            value=int(
+                (qc_openrouter_cfg.get("max_tokens") if question_corrector_provider_ui == "openrouter" else question_corrector_cfg.get("max_tokens"))
+                or 12000
+            ),
+            step=512,
+            key="question_corrector_max_tokens_ui",
+        )
+        question_corrector_temperature_ui = st.number_input(
+            "Corrector temperature",
+            min_value=0.0,
+            max_value=1.0,
+            value=float(question_corrector_cfg.get("temperature", 0.0)),
+            step=0.05,
+            key="question_corrector_temperature_ui",
+        )
+        question_corrector_system_prompt_ui = st.text_area(
+            "Soru düzeltici system prompt",
+            value=question_corrector_cfg.get("system_prompt", ""),
+            height=300,
+            key="question_corrector_system_prompt_ui",
+        )
+
     default_local_system_prompt = (
         gen_local_cfg.get("system_prompt")
         or gen_cfg.get("local_system_prompt")
@@ -757,6 +839,21 @@ def main():
         runtime_config["judge"].setdefault("openrouter", {})["model"] = judge_model_ui
         runtime_config["judge"].setdefault("openrouter", {})["api_key_env"] = judge_api_key_env_ui
 
+    runtime_config.setdefault("question_corrector", {})["enabled"] = bool(question_corrector_enabled_ui)
+    runtime_config["question_corrector"]["provider"] = question_corrector_provider_ui
+    runtime_config["question_corrector"]["system_prompt"] = question_corrector_system_prompt_ui
+    runtime_config["question_corrector"]["temperature"] = float(question_corrector_temperature_ui)
+    runtime_config["question_corrector"]["max_tokens"] = int(question_corrector_max_tokens_ui)
+    if question_corrector_provider_ui == "gemini":
+        runtime_config["question_corrector"].setdefault("gemini", {})["model"] = question_corrector_model_ui
+        runtime_config["question_corrector"].setdefault("gemini", {})["api_key_env"] = question_corrector_api_key_env_ui
+        runtime_config["question_corrector"]["model"] = question_corrector_model_ui
+        runtime_config["question_corrector"]["api_key_env"] = question_corrector_api_key_env_ui
+    else:
+        runtime_config["question_corrector"].setdefault("openrouter", {})["model"] = question_corrector_model_ui
+        runtime_config["question_corrector"].setdefault("openrouter", {})["api_key_env"] = question_corrector_api_key_env_ui
+        runtime_config["question_corrector"].setdefault("openrouter", {})["max_tokens"] = int(question_corrector_max_tokens_ui)
+
     runtime_config.setdefault("vlm_judge", {})["enabled"] = bool(vlm_enabled_ui and generate_visual)
     runtime_config.setdefault("vlm_judge", {})["provider"] = vlm_provider_ui
     if vlm_provider_ui == "gemini":
@@ -786,6 +883,7 @@ def main():
 
     # Aşağıda artık dosyadaki statik config yerine Streamlit'te seçilen runtime_config kullanılır.
     judge_cfg = runtime_config.get("judge", {})
+    question_corrector_cfg = runtime_config.get("question_corrector", {})
     diffusion_cfg = runtime_config.get("diffusion", {})
     vlm_cfg = runtime_config.get("vlm_judge", {})
 
@@ -811,6 +909,11 @@ def main():
     if judge_cfg.get("enabled", False):
         with st.spinner(f"{judge_cfg.get('provider', 'gemini')} LLM Judge hazırlanıyor..."):
             judge = load_judge_cached(json.dumps(runtime_config, ensure_ascii=False, sort_keys=True))
+
+    question_corrector = None
+    if question_corrector_cfg.get("enabled", False):
+        with st.spinner(f"{question_corrector_cfg.get('provider', 'openrouter')} soru düzeltici hazırlanıyor..."):
+            question_corrector = load_question_corrector_cached(json.dumps(runtime_config, ensure_ascii=False, sort_keys=True))
 
     user_request = build_user_request(
         lesson=lesson,
@@ -847,7 +950,7 @@ def main():
         )
         gen_seconds = time.time() - gen_start
 
-    visual_items = extract_visual_prompts(generated_questions)
+    original_generated_questions = generated_questions
 
     judge_result = None
     judge_seconds = None
@@ -861,6 +964,24 @@ def main():
                 generated_questions=generated_questions,
             )
             judge_seconds = time.time() - judge_start
+
+    correction_result = None
+    correction_seconds = None
+    if question_corrector is not None:
+        with st.spinner(f"{question_corrector_cfg.get('provider', 'openrouter')} soru düzeltici son kontrol yapıyor..."):
+            correction_start = time.time()
+            correction_result = question_corrector.correct(
+                user_request=user_request,
+                rag_context=rag_context,
+                generated_questions=generated_questions,
+                judge_result=judge_result,
+            )
+            corrected_questions = str(correction_result.get("corrected_questions") or "").strip()
+            if corrected_questions:
+                generated_questions = corrected_questions
+            correction_seconds = time.time() - correction_start
+
+    visual_items = extract_visual_prompts(generated_questions)
 
     image_paths = []
     vlm_results = []
@@ -943,6 +1064,8 @@ def main():
         "rag_context": rag_context,
         "retrieved_docs": retrieved_docs,
         "generated_questions": generated_questions,
+        "original_generated_questions": original_generated_questions,
+        "correction_result": correction_result,
         "judge_result": judge_result,
         "visual_question_count": int(visual_question_count),
         "visual_items": visual_items,
@@ -970,12 +1093,19 @@ def main():
         ),
         "selected_image_backends": selected_image_backends,
         "judge_provider": judge_cfg.get("provider"),
+        "question_corrector_provider": question_corrector_cfg.get("provider"),
+        "question_corrector_model": (
+            question_corrector_cfg.get("openrouter", {}).get("model")
+            if question_corrector_cfg.get("provider") == "openrouter"
+            else question_corrector_cfg.get("gemini", {}).get("model", question_corrector_cfg.get("model"))
+        ),
         "vlm_judge_provider": vlm_cfg.get("provider"),
     }
     timings = {
         "rag_seconds": round(rag_seconds, 3),
         "generation_seconds": round(gen_seconds, 3),
         "judge_seconds": round(judge_seconds, 3) if judge_seconds else None,
+        "correction_seconds": round(correction_seconds, 3) if correction_seconds else None,
         "diffusion_seconds": round(diffusion_seconds, 3) if diffusion_seconds else None,
         "vlm_seconds": round(vlm_seconds, 3) if vlm_seconds else None,
         "total_seconds": round(total_seconds, 3),
@@ -1004,12 +1134,13 @@ def main():
 
     st.success("Sistem çalıştı.")
 
-    tab_output, tab_download, tab_visual, tab_judge, tab_rag, tab_meta, tab_prompt = st.tabs(
+    tab_output, tab_download, tab_visual, tab_judge, tab_correction, tab_rag, tab_meta, tab_prompt = st.tabs(
         [
             "Üretilen Sorular",
             "İndirme / Deney",
             "Görsel",
             "LLM Judge",
+            "Soru Düzeltici",
             "RAG/RAPTOR Chunk'ları",
             "Meta Bilgiler",
             "Prompt / İstek",
@@ -1019,10 +1150,19 @@ def main():
     with tab_output:
         st.subheader(f"{generator_label} Soru Üretici Çıktısı")
         st.text_area(
-            "Üretilen Sorular",
+            "Son Soru Çıktısı",
             value=generated_questions,
             height=650,
+            help="Soru düzeltici açıksa burada düzeltilmiş nihai soru metni gösterilir.",
         )
+        if correction_result is not None:
+            with st.expander("Soru düzeltici öncesi ham çıktı", expanded=False):
+                st.text_area(
+                    "Ham soru üretici çıktısı",
+                    value=original_generated_questions,
+                    height=420,
+                    key="raw_generated_questions_area",
+                )
 
         question_records = parse_question_records(generated_questions, visual_items)
         st.caption(f"Parser tarafından {len(question_records)} soru kaydı çıkarıldı.")
@@ -1151,6 +1291,24 @@ def main():
                 st.markdown("**CSV'ye Yazılacak Judge Özeti**")
                 st.json(flatten_judge_for_csv(judge_result))
 
+    with tab_correction:
+        st.subheader("Soru Metni Düzeltici Sonucu")
+        if correction_result is None:
+            st.info("Soru düzeltici kapalı veya çalıştırılmadı.")
+        else:
+            c1, c2, c3 = st.columns(3)
+            c1.metric("Provider", str(correction_result.get("provider", "-")))
+            c2.metric("Model", str(correction_result.get("model", "-")))
+            c3.metric("Süre", f"{correction_seconds:.2f} sn" if correction_seconds else "-")
+            st.markdown("**Özet**")
+            st.write(correction_result.get("summary", ""))
+            changes = correction_result.get("changes")
+            if changes:
+                st.markdown("**Yapılan Düzeltmeler**")
+                st.json(changes)
+            st.markdown("**Düzeltici ham çıktısı**")
+            st.json({k: v for k, v in correction_result.items() if k not in {"corrected_questions", "original_questions"}})
+
     with tab_rag:
         st.subheader("RAG/RAPTOR ile Çekilen 5 Chunk")
 
@@ -1197,6 +1355,9 @@ def main():
             "judge_enabled": judge_cfg.get("enabled", False),
             "judge_provider": judge_cfg.get("provider", "gemini"),
             "judge_model": judge_model_ui,
+            "question_corrector_enabled": question_corrector_cfg.get("enabled", False),
+            "question_corrector_provider": question_corrector_cfg.get("provider", "openrouter"),
+            "question_corrector_model": run_inputs.get("question_corrector_model"),
             "vlm_judge_provider": vlm_cfg.get("provider", "gemini"),
             "vlm_judge_model": vlm_model_ui,
             "diffusion_enabled": diffusion_cfg.get("enabled", False),
@@ -1211,6 +1372,7 @@ def main():
             "time_rag_seconds": round(rag_seconds, 3),
             "time_generation_seconds": round(gen_seconds, 3),
             "time_judge_seconds": round(judge_seconds, 3) if judge_seconds else None,
+            "time_correction_seconds": round(correction_seconds, 3) if correction_seconds else None,
             "time_diffusion_seconds": round(diffusion_seconds, 3) if diffusion_seconds else None,
             "time_vlm_seconds": round(vlm_seconds, 3) if vlm_seconds else None,
             "time_total_seconds": round(total_seconds, 3),
@@ -1246,6 +1408,13 @@ def main():
                 runtime_config.get("generator", {}).get("local_system_prompt", runtime_config.get("generator", {}).get("system_prompt", "")),
             )
         st.text_area("Seçilen soru üreticiye gönderilen System Prompt", value=active_system_prompt, height=500)
+
+        st.subheader("Soru Düzeltici System Prompt")
+        st.text_area(
+            "Soru düzelticiye gönderilen System Prompt",
+            value=runtime_config.get("question_corrector", {}).get("system_prompt", ""),
+            height=360,
+        )
 
 
 if __name__ == "__main__":
